@@ -1,6 +1,6 @@
 import { CalculateMetadataFunction, Composition, staticFile, useVideoConfig, useCurrentFrame } from "remotion";
 import React, { useEffect, useRef, useState } from "react";
-import captions from "../public/assets/audio/captions.json";
+import captions from "..assets/audio/captions.json";
 
 type Props = {};
 
