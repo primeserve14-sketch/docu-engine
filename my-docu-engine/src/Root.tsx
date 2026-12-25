@@ -1,3 +1,5 @@
+import { DhruvDocu } from "./styles/DhruvDocu";
+import docuManifest from "./data/docu_manifest.json";
 import { TechExplainer } from "./styles/TechExplainer";
 import { Story2D } from "./styles/Story2D";
 import { QuoteReel } from "./styles/QuoteReel";
@@ -330,4 +332,6 @@ export const RemotionRoot: React.FC=()=>(<><Composition id="TestShort" component
   <Composition id="TechExplainer" component={TechExplainer} durationInFrames={240} fps={30} width={1080} height={1920}/>
   <Composition id="Story2D" component={Story2D} durationInFrames={240} fps={30} width={1080} height={1920}/>
   <Composition id="QuoteReel" component={QuoteReel} durationInFrames={180} fps={30} width={1080} height={1920}/>
-  <Composition id="StickmanScene" component={StickmanScene} durationInFrames={240} fps={30} width={1080} height={1920}/></>);
+  <Composition id="StickmanScene" component={StickmanScene} durationInFrames={450} fps={30} width={1080} height={1920}/>
+  <Composition id="DhruvDocu16x9" component={DhruvDocu} defaultProps={{ mode: "16:9" }} calculateMetadata={async () => ({ durationInFrames: Math.max(90, docuManifest.durationInFrames || 450) })} durationInFrames={450} fps={30} width={1920} height={1080}/>
+  <Composition id="DhruvDocu9x16" component={DhruvDocu} defaultProps={{ mode: "9:16" }} calculateMetadata={async () => ({ durationInFrames: Math.max(90, docuManifest.durationInFrames || 450) })} durationInFrames={450} fps={30} width={1080} height={1920}/></>);
