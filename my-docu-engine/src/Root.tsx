@@ -1,5 +1,6 @@
 import { DhruvDocu } from "./styles/DhruvDocu";
 import { Partition1947, PARTITION1947_DURATION_FRAMES } from "./styles/Partition1947";
+import { Ep01Bnpl2Min, EP01_BNPL_DURATION_FRAMES } from "./episodes/ep01_bnpl_2min/Ep01Bnpl2Min";
 import docuManifest from "./data/docu_manifest.json";
 import { TechExplainer } from "./styles/TechExplainer";
 import { Story2D } from "./styles/Story2D";
@@ -336,4 +337,5 @@ export const RemotionRoot: React.FC=()=>(<><Composition id="TestShort" component
   <Composition id="StickmanScene" component={StickmanScene} durationInFrames={450} fps={30} width={1080} height={1920}/>
   <Composition id="DhruvDocu16x9" component={DhruvDocu} defaultProps={{ mode: "16:9" }} calculateMetadata={async () => ({ durationInFrames: Math.max(90, docuManifest.durationInFrames || 450) })} durationInFrames={450} fps={30} width={1920} height={1080}/>
   <Composition id="DhruvDocu9x16" component={DhruvDocu} defaultProps={{ mode: "9:16" }} calculateMetadata={async () => ({ durationInFrames: Math.max(90, docuManifest.durationInFrames || 450) })} durationInFrames={450} fps={30} width={1080} height={1920}/>
-  <Composition id="Partition1947" component={Partition1947} durationInFrames={PARTITION1947_DURATION_FRAMES} fps={30} width={1920} height={1080}/></>);
+  <Composition id="Partition1947" component={Partition1947} durationInFrames={PARTITION1947_DURATION_FRAMES} fps={30} width={1920} height={1080}/>
+  <Composition id="Ep01Bnpl2Min" component={Ep01Bnpl2Min} durationInFrames={EP01_BNPL_DURATION_FRAMES} fps={30} width={1080} height={1920}/></>);

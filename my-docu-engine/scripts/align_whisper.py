@@ -102,6 +102,17 @@ def chunk_phrases(words: list[dict], max_words: int = 5, max_chars: int = 34) ->
     return chunks
 
 
+import subprocess
+import numpy as np
+
+
+def load_audio_ffmpeg(path: str, sr: int = 16000) -> np.ndarray:
+    raw = subprocess.check_output(
+        ["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(sr), "-"]
+    )
+    return np.frombuffer(raw, dtype=np.float32)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("audio_path")
@@ -113,9 +124,10 @@ def main():
     args = ap.parse_args()
 
     os.makedirs(args.out_dir, exist_ok=True)
+    audio_np = load_audio_ffmpeg(args.audio_path, sr=16000)
     model = WhisperModel(args.model, device="cpu", compute_type="int8")
     segments, info = model.transcribe(
-        args.audio_path,
+        audio_np,
         language=args.lang,
         word_timestamps=True,
         vad_filter=True,

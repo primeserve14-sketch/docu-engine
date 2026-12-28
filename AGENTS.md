@@ -72,6 +72,7 @@ YouTube's **Inauthentic Content** policy penalizes mass-produced, generic, templ
 | Skill | Path | When to Invoke |
 |---|---|---|
 | `tier1-topic-ctr-radar` | `.agents/skills/tier1-topic-ctr-radar/SKILL.md` | Topic selection, US/UK/CA/AU outlier framing, titles, thumbnails, 0–30s hooks |
+| `neuro-retention-psychologist` | `.agents/skills/neuro-retention-psychologist/SKILL.md` | Brain & attention audit: prediction error, Zeigarnik loops, loss aversion, cognitive load, peak-end |
 | `netflix-docu-craft` | `.agents/skills/netflix-docu-craft/SKILL.md` | Dhruv Rathee × Nitish Rajput × Mighty Monk × ZEM TV × Johnny Harris × Netflix visual & pacing blueprint |
 | `human-docu-writer` | `.agents/skills/human-docu-writer/SKILL.md` | Writing/editing 10-min full-arc (Hook → Issue → System → Solution → Conclusion) English scripts |
 | `visual-story-director` | `.agents/skills/visual-story-director/SKILL.md` | Beat sheets, 2D characters, Remotion graphics, charts, Wikimedia proof |

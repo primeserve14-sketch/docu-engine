@@ -70,7 +70,13 @@ def main():
         f"measured_LRA={stats['input_lra']}:measured_thresh={stats['input_thresh']}:"
         f"offset={stats['target_offset']}:linear=true"
     )
-    codec_args = ["-c:a", "pcm_s16le"] if args.out_path.lower().endswith(".wav") else ["-c:a", "aac", "-b:a", "192k"]
+    lower = args.out_path.lower()
+    if lower.endswith(".wav"):
+        codec_args = ["-c:a", "pcm_s16le"]
+    elif lower.endswith(".mp3"):
+        codec_args = ["-c:a", "libmp3lame", "-b:a", "192k"]
+    else:
+        codec_args = ["-c:a", "aac", "-b:a", "192k"]
     subprocess.check_call(
         ["ffmpeg", "-y", "-v", "error", "-i", tmp_mix, "-af", ln, "-ar", "48000", "-ac", "2"]
         + codec_args + [args.out_path]
