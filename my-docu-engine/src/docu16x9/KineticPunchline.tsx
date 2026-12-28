@@ -12,7 +12,7 @@ export const KineticPunchline: React.FC<{
   lines: Array<{ text: string; color?: "white" | "amber" | "crimson"; delayFrames?: number }>;
   durationInFrames: number;
   dimOpacity?: number;
-}> = ({ kicker, lines, durationInFrames, dimOpacity = 0.62 }) => {
+}> = ({ kicker, lines, durationInFrames, dimOpacity = 0.32 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
@@ -36,8 +36,8 @@ export const KineticPunchline: React.FC<{
     >
       <AbsoluteFill
         style={{
-          background: `rgba(8,6,5,${bgOp})`,
-          backdropFilter: "blur(6px)",
+          background: `rgba(18,14,11,${bgOp})`,
+          backdropFilter: "blur(4px)",
         }}
       />
       <div

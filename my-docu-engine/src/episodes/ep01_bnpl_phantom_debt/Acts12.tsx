@@ -1,0 +1,413 @@
+import React from "react";
+import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import {
+  CLAMP,
+  DOCU_THEME as T,
+  EditorialBackdrop,
+  KineticPunchline,
+  SourceCutout,
+  SpotlightBarChart,
+  StatCounterHero,
+  TimelineComparison,
+} from "../../docu16x9";
+import { IMG, PopBadge, SceneShell, WIKI_CREDIT, lf, sceneById } from "./shared";
+
+/** S01: Cold Open Hook — Real Grocery Checkout Belt + "$100 -> 4 x $25" UI Card */
+export const S01Hook: React.FC = () => {
+  const sc = sceneById("s01_hook");
+  const dur = sc.toFrame - sc.fromFrame;
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const splitAt = lf(sc, "s01_split");
+  const pay25 = lf(sc, "s01_25");
+  const zeroAt = lf(sc, "s01_zero");
+  const tapsAt = lf(sc, "s01_taps");
+  const cardSp = spring({ frame: Math.max(0, frame - splitAt), fps, config: T.spring.snappy });
+
+  return (
+    <SceneShell durationInFrames={dur} first>
+      <EditorialBackdrop
+        src={IMG.groceryHero}
+        durationInFrames={dur}
+        zoomFrom={1.0}
+        zoomTo={1.12}
+        panX={-24}
+        brightness={0.78}
+      />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "flex-end", padding: `0 ${T.safe.x + 12}px 210px` }}>
+        {frame >= splitAt && (
+          <div
+            style={{
+              width: 580,
+              background: "rgba(14,11,8,0.90)",
+              border: `2px solid ${T.colors.amber}`,
+              borderRadius: 16,
+              padding: "30px 34px",
+              backdropFilter: "blur(10px)",
+              boxShadow: "0 30px 80px rgba(0,0,0,0.82)",
+              opacity: interpolate(cardSp, [0, 0.35], [0, 1], CLAMP),
+              transform: `translateY(${interpolate(cardSp, [0, 1], [34, 0], CLAMP)}px)`,
+            }}
+          >
+            <div style={{ fontFamily: T.fonts.mono, fontSize: 15, color: T.colors.textMuted, letterSpacing: "0.18em" }}>
+              CHECKOUT SCREEN
+            </div>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", marginTop: 12 }}>
+              <span style={{ fontFamily: T.fonts.body, fontSize: 24, fontWeight: 700, color: T.colors.text }}>
+                Grocery Total
+              </span>
+              <span style={{ fontFamily: T.fonts.display, fontSize: 44, color: T.colors.text, fontVariantNumeric: "tabular-nums" }}>
+                $100.00
+              </span>
+            </div>
+            <div
+              style={{
+                marginTop: 22,
+                background: frame >= pay25 ? T.colors.amber : "rgba(245,176,65,0.22)",
+                color: frame >= pay25 ? T.colors.ink : T.colors.amber,
+                borderRadius: 12,
+                padding: "18px 22px",
+                textAlign: "center",
+                fontFamily: T.fonts.display,
+                fontSize: 30,
+                boxShadow: frame >= pay25 ? "0 0 32px rgba(245,176,65,0.45)" : "none",
+              }}
+            >
+              {frame >= pay25 ? "4 EASY PAYMENTS OF $25" : "PAY IN 4 OPTION"}
+            </div>
+            <div style={{ display: "flex", gap: 12, marginTop: 16 }}>
+              {frame >= zeroAt && (
+                <div style={{ flex: 1, background: "rgba(58,175,169,0.26)", border: `1.5px solid ${T.colors.teal}`, color: "#9EF2EE", padding: "11px 12px", borderRadius: 8, textAlign: "center", fontFamily: T.fonts.mono, fontSize: 16, fontWeight: 700 }}>
+                  0% INTEREST
+                </div>
+              )}
+              {frame >= tapsAt && (
+                <div style={{ flex: 1, background: "rgba(230,57,70,0.26)", border: `1.5px solid ${T.colors.crimson}`, color: "#FFC2C7", padding: "11px 12px", borderRadius: 8, textAlign: "center", fontFamily: T.fonts.mono, fontSize: 16, fontWeight: 700 }}>
+                  DONE IN 2 TAPS
+                </div>
+              )}
+            </div>
+          </div>
+        )}
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S02: Giant Kinetic Punchline — Captions suppressed automatically */
+export const S02PunchEggs: React.FC = () => {
+  const sc = sceneById("s02_punch_eggs");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.groceryHero} durationInFrames={dur} zoomFrom={1.16} zoomTo={1.03} panX={32} blurPx={4} brightness={0.76} />
+      <KineticPunchline
+        kicker="STOP & DO THE MATH"
+        durationInFrames={dur}
+        lines={[
+          { text: "EAT BY THURSDAY.", color: "white", delayFrames: Math.max(0, lf(sc, "s02_eggs") - 4) },
+          { text: "PAY FOR 6 WEEKS.", color: "crimson", delayFrames: Math.max(12, lf(sc, "s02_weeks") - 4) },
+        ]}
+      />
+    </SceneShell>
+  );
+};
+
+/** S03: NPR News Dec 2026 Cutout — Abby Estwick (Framed quote only, ZERO AI face!) */
+export const S03NprAbby: React.FC = () => {
+  const sc = sceneById("s03_npr_abby");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.produce} durationInFrames={dur} zoomFrom={1.0} zoomTo={1.14} panX={36} blurPx={4} brightness={0.72} credit={WIKI_CREDIT.produce} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", padding: `40px ${T.safe.x}px 120px` }}>
+        <SourceCutout
+          masthead="NPR NEWS • ECONOMY"
+          dateLabel="DECEMBER 2026"
+          headline="Financing Groceries Is Now Real Life for U.S. Shoppers"
+          bodyBefore="Maryland shopper Abby Estwick admitted that"
+          highlightedPhrase="financing her groceries sounds insane"
+          bodyAfter="— yet she clicks the button to keep her monthly budget from snapping in half."
+          creditLine="Reported by Joe Hernandez, NPR News (Dec 2026) — Quote cutout (no AI likeness used)"
+          enterFrame={Math.max(0, lf(sc, "s03_npr") - 12)}
+          highlightFrame={lf(sc, "s03_insane")}
+          stampText="NOT ALONE"
+          stampFrame={lf(sc, "s03_alone")}
+          highlightColor="amber"
+          width={960}
+        />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S04: Timeline Comparison — 29% (2026) vs 14% (2024) in spoken order! */
+export const S04GroceryDoubled: React.FC = () => {
+  const sc = sceneById("s04_grocery_doubled");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.cart} durationInFrames={dur} zoomFrom={1.12} zoomTo={1.0} panX={-28} blurPx={5} brightness={0.68} credit={WIKI_CREDIT.cart} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 110 }}>
+        <TimelineComparison
+          title="BNPL Users Financing Groceries"
+          sourceLabel="LENDINGTREE BNPL SURVEY • DEC 15, 2026"
+          nodes={[
+            { tag: "DEC 2026", headline: "29%", detail: "Share who financed groceries", triggerFrame: lf(sc, "s04_29"), accent: "amber" },
+            { tag: "TWO YEARS AGO", headline: "14%", detail: "Baseline just 24 months prior", triggerFrame: lf(sc, "s04_14"), accent: "teal" },
+            { tag: "MOMENTUM", headline: "2.1×", detail: "More than doubled", triggerFrame: lf(sc, "s04_doubled"), accent: "crimson" },
+          ]}
+        />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S05: Spotlight Bar Chart — Who Is Clicking It? */
+export const S05WhoIsTapping: React.FC = () => {
+  const sc = sceneById("s05_who_is_tapping");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.cart} durationInFrames={dur} zoomFrom={1.0} zoomTo={1.16} panX={-44} panY={-18} blurPx={5} brightness={0.66} credit={WIKI_CREDIT.cart} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", gap: 24, paddingBottom: 110 }}>
+        <SpotlightBarChart
+          title="Who Is Using Installment Plans for Groceries?"
+          subtitle="Share of active BNPL users reporting grocery purchases"
+          sourceLabel="LENDINGTREE • DEC 2026"
+          maxValue={45}
+          bars={[
+            { label: "Gen Z Users (18–29)", value: 38, displayValue: "38%", triggerFrame: lf(sc, "s05_genz"), accent: "amber" },
+            { label: "Parents With Kids at Home", value: 34, displayValue: "34%", triggerFrame: lf(sc, "s05_parents"), accent: "teal" },
+            { label: "Earning $100,000+ / Year", value: 33, displayValue: "33%", triggerFrame: lf(sc, "s05_100k"), accent: "crimson" },
+          ]}
+        />
+        <PopBadge
+          at={lf(sc, "s05_100k") + 85}
+          label="1 IN 3 SIX-FIGURE EARNERS"
+          sub="Financing milk & cereal on installments"
+          accent="crimson"
+        />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S06: Inflation Squeeze — +33% Grocery Prices Since Jan 2020 */
+export const S06InflationSqueeze: React.FC = () => {
+  const sc = sceneById("s06_inflation_squeeze");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.produce} durationInFrames={dur} zoomFrom={1.12} zoomTo={1.01} panX={28} blurPx={4} brightness={0.68} credit={WIKI_CREDIT.produce} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", gap: 34, paddingBottom: 115 }}>
+        <StatCounterHero
+          kicker="U.S. GROCERY INFLATION"
+          targetValue={33}
+          prefix="+"
+          suffix="%"
+          caption="Jump in grocery prices since January 2020"
+          sourceLabel="SOURCE: NPR / BLS DATA (DEC 2026)"
+          triggerFrame={lf(sc, "s06_33")}
+          accent="crimson"
+        />
+        <PopBadge at={lf(sc, "s06_oxygen")} label="$100 HIT → $25 TAP" sub="Feels like breathing room at checkout" accent="amber" />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S07: Pain of Paying — Behavioral Economics Cutout + $3,000 Bill (Zero 6s hold!) */
+export const S07PainOfPaying: React.FC = () => {
+  const sc = sceneById("s07_pain_of_paying");
+  const dur = sc.toFrame - sc.fromFrame;
+  const frame = useCurrentFrame();
+  const painAt = lf(sc, "s07_pain");
+  const billAt = lf(sc, "s07_3000");
+  const useBills = frame >= billAt - 30;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop
+        src={useBills ? IMG.kitchenBills : IMG.cashMacro}
+        durationInFrames={dur}
+        zoomFrom={useBills ? 1.14 : 1.0}
+        zoomTo={useBills ? 1.0 : 1.16}
+        panX={useBills ? -36 : 36}
+        brightness={useBills ? 0.98 : 0.92}
+      />
+      <AbsoluteFill style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", padding: `40px ${T.safe.x}px 120px`, gap: 40 }}>
+        <div style={{ flex: "0 0 880px" }}>
+          <SourceCutout
+            masthead="BEHAVIORAL ECONOMICS"
+            dateLabel="THE PSYCHOLOGY"
+            headline="Why One Ugly Bill Actually Protects You"
+            bodyBefore="Cash and monthly credit statements create discomfort — economists call it the pain of paying. That sting is"
+            highlightedPhrase="your built-in brake pedal"
+            bodyAfter="that forces spending to stop."
+            creditLine="Behavioral Economics principle (Prelec & Loewenstein — Pain of Paying)"
+            enterFrame={6}
+            highlightFrame={lf(sc, "s07_brake")}
+            stampText="BRAKE CUT"
+            stampFrame={lf(sc, "s07_brake") + 32}
+            highlightColor="crimson"
+            width={850}
+            align="left"
+          />
+        </div>
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 20, alignItems: "flex-end" }}>
+          <PopBadge at={painAt} label="PAIN OF PAYING" sub="Brain registers instant loss" accent="amber" />
+          <PopBadge at={painAt + 95} label="CASH: $100 BILL" sub="Immediate discomfort signal" accent="teal" />
+          <PopBadge at={billAt} label="$3,000.00 BILL" sub="Stomach drops → stops impulse buys" accent="crimson" />
+        </div>
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S08: Live 4-App Auto-Draft Stacking Calendar */
+export const S08StackingCalendar: React.FC = () => {
+  const sc = sceneById("s08_stacking_calendar");
+  const dur = sc.toFrame - sc.fromFrame;
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const rows = [
+    { day: "TUE", app: "KLARNA", item: "Groceries", amt: "$25", at: lf(sc, "s08_klarna"), col: T.colors.amber },
+    { day: "THU", app: "AFFIRM", item: "Sneakers", amt: "$35", at: lf(sc, "s08_affirm"), col: T.colors.teal },
+    { day: "SAT", app: "AFTERPAY", item: "Takeout", amt: "$19", at: lf(sc, "s08_afterpay"), col: T.colors.crimson },
+    { day: "MON", app: "PAYPAL", item: "Birthday Gift", amt: "$12", at: lf(sc, "s08_paypal"), col: T.colors.amber },
+  ];
+  const running = rows.reduce((s, r) => s + (frame >= r.at ? Number(r.amt.slice(1)) : 0), 0);
+
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.phonePay} durationInFrames={dur} zoomFrom={1.12} zoomTo={1.0} panX={-24} blurPx={5} brightness={0.68} credit={WIKI_CREDIT.phonePay} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 120 }}>
+        <div style={{ width: 1280, background: "rgba(14,11,8,0.88)", border: `1.5px solid ${T.colors.border}`, borderRadius: 16, padding: "36px 48px", backdropFilter: "blur(10px)", boxShadow: "0 30px 90px rgba(0,0,0,0.78)" }}>
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: 24 }}>
+            <div style={{ fontFamily: T.fonts.serif, fontSize: 40, fontWeight: 700, color: T.colors.text }}>
+              One Checking Account • Four Silent Drafts
+            </div>
+            <div style={{ fontFamily: T.fonts.display, fontSize: 34, color: T.colors.crimson, fontVariantNumeric: "tabular-nums" }}>
+              −${running} / wk
+            </div>
+          </div>
+          <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
+            {rows.map((r, i) => {
+              const sp = spring({ frame: Math.max(0, frame - r.at), fps, config: T.spring.snappy });
+              return (
+                <div
+                  key={i}
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    background: "rgba(255,255,255,0.05)",
+                    borderLeft: `6px solid ${r.col}`,
+                    borderRadius: 10,
+                    padding: "18px 26px",
+                    opacity: frame >= r.at ? interpolate(sp, [0, 0.3], [0, 1], CLAMP) : 0.14,
+                    transform: `translateX(${frame >= r.at ? interpolate(sp, [0, 1], [-36, 0], CLAMP) : 0}px)`,
+                  }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", gap: 26 }}>
+                    <span style={{ fontFamily: T.fonts.mono, fontSize: 22, fontWeight: 700, color: r.col, width: 64 }}>{r.day}</span>
+                    <span style={{ fontFamily: T.fonts.display, fontSize: 26, color: T.colors.text, width: 170 }}>{r.app}</span>
+                    <span style={{ fontFamily: T.fonts.body, fontSize: 24, color: T.colors.textMuted }}>{r.item}</span>
+                  </div>
+                  <span style={{ fontFamily: T.fonts.display, fontSize: 34, color: T.colors.text, fontVariantNumeric: "tabular-nums" }}>
+                    {r.amt}
+                  </span>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S09: Overspending Bars — 68%, 83%, 75% */
+export const S09OverspendBars: React.FC = () => {
+  const sc = sceneById("s09_overspend_bars");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.sneakersHero} durationInFrames={dur} zoomFrom={1.0} zoomTo={1.15} panX={32} blurPx={5} brightness={0.90} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 110 }}>
+        <SpotlightBarChart
+          title="“These Apps Make Me Spend More”"
+          subtitle="Share of BNPL users admitting they overspend vs cash or debit"
+          sourceLabel="LENDINGTREE • DEC 15, 2026"
+          maxValue={100}
+          bars={[
+            { label: "All BNPL Users", value: 68, displayValue: "68%", triggerFrame: lf(sc, "s09_68"), accent: "amber" },
+            { label: "Gen Z Users", value: 83, displayValue: "83%", triggerFrame: lf(sc, "s09_83"), accent: "crimson" },
+            { label: "$100,000+ Earners", value: 75, displayValue: "75%", triggerFrame: lf(sc, "s09_75"), accent: "teal" },
+          ]}
+        />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S10: PYMNTS Intelligence Stacking Cutout + 63% / 1-in-4 / 89% */
+export const S10PymntsStacking: React.FC = () => {
+  const sc = sceneById("s10_pymnts_stacking");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.kitchenBills} durationInFrames={dur} zoomFrom={1.14} zoomTo={1.0} panX={-28} blurPx={4} brightness={0.96} />
+      <AbsoluteFill style={{ flexDirection: "row", alignItems: "center", justifyContent: "space-between", padding: `40px ${T.safe.x}px 120px`, gap: 40 }}>
+        <div style={{ flex: "0 0 470px", display: "flex", flexDirection: "column", gap: 20 }}>
+          <PopBadge at={lf(sc, "s10_63")} label="63%" sub="Held 2+ BNPL loans at the same time" accent="amber" />
+          <PopBadge at={lf(sc, "s10_3plus")} label="1 IN 4" sub="Juggled 3+ active plans simultaneously" accent="teal" />
+          <PopBadge at={lf(sc, "s10_89")} label="89% LATE" sub="When holding 5+ open plans (3 months)" accent="crimson" />
+        </div>
+        <div style={{ flex: 1 }}>
+          <SourceCutout
+            masthead="PYMNTS INTELLIGENCE"
+            dateLabel="DEC 24, 2026"
+            headline="Five Plans, One Paycheck: Stress Spikes Fast"
+            bodyBefore="Among borrowers juggling five or more open installment plans,"
+            highlightedPhrase="89% missed at least one payment within three months"
+            bodyAfter="— compared with 57% holding a single open plan."
+            creditLine="Source: PYMNTS Intelligence (Dec 24, 2026) & CFPB / LendingTree (2025–2026)"
+            enterFrame={lf(sc, "s10_pymnts")}
+            highlightFrame={lf(sc, "s10_89")}
+            stampText="89% MISSED"
+            stampFrame={lf(sc, "s10_89") + 18}
+            highlightColor="crimson"
+            width={820}
+            align="right"
+          />
+        </div>
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};
+
+/** S11: Late Payment Trend — 34% (2024) -> 41% (2025) -> 47% (2026) */
+export const S11LateTrend: React.FC = () => {
+  const sc = sceneById("s11_late_payments_trend");
+  const dur = sc.toFrame - sc.fromFrame;
+  return (
+    <SceneShell durationInFrames={dur}>
+      <EditorialBackdrop src={IMG.cashMacro} durationInFrames={dur} zoomFrom={1.0} zoomTo={1.14} panX={30} blurPx={5} brightness={0.88} />
+      <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", gap: 26, paddingBottom: 110 }}>
+        <SpotlightBarChart
+          title="BNPL Users Who Paid Late in the Past Year"
+          subtitle="Steady climb across three consecutive annual surveys"
+          sourceLabel="LENDINGTREE TRACKER • DEC 2026"
+          maxValue={60}
+          bars={[
+            { label: "2024 Tracker", value: 34, displayValue: "34%", triggerFrame: lf(sc, "s11_34"), accent: "teal" },
+            { label: "2025 Tracker", value: 41, displayValue: "41%", triggerFrame: lf(sc, "s11_41"), accent: "amber" },
+            { label: "2026 Tracker", value: 47, displayValue: "47%", triggerFrame: lf(sc, "s11_47"), accent: "crimson" },
+          ]}
+        />
+        <PopBadge at={lf(sc, "s11_half")} label="ALMOST HALF" sub="So how do these apps still make billions?" accent="crimson" />
+      </AbsoluteFill>
+    </SceneShell>
+  );
+};

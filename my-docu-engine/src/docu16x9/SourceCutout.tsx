@@ -215,13 +215,13 @@ export const SourceCutout: React.FC<{
         {/* Clean source attribution directly underneath the cutout */}
         <div
           style={{
-            marginTop: 14,
+            marginTop: 16,
             fontFamily: T.fonts.body,
-            fontSize: 17,
-            fontWeight: 500,
-            color: "rgba(248,245,239,0.78)",
+            fontSize: 18,
+            fontWeight: 700,
+            color: "rgba(248,245,239,0.92)",
             letterSpacing: "0.02em",
-            textShadow: "0 2px 8px rgba(0,0,0,0.9)",
+            textShadow: "0 2px 10px rgba(0,0,0,0.98), 0 0 18px rgba(0,0,0,0.85)",
           }}
         >
           {creditLine}

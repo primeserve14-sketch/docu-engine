@@ -27,15 +27,15 @@ export const EditorialBackdrop: React.FC<{
   src,
   durationInFrames,
   zoomFrom = 1.0,
-  zoomTo = 1.09,
+  zoomTo = 1.13,
   panX = 0,
   panY = 0,
   blurPx = 0,
-  brightness = 0.78,
-  saturate = 0.88,
+  brightness = 0.80,
+  saturate = 0.96,
   credit,
-  bottomScrim = 0.74,
-  topScrim = 0.36,
+  bottomScrim = 0.54,
+  topScrim = 0.28,
 }) => {
   const frame = useCurrentFrame();
   const p = interpolate(frame, [0, Math.max(1, durationInFrames)], [0, 1], {
@@ -45,8 +45,8 @@ export const EditorialBackdrop: React.FC<{
   const scale = interpolate(p, [0, 1], [zoomFrom, zoomTo]);
   const tx = interpolate(p, [0, 1], [0, panX]);
   const ty = interpolate(p, [0, 1], [0, panY]);
-  const driftX = noise2D("eb_x", frame * 0.007, 0.2) * 3.5;
-  const driftY = noise2D("eb_y", 0.4, frame * 0.007) * 2.5;
+  const driftX = noise2D("eb_x", frame * 0.011, 0.2) * 8;
+  const driftY = noise2D("eb_y", 0.4, frame * 0.011) * 5;
 
   return (
     <AbsoluteFill style={{ overflow: "hidden", background: T.colors.bg }}>
@@ -57,7 +57,7 @@ export const EditorialBackdrop: React.FC<{
           height: "100%",
           objectFit: "cover",
           transform: `translate(${tx + driftX}px, ${ty + driftY}px) scale(${scale})`,
-          filter: `brightness(${brightness}) contrast(1.09) saturate(${saturate})${
+          filter: `brightness(${brightness}) contrast(1.06) saturate(${saturate})${
             blurPx > 0 ? ` blur(${blurPx}px)` : ""
           }`,
         }}
@@ -66,7 +66,7 @@ export const EditorialBackdrop: React.FC<{
       <AbsoluteFill
         style={{
           background:
-            "linear-gradient(135deg, rgba(245,176,65,0.08) 0%, rgba(0,0,0,0) 48%, rgba(12,10,9,0.28) 100%)",
+            "linear-gradient(135deg, rgba(245,176,65,0.12) 0%, rgba(0,0,0,0) 48%, rgba(28,22,18,0.22) 100%)",
           mixBlendMode: "soft-light",
           pointerEvents: "none",
         }}
@@ -74,7 +74,7 @@ export const EditorialBackdrop: React.FC<{
       {/* Top & bottom readability scrims (borderless — no dark caption boxes!) */}
       <AbsoluteFill
         style={{
-          background: `linear-gradient(180deg, rgba(7,5,4,${topScrim}) 0%, rgba(7,5,4,0) 20%, rgba(7,5,4,0) 64%, rgba(7,5,4,${bottomScrim}) 100%)`,
+          background: `linear-gradient(180deg, rgba(16,13,10,${topScrim}) 0%, rgba(16,13,10,0) 22%, rgba(16,13,10,0) 68%, rgba(14,11,9,${bottomScrim}) 100%)`,
           pointerEvents: "none",
         }}
       />
@@ -82,7 +82,7 @@ export const EditorialBackdrop: React.FC<{
       <AbsoluteFill
         style={{
           background:
-            "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 44%, rgba(5,4,3,0.68) 100%)",
+            "radial-gradient(ellipse at 50% 48%, rgba(0,0,0,0) 48%, rgba(10,8,6,0.44) 100%)",
           pointerEvents: "none",
         }}
       />

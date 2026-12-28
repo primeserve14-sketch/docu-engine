@@ -1,0 +1,299 @@
+{
+  "fps": 30,
+  "durationSec": 596.036,
+  "totalFrames": 17881,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "fromFrame": 0,
+      "toFrame": 634,
+      "fromSec": 0.0,
+      "toSec": 21.12
+    },
+    {
+      "id": "s02_punch_eggs",
+      "fromFrame": 634,
+      "toFrame": 856,
+      "fromSec": 21.12,
+      "toSec": 28.54
+    },
+    {
+      "id": "s03_npr_abby",
+      "fromFrame": 856,
+      "toFrame": 1573,
+      "fromSec": 28.54,
+      "toSec": 52.42
+    },
+    {
+      "id": "s04_grocery_doubled",
+      "fromFrame": 1573,
+      "toFrame": 1903,
+      "fromSec": 52.42,
+      "toSec": 63.42
+    },
+    {
+      "id": "s05_who_is_tapping",
+      "fromFrame": 1903,
+      "toFrame": 2464,
+      "fromSec": 63.42,
+      "toSec": 82.14
+    },
+    {
+      "id": "s06_inflation_squeeze",
+      "fromFrame": 2464,
+      "toFrame": 2860,
+      "fromSec": 82.14,
+      "toSec": 95.34
+    },
+    {
+      "id": "s07_pain_of_paying",
+      "fromFrame": 2860,
+      "toFrame": 3740,
+      "fromSec": 95.34,
+      "toSec": 124.66
+    },
+    {
+      "id": "s08_stacking_calendar",
+      "fromFrame": 3740,
+      "toFrame": 4295,
+      "fromSec": 124.66,
+      "toSec": 143.18
+    },
+    {
+      "id": "s09_overspend_bars",
+      "fromFrame": 4295,
+      "toFrame": 4843,
+      "fromSec": 143.18,
+      "toSec": 161.42
+    },
+    {
+      "id": "s10_pymnts_stacking",
+      "fromFrame": 4843,
+      "toFrame": 5559,
+      "fromSec": 161.42,
+      "toSec": 185.3
+    },
+    {
+      "id": "s11_late_payments_trend",
+      "fromFrame": 5559,
+      "toFrame": 6315,
+      "fromSec": 185.3,
+      "toSec": 210.5
+    },
+    {
+      "id": "s12_no_late_fees",
+      "fromFrame": 6315,
+      "toFrame": 6762,
+      "fromSec": 210.5,
+      "toSec": 225.4
+    },
+    {
+      "id": "s13_two_pipes",
+      "fromFrame": 6762,
+      "toFrame": 7735,
+      "fromSec": 225.4,
+      "toSec": 257.84
+    },
+    {
+      "id": "s14_apr_trap",
+      "fromFrame": 7735,
+      "toFrame": 8650,
+      "fromSec": 257.84,
+      "toSec": 288.34
+    },
+    {
+      "id": "s15_phantom_punch",
+      "fromFrame": 8650,
+      "toFrame": 9005,
+      "fromSec": 288.34,
+      "toSec": 300.16
+    },
+    {
+      "id": "s16_ny_fed_19t",
+      "fromFrame": 9005,
+      "toFrame": 9674,
+      "fromSec": 300.16,
+      "toSec": 322.46
+    },
+    {
+      "id": "s17_credit_blindspot",
+      "fromFrame": 9674,
+      "toFrame": 10807,
+      "fromSec": 322.46,
+      "toSec": 360.22
+    },
+    {
+      "id": "s18_150b_global",
+      "fromFrame": 10807,
+      "toFrame": 11540,
+      "fromSec": 360.22,
+      "toSec": 384.66
+    },
+    {
+      "id": "s19_uk_fca_ruling",
+      "fromFrame": 11540,
+      "toFrame": 12416,
+      "fromSec": 384.66,
+      "toSec": 413.88
+    },
+    {
+      "id": "s20_fca_before_after",
+      "fromFrame": 12416,
+      "toFrame": 13158,
+      "fromSec": 413.88,
+      "toSec": 438.6
+    },
+    {
+      "id": "s21_fair_balance",
+      "fromFrame": 13158,
+      "toFrame": 14031,
+      "fromSec": 438.6,
+      "toSec": 467.7
+    },
+    {
+      "id": "s22_lendingtree_reasons",
+      "fromFrame": 14031,
+      "toFrame": 14467,
+      "fromSec": 467.7,
+      "toSec": 482.24
+    },
+    {
+      "id": "s23_villain_guardrails",
+      "fromFrame": 14467,
+      "toFrame": 15839,
+      "fromSec": 482.24,
+      "toSec": 527.96
+    },
+    {
+      "id": "s24_outro_full",
+      "fromFrame": 15839,
+      "toFrame": 17881,
+      "fromSec": 527.96,
+      "toSec": 596.036
+    }
+  ],
+  "triggers": {
+    "s01_split": 376,
+    "s01_25": 478,
+    "s01_zero": 512,
+    "s01_taps": 598,
+    "s02_eggs": 719,
+    "s02_weeks": 807,
+    "s03_npr": 1120,
+    "s03_insane": 1259,
+    "s03_alone": 1515,
+    "s04_29": 1640,
+    "s04_14": 1800,
+    "s04_doubled": 1859,
+    "s05_genz": 2062,
+    "s05_parents": 2122,
+    "s05_100k": 2200,
+    "s06_33": 2525,
+    "s06_oxygen": 2801,
+    "s07_pain": 3090,
+    "s07_3000": 3493,
+    "s07_brake": 3692,
+    "s08_klarna": 3963,
+    "s08_affirm": 4056,
+    "s08_afterpay": 4148,
+    "s08_paypal": 4240,
+    "s09_68": 4451,
+    "s09_83": 4676,
+    "s09_75": 4797,
+    "s10_63": 5014,
+    "s10_3plus": 5220,
+    "s10_pymnts": 5300,
+    "s10_89": 5435,
+    "s11_47": 5672,
+    "s11_41": 5781,
+    "s11_34": 5843,
+    "s11_half": 5912,
+    "s12_91": 6655,
+    "s13_pipe1": 6874,
+    "s13_2pct": 7057,
+    "s13_6pct": 7256,
+    "s13_comm": 7654,
+    "s14_pipe2": 7741,
+    "s14_longer": 7981,
+    "s14_36": 8184,
+    "s14_avg": 8306,
+    "s15_phantom": 8960,
+    "s16_19t": 9196,
+    "s16_5t": 9294,
+    "s17_2000": 10088,
+    "s17_600": 10370,
+    "s18_150b": 10856,
+    "s18_london": 11030,
+    "s18_toronto": 11046,
+    "s18_aus": 11293,
+    "s18_uk": 11322,
+    "s19_fca": 11630,
+    "s19_loophole": 12013,
+    "s19_refund": 12350,
+    "s20_shut": 12485,
+    "s20_afford": 12606,
+    "s20_ombuds": 12846,
+    "s20_sec75": 12928,
+    "s21_wash": 13493,
+    "s21_22": 13576,
+    "s21_beat": 13996,
+    "s22_11": 14084,
+    "s22_effortless": 14256,
+    "s22_predict": 14293,
+    "s23_villain": 14588,
+    "s23_g1": 15089,
+    "s23_g2": 15304,
+    "s23_g3": 15584,
+    "s24_borrows": 15941,
+    "s24_500k": 16226,
+    "s24_rewatch": 16402,
+    "s24_comment": 17353,
+    "s24_sub": 17758
+  },
+  "suppressRanges": [
+    {
+      "fromFrame": 634,
+      "toFrame": 856
+    },
+    {
+      "fromFrame": 8650,
+      "toFrame": 9005
+    },
+    {
+      "fromFrame": 15839,
+      "toFrame": 16214
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "fromFrame": 0,
+      "toFrame": 2464,
+      "durationInFrames": 2464
+    },
+    {
+      "id": "c2",
+      "fromFrame": 2464,
+      "toFrame": 6315,
+      "durationInFrames": 3851
+    },
+    {
+      "id": "c3",
+      "fromFrame": 6315,
+      "toFrame": 11540,
+      "durationInFrames": 5225
+    },
+    {
+      "id": "c4",
+      "fromFrame": 11540,
+      "toFrame": 15839,
+      "durationInFrames": 4299
+    },
+    {
+      "id": "c5",
+      "fromFrame": 15839,
+      "toFrame": 17881,
+      "durationInFrames": 2042
+    }
+  ]
+}

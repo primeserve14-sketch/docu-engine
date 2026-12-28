@@ -236,15 +236,15 @@ export const ThreeBranchFlow: React.FC<{
 }> = ({ rootLabel, headline, branches }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const minTrig = Math.min(...branches.map((b) => b.triggerFrame));
-  const lineProg = interpolate(frame, [Math.max(0, minTrig - 14), minTrig + 20], [0, 1], {
-    ...CLAMP,
-    easing: T.ease.inOut,
-  });
+  const progFor = (tf: number) =>
+    interpolate(frame, [Math.max(0, tf - 10), tf + 12], [0, 1], {
+      ...CLAMP,
+      easing: T.ease.inOut,
+    });
 
-  const p1 = evolvePath(lineProg, "M 780 18 L 240 120");
-  const p2 = evolvePath(lineProg, "M 780 18 L 780 120");
-  const p3 = evolvePath(lineProg, "M 780 18 L 1320 120");
+  const p1 = evolvePath(progFor(branches[0].triggerFrame), "M 780 18 L 240 120");
+  const p2 = evolvePath(progFor(branches[1].triggerFrame), "M 780 18 L 780 120");
+  const p3 = evolvePath(progFor(branches[2].triggerFrame), "M 780 18 L 1320 120");
 
   return (
     <div style={{ width: 1560, display: "flex", flexDirection: "column", alignItems: "center" }}>
