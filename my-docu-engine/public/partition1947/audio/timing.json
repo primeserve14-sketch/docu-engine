@@ -1,0 +1,871 @@
+{
+  "voice": "hi-IN-MadhurNeural",
+  "rate": "+16%",
+  "pitch": "-2Hz",
+  "totalDurationSec": 64.224,
+  "fps": 30,
+  "durationInFrames": 1927,
+  "beats": [
+    {
+      "id": "hook",
+      "text": "1947 में सिर्फ़ एक लाल लकीर ने… एक पूरा देश ही नहीं, करोड़ों ज़िंदगियाँ हमेशा के लिए बाँट दीं।",
+      "start": 0.3,
+      "end": 8.916,
+      "duration": 8.616
+    },
+    {
+      "id": "radcliffe",
+      "text": "ये बंटवारा किया अंग्रेज़ वकील सिरिल रेडक्लिफ़ ने — जो पहले कभी भारत आया ही नहीं था।",
+      "start": 9.156,
+      "end": 15.372,
+      "duration": 6.216
+    },
+    {
+      "id": "timeline",
+      "text": "उसे सिर्फ़ पाँच हफ़्ते — मात्र 36 दिन मिले थे। न ज़मीनी समझ, न पूरा सर्वे, बस पुराने नक़्शे और काग़ज़।",
+      "start": 15.612,
+      "end": 24.228,
+      "duration": 8.616
+    },
+    {
+      "id": "aug17",
+      "text": "हैरानी देखिए — 15 अगस्त 1947 को आज़ादी मिली, पर सरहद कहाँ है? इसका एलान दो दिन बाद, 17 अगस्त को हुआ।",
+      "start": 24.468,
+      "end": 34.524,
+      "duration": 10.056
+    },
+    {
+      "id": "cost",
+      "text": "करीब डेढ़ करोड़ लोग रातों-रात बेघर हुए — इतिहास का सबसे बड़ा पलायन। और अनुमानतः दस से बीस लाख लोगों की जान गई।",
+      "start": 34.764,
+      "end": 43.956,
+      "duration": 9.192
+    },
+    {
+      "id": "three_parts",
+      "text": "और मुल्क दो नहीं, तीन हिस्सों में बँटा था — भारत, पश्चिमी पाकिस्तान, और पूर्वी पाकिस्तान, जो 1971 में बांग्लादेश बना।",
+      "start": 44.196,
+      "end": 53.388,
+      "duration": 9.192
+    },
+    {
+      "id": "outro",
+      "text": "नक़्शे पर एक इंच की लकीर, ज़मीन पर हज़ारों किलोमीटर के ज़ख़्म छोड़ जाती है। यही था 1947 का सच।",
+      "start": 53.628,
+      "end": 62.868,
+      "duration": 9.24
+    }
+  ],
+  "words": [
+    {
+      "beat": "hook",
+      "text": "1947",
+      "start": 0.393,
+      "end": 1.643
+    },
+    {
+      "beat": "hook",
+      "text": "में",
+      "start": 1.643,
+      "end": 1.794
+    },
+    {
+      "beat": "hook",
+      "text": "सिर्फ़",
+      "start": 1.794,
+      "end": 2.128
+    },
+    {
+      "beat": "hook",
+      "text": "एक",
+      "start": 2.182,
+      "end": 2.387
+    },
+    {
+      "beat": "hook",
+      "text": "लाल",
+      "start": 2.397,
+      "end": 2.667
+    },
+    {
+      "beat": "hook",
+      "text": "लकीर",
+      "start": 2.667,
+      "end": 3.022
+    },
+    {
+      "beat": "hook",
+      "text": "ने",
+      "start": 3.022,
+      "end": 3.27
+    },
+    {
+      "beat": "hook",
+      "text": "एक",
+      "start": 4.136,
+      "end": 4.33
+    },
+    {
+      "beat": "hook",
+      "text": "पूरा",
+      "start": 4.352,
+      "end": 4.686
+    },
+    {
+      "beat": "hook",
+      "text": "देश",
+      "start": 4.686,
+      "end": 4.998
+    },
+    {
+      "beat": "hook",
+      "text": "ही",
+      "start": 4.998,
+      "end": 5.095
+    },
+    {
+      "beat": "hook",
+      "text": "नहीं",
+      "start": 5.095,
+      "end": 5.483
+    },
+    {
+      "beat": "hook",
+      "text": "करोड़ों",
+      "start": 5.656,
+      "end": 6.043
+    },
+    {
+      "beat": "hook",
+      "text": "ज़िंदगियाँ",
+      "start": 6.044,
+      "end": 6.582
+    },
+    {
+      "beat": "hook",
+      "text": "हमेशा",
+      "start": 6.582,
+      "end": 6.992
+    },
+    {
+      "beat": "hook",
+      "text": "के",
+      "start": 7.013,
+      "end": 7.175
+    },
+    {
+      "beat": "hook",
+      "text": "लिए",
+      "start": 7.197,
+      "end": 7.369
+    },
+    {
+      "beat": "hook",
+      "text": "बाँट",
+      "start": 7.369,
+      "end": 7.649
+    },
+    {
+      "beat": "hook",
+      "text": "दीं",
+      "start": 7.66,
+      "end": 8.015
+    },
+    {
+      "beat": "radcliffe",
+      "text": "ये",
+      "start": 9.249,
+      "end": 9.443
+    },
+    {
+      "beat": "radcliffe",
+      "text": "बंटवारा",
+      "start": 9.443,
+      "end": 9.939
+    },
+    {
+      "beat": "radcliffe",
+      "text": "किया",
+      "start": 9.939,
+      "end": 10.24
+    },
+    {
+      "beat": "radcliffe",
+      "text": "अंग्रेज़",
+      "start": 10.262,
+      "end": 10.704
+    },
+    {
+      "beat": "radcliffe",
+      "text": "वकील",
+      "start": 10.704,
+      "end": 11.113
+    },
+    {
+      "beat": "radcliffe",
+      "text": "सिरिल",
+      "start": 11.113,
+      "end": 11.415
+    },
+    {
+      "beat": "radcliffe",
+      "text": "रेडक्लिफ़",
+      "start": 11.415,
+      "end": 11.846
+    },
+    {
+      "beat": "radcliffe",
+      "text": "ने",
+      "start": 11.846,
+      "end": 12.062
+    },
+    {
+      "beat": "radcliffe",
+      "text": "जो",
+      "start": 12.32,
+      "end": 12.493
+    },
+    {
+      "beat": "radcliffe",
+      "text": "पहले",
+      "start": 12.493,
+      "end": 12.827
+    },
+    {
+      "beat": "radcliffe",
+      "text": "कभी",
+      "start": 12.859,
+      "end": 13.15
+    },
+    {
+      "beat": "radcliffe",
+      "text": "भारत",
+      "start": 13.172,
+      "end": 13.516
+    },
+    {
+      "beat": "radcliffe",
+      "text": "आया",
+      "start": 13.581,
+      "end": 13.85
+    },
+    {
+      "beat": "radcliffe",
+      "text": "ही",
+      "start": 13.85,
+      "end": 14.001
+    },
+    {
+      "beat": "radcliffe",
+      "text": "नहीं",
+      "start": 14.001,
+      "end": 14.238
+    },
+    {
+      "beat": "radcliffe",
+      "text": "था",
+      "start": 14.238,
+      "end": 14.508
+    },
+    {
+      "beat": "timeline",
+      "text": "उसे",
+      "start": 15.705,
+      "end": 15.953
+    },
+    {
+      "beat": "timeline",
+      "text": "सिर्फ़",
+      "start": 15.953,
+      "end": 16.276
+    },
+    {
+      "beat": "timeline",
+      "text": "पाँच",
+      "start": 16.276,
+      "end": 16.61
+    },
+    {
+      "beat": "timeline",
+      "text": "हफ़्ते",
+      "start": 16.61,
+      "end": 17.031
+    },
+    {
+      "beat": "timeline",
+      "text": "मात्र",
+      "start": 17.192,
+      "end": 17.591
+    },
+    {
+      "beat": "timeline",
+      "text": "36",
+      "start": 17.612,
+      "end": 18.097
+    },
+    {
+      "beat": "timeline",
+      "text": "दिन",
+      "start": 18.097,
+      "end": 18.259
+    },
+    {
+      "beat": "timeline",
+      "text": "मिले",
+      "start": 18.281,
+      "end": 18.539
+    },
+    {
+      "beat": "timeline",
+      "text": "थे",
+      "start": 18.572,
+      "end": 18.83
+    },
+    {
+      "beat": "timeline",
+      "text": "न",
+      "start": 19.696,
+      "end": 19.89
+    },
+    {
+      "beat": "timeline",
+      "text": "ज़मीनी",
+      "start": 19.89,
+      "end": 20.235
+    },
+    {
+      "beat": "timeline",
+      "text": "समझ",
+      "start": 20.235,
+      "end": 20.644
+    },
+    {
+      "beat": "timeline",
+      "text": "न",
+      "start": 20.677,
+      "end": 20.849
+    },
+    {
+      "beat": "timeline",
+      "text": "पूरा",
+      "start": 20.849,
+      "end": 21.172
+    },
+    {
+      "beat": "timeline",
+      "text": "सर्वे",
+      "start": 21.172,
+      "end": 21.571
+    },
+    {
+      "beat": "timeline",
+      "text": "बस",
+      "start": 21.668,
+      "end": 21.927
+    },
+    {
+      "beat": "timeline",
+      "text": "पुराने",
+      "start": 21.927,
+      "end": 22.315
+    },
+    {
+      "beat": "timeline",
+      "text": "नक़्शे",
+      "start": 22.315,
+      "end": 22.702
+    },
+    {
+      "beat": "timeline",
+      "text": "और",
+      "start": 22.756,
+      "end": 22.918
+    },
+    {
+      "beat": "timeline",
+      "text": "काग़ज़",
+      "start": 22.918,
+      "end": 23.392
+    },
+    {
+      "beat": "aug17",
+      "text": "हैरानी",
+      "start": 24.561,
+      "end": 24.96
+    },
+    {
+      "beat": "aug17",
+      "text": "देखिए",
+      "start": 24.992,
+      "end": 25.434
+    },
+    {
+      "beat": "aug17",
+      "text": "15 अगस्त 1947",
+      "start": 25.488,
+      "end": 27.535
+    },
+    {
+      "beat": "aug17",
+      "text": "को",
+      "start": 27.535,
+      "end": 27.665
+    },
+    {
+      "beat": "aug17",
+      "text": "आज़ादी",
+      "start": 27.708,
+      "end": 28.16
+    },
+    {
+      "beat": "aug17",
+      "text": "मिली",
+      "start": 28.16,
+      "end": 28.408
+    },
+    {
+      "beat": "aug17",
+      "text": "पर",
+      "start": 28.505,
+      "end": 28.699
+    },
+    {
+      "beat": "aug17",
+      "text": "सरहद",
+      "start": 28.699,
+      "end": 29.065
+    },
+    {
+      "beat": "aug17",
+      "text": "कहाँ",
+      "start": 29.098,
+      "end": 29.378
+    },
+    {
+      "beat": "aug17",
+      "text": "है",
+      "start": 29.389,
+      "end": 29.658
+    },
+    {
+      "beat": "aug17",
+      "text": "इसका",
+      "start": 30.761,
+      "end": 31.041
+    },
+    {
+      "beat": "aug17",
+      "text": "एलान",
+      "start": 31.095,
+      "end": 31.494
+    },
+    {
+      "beat": "aug17",
+      "text": "दो",
+      "start": 31.494,
+      "end": 31.709
+    },
+    {
+      "beat": "aug17",
+      "text": "दिन",
+      "start": 31.709,
+      "end": 31.882
+    },
+    {
+      "beat": "aug17",
+      "text": "बाद",
+      "start": 31.903,
+      "end": 32.216
+    },
+    {
+      "beat": "aug17",
+      "text": "17 अगस्त",
+      "start": 32.334,
+      "end": 33.164
+    },
+    {
+      "beat": "aug17",
+      "text": "को",
+      "start": 33.186,
+      "end": 33.315
+    },
+    {
+      "beat": "aug17",
+      "text": "हुआ",
+      "start": 33.315,
+      "end": 33.617
+    },
+    {
+      "beat": "cost",
+      "text": "करीब",
+      "start": 34.857,
+      "end": 35.191
+    },
+    {
+      "beat": "cost",
+      "text": "डेढ़",
+      "start": 35.191,
+      "end": 35.471
+    },
+    {
+      "beat": "cost",
+      "text": "करोड़",
+      "start": 35.504,
+      "end": 35.848
+    },
+    {
+      "beat": "cost",
+      "text": "लोग",
+      "start": 35.849,
+      "end": 36.129
+    },
+    {
+      "beat": "cost",
+      "text": "रातों-रात",
+      "start": 36.129,
+      "end": 36.754
+    },
+    {
+      "beat": "cost",
+      "text": "बेघर",
+      "start": 36.754,
+      "end": 37.131
+    },
+    {
+      "beat": "cost",
+      "text": "हुए",
+      "start": 37.131,
+      "end": 37.411
+    },
+    {
+      "beat": "cost",
+      "text": "इतिहास",
+      "start": 37.551,
+      "end": 38.079
+    },
+    {
+      "beat": "cost",
+      "text": "का",
+      "start": 38.079,
+      "end": 38.208
+    },
+    {
+      "beat": "cost",
+      "text": "सबसे",
+      "start": 38.208,
+      "end": 38.596
+    },
+    {
+      "beat": "cost",
+      "text": "बड़ा",
+      "start": 38.596,
+      "end": 38.844
+    },
+    {
+      "beat": "cost",
+      "text": "पलायन",
+      "start": 38.844,
+      "end": 39.308
+    },
+    {
+      "beat": "cost",
+      "text": "और",
+      "start": 40.163,
+      "end": 40.292
+    },
+    {
+      "beat": "cost",
+      "text": "अनुमानतः",
+      "start": 40.335,
+      "end": 40.982
+    },
+    {
+      "beat": "cost",
+      "text": "दस",
+      "start": 40.982,
+      "end": 41.24
+    },
+    {
+      "beat": "cost",
+      "text": "से",
+      "start": 41.24,
+      "end": 41.423
+    },
+    {
+      "beat": "cost",
+      "text": "बीस",
+      "start": 41.424,
+      "end": 41.747
+    },
+    {
+      "beat": "cost",
+      "text": "लाख",
+      "start": 41.747,
+      "end": 42.048
+    },
+    {
+      "beat": "cost",
+      "text": "लोगों",
+      "start": 42.049,
+      "end": 42.393
+    },
+    {
+      "beat": "cost",
+      "text": "की",
+      "start": 42.404,
+      "end": 42.533
+    },
+    {
+      "beat": "cost",
+      "text": "जान",
+      "start": 42.577,
+      "end": 42.792
+    },
+    {
+      "beat": "cost",
+      "text": "गई",
+      "start": 42.824,
+      "end": 43.083
+    },
+    {
+      "beat": "three_parts",
+      "text": "और",
+      "start": 44.289,
+      "end": 44.44
+    },
+    {
+      "beat": "three_parts",
+      "text": "मुल्क",
+      "start": 44.472,
+      "end": 44.742
+    },
+    {
+      "beat": "three_parts",
+      "text": "दो",
+      "start": 44.763,
+      "end": 44.957
+    },
+    {
+      "beat": "three_parts",
+      "text": "नहीं",
+      "start": 44.957,
+      "end": 45.313
+    },
+    {
+      "beat": "three_parts",
+      "text": "तीन",
+      "start": 45.41,
+      "end": 45.701
+    },
+    {
+      "beat": "three_parts",
+      "text": "हिस्सों",
+      "start": 45.701,
+      "end": 46.056
+    },
+    {
+      "beat": "three_parts",
+      "text": "में",
+      "start": 46.056,
+      "end": 46.207
+    },
+    {
+      "beat": "three_parts",
+      "text": "बँटा",
+      "start": 46.207,
+      "end": 46.541
+    },
+    {
+      "beat": "three_parts",
+      "text": "था",
+      "start": 46.552,
+      "end": 46.8
+    },
+    {
+      "beat": "three_parts",
+      "text": "भारत",
+      "start": 46.972,
+      "end": 47.371
+    },
+    {
+      "beat": "three_parts",
+      "text": "पश्चिमी",
+      "start": 47.446,
+      "end": 47.91
+    },
+    {
+      "beat": "three_parts",
+      "text": "पाकिस्तान",
+      "start": 47.931,
+      "end": 48.556
+    },
+    {
+      "beat": "three_parts",
+      "text": "और",
+      "start": 48.761,
+      "end": 48.901
+    },
+    {
+      "beat": "three_parts",
+      "text": "पूर्वी",
+      "start": 48.923,
+      "end": 49.289
+    },
+    {
+      "beat": "three_parts",
+      "text": "पाकिस्तान",
+      "start": 49.321,
+      "end": 49.957
+    },
+    {
+      "beat": "three_parts",
+      "text": "जो",
+      "start": 50.076,
+      "end": 50.291
+    },
+    {
+      "beat": "three_parts",
+      "text": "1971",
+      "start": 50.313,
+      "end": 51.401
+    },
+    {
+      "beat": "three_parts",
+      "text": "में",
+      "start": 51.401,
+      "end": 51.541
+    },
+    {
+      "beat": "three_parts",
+      "text": "बांग्लादेश",
+      "start": 51.541,
+      "end": 52.209
+    },
+    {
+      "beat": "three_parts",
+      "text": "बना",
+      "start": 52.209,
+      "end": 52.5
+    },
+    {
+      "beat": "outro",
+      "text": "नक़्शे",
+      "start": 53.721,
+      "end": 54.098
+    },
+    {
+      "beat": "outro",
+      "text": "पर",
+      "start": 54.098,
+      "end": 54.292
+    },
+    {
+      "beat": "outro",
+      "text": "एक",
+      "start": 54.378,
+      "end": 54.605
+    },
+    {
+      "beat": "outro",
+      "text": "इंच",
+      "start": 54.648,
+      "end": 54.874
+    },
+    {
+      "beat": "outro",
+      "text": "की",
+      "start": 54.874,
+      "end": 55.014
+    },
+    {
+      "beat": "outro",
+      "text": "लकीर",
+      "start": 55.025,
+      "end": 55.402
+    },
+    {
+      "beat": "outro",
+      "text": "ज़मीन",
+      "start": 55.628,
+      "end": 55.962
+    },
+    {
+      "beat": "outro",
+      "text": "पर",
+      "start": 55.973,
+      "end": 56.178
+    },
+    {
+      "beat": "outro",
+      "text": "हज़ारों",
+      "start": 56.178,
+      "end": 56.609
+    },
+    {
+      "beat": "outro",
+      "text": "किलोमीटर",
+      "start": 56.609,
+      "end": 57.115
+    },
+    {
+      "beat": "outro",
+      "text": "के",
+      "start": 57.116,
+      "end": 57.277
+    },
+    {
+      "beat": "outro",
+      "text": "ज़ख़्म",
+      "start": 57.277,
+      "end": 57.568
+    },
+    {
+      "beat": "outro",
+      "text": "छोड़",
+      "start": 57.579,
+      "end": 57.848
+    },
+    {
+      "beat": "outro",
+      "text": "जाती",
+      "start": 57.859,
+      "end": 58.193
+    },
+    {
+      "beat": "outro",
+      "text": "है",
+      "start": 58.193,
+      "end": 58.462
+    },
+    {
+      "beat": "outro",
+      "text": "यही",
+      "start": 59.63,
+      "end": 59.932
+    },
+    {
+      "beat": "outro",
+      "text": "था",
+      "start": 59.953,
+      "end": 60.169
+    },
+    {
+      "beat": "outro",
+      "text": "1947",
+      "start": 60.201,
+      "end": 61.527
+    },
+    {
+      "beat": "outro",
+      "text": "का",
+      "start": 61.559,
+      "end": 61.667
+    },
+    {
+      "beat": "outro",
+      "text": "सच",
+      "start": 61.667,
+      "end": 61.979
+    }
+  ]
+}
