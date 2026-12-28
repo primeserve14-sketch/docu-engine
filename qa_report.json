@@ -1,0 +1,15 @@
+{
+  "video": "out/episodes/ep01_bnpl_2min/ep01_bnpl_2min_1080x1920.mp4",
+  "mode": "9:16",
+  "resolution": "1080x1920",
+  "fps": "30/1",
+  "videoDurationSec": 124.933,
+  "audioDurationSec": 124.949,
+  "avSyncDeltaMs": 15.67,
+  "lufs": -14.3,
+  "truePeakDb": -1.24,
+  "blackSegments": 0,
+  "contactSheet": "out/episodes/ep01_bnpl_2min/qa/qa_contact_sheet.jpg",
+  "techPass": true,
+  "failures": []
+}
