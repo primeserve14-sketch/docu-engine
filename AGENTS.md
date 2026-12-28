@@ -48,22 +48,28 @@ YouTube's **Inauthentic Content** policy penalizes mass-produced, generic, templ
    - Benchmark: **Johnny Harris, MagnatesMedia, CNBC Make It, Economics Explained**.
    - **Strictly Banned Phrases:** `"In today's fast-paced world"`, `"Let's dive in"`, `"Delve into"`, `"It's important to note"`, `"In conclusion"`, `"Buckle up"`, or robotic listicles.
    - Verified stats with dates/sources, natural contractions, spoken rhythm, dry wit, and micro-tension loops every 20–30s.
-2. **Voiceover & Audio Mix:**
+2. **Voiceover & Audio Mix (Multi-Act Documentary Score + Foley SFX):**
    - **NEVER** use flat/robotic TTS for English YouTube episodes. Sync strictly to the user-uploaded human or ElevenLabs voiceover.
    - Align word-level timings with **Whisper / faster-whisper / WhisperX** (millisecond precision), always merging split numeric tokens (`$500,000`, `36.6%`, `60.8%`) and proofreading typos before rendering.
-   - Mix topic-matched instrumental BGM ducked cleanly under speech + subtle peak-aligned CC0 SFX (`my-docu-engine/public/sfx/`), mastered to **-14 LUFS** (`true peak <= -1.0 dBTP`).
-3. **Visuals & Editing (Zero Static Slides, Zero Cookie-Cutter Templates):**
-   - Visual beat evolves every **2–4 seconds** with purposeful storytelling.
-   - Combine:
-     - **Pure-code 2D animated cartoon characters / custom Remotion motion graphics** acting out each narrative beat.
-     - **Animated data charts & graphs** (U-curves, bar comparisons, waterfalls, stat counters with `tabular-nums`) ONLY when data is spoken — never overlapping characters or captions.
-     - **Real documentary proof photos/maps** from Wikipedia / Wikimedia Commons with `Source: Wikimedia Commons` credit and gentle Ken Burns motion (slow zoom/pan, never jarring camera pumping).
-4. **Viral Kinetic Captions:**
+   - **NEVER** use a flat, barely audible drone. Mix a **real layered multi-act investigative documentary BGM** (matching `Partition1947`: tense pulse → dramatic reveal swell → serious analytical bed → grounded closing resolve) cleanly sidechain-ducked under speech + **synced tactile CC0 SFX** (`paper_slide`, `marker_swipe`, `stamp_hit`, `whoosh`, `pop`, `sub_boom`) via `my-docu-engine/public/sfx/` & `src/docu16x9/FoleySfx.tsx`, mastered to **`-14.0 LUFS`** (`true peak <= -1.0 dBTP`).
+3. **Locked Visual Standard: `16:9` `Partition1947` Cinematic Documentary (`1920×1080`, `30fps`):**
+   - **DROP CARTOON / EMPTY-DARK-VOID DEFAULT:** `9:16` flat cartoon figures on empty dark screens are retired. **90%+ of every episode MUST be real documentary visuals** (Dhruv Rathee × Johnny Harris × MagnatesMedia). Use 2D illustration ONLY for rare beats that genuinely require a quick visual metaphor.
+   - **Full-Bleed Real Backgrounds + Smooth Ken Burns:** Every scene MUST sit over a rich full-bleed `16:9` high-res photographic/archival backdrop (Wikipedia / Wikimedia Commons PD/CC0/CC-BY, dark moody editorial grade, subtle vignette, grain, smooth continuous zoom-in / zoom-out / slow pan). **>30% empty pure-dark void = automatic QA FAIL.**
+   - **Framed Archival Source / Newspaper Cutouts (NO tiny monospace pills!):** Every cited stat/report renders as a tactile pinned paper/newspaper cutout (`#F4F0E6`, visible border, masking tape strip, layered drop shadow, slight 3D tilt, real publication masthead + date, crisp headline, optional red slam stamp, animated yellow/crimson highlighter sweep synced to the exact spoken word, and clean source credit line underneath).
+   - **Widescreen Data Diagrams & Timelines:** Crisp `16:9` timeline comparisons, 3-branch flow diagrams, live spotlight bar charts, and `tabular-nums` stat counters layered cleanly over DSLR-blurred full-bleed backdrops — never frozen flat boxes.
+   - **Giant Kinetic Typography Punchlines:** On rhetorical punchlines, shocking reactions, or transitions without a chart/cutout, trigger full-screen bold kinetic typography over a darkened blurred backdrop (**suppressing bottom captions during that range** so nothing overlaps).
+4. **Viral Kinetic Captions (Borderless Studio Fonts):**
    - Bold studio fonts: **`Archivo Black`** / **`DM Sans Bold`** (via `@remotion/google-fonts` or bundled `.woff2`). **NEVER** use `DejaVu Sans` for English episodes.
-   - **NO ugly dark background boxes**, **NO blurry neon glow**. Use crisp dark outline/stroke + soft drop shadow in the bottom safe zone.
+   - **NO ugly dark background boxes**, **NO blurry neon glow**. Use crisp dark outline (`paintOrder: "stroke fill"`) + soft drop shadow in the bottom safe zone.
    - Active spoken word highlights in **golden-amber (`#F5B041` / `#E8A838`)**; key numbers & power words scale-pop in **bold crimson red (`#E63946` / `#D9383A`)**.
-5. **AI Disclosure Note:**
-   - When an episode includes any realistic AI-generated visual portraying real-world people or events, remind the user to enable YouTube's **Altered/Synthetic Content disclosure** box at upload (disclosure alone does not block monetization).
+   - **Suppressed cleanly** during giant kinetic punchline takeovers.
+5. **Permanent Anti-Glitch Engineering Rules (Non-Negotiable):**
+   - **Word-Exact Whisper Sync (Zero Premature Reveals):** NEVER hardcode card/chart/cutout trigger frames. Every reveal, bar fill, stamp slam, and highlighter sweep MUST bind directly to `faster-whisper` word timestamps (`word_start_ms ± 100ms`) via `src/docu16x9/sync.ts`.
+   - **Max `1.5s–2.5s` Visual Beat Rule:** Never let any frame sit static for **`> 2.5s`**. Every `1.5–2.5s` must introduce visible motion or a new beat (camera zoom shift, photo cut, highlight sweep, badge pop, chart spotlight shift, or kinetic takeover).
+   - **Layered Multi-Act BGM + Synced Foley SFX (`-14 LUFS`):** Exact foley cue fired on the same frame as each visual action.
+   - **Strict `qa_gate.py` Auto-FAIL Enforcement:** Fails automatically on (a) visual trigger drift **`> 150ms`** from mapped Whisper word, (b) static hold **`> 2.5s`**, (c) **`> 30%`** empty dark void in any scene, or (d) any Wikimedia asset missing proper `license`/`author`/`sourceUrl` attribution.
+6. **AI Disclosure Note:**
+   - When an episode includes any realistic AI-generated visual portraying real-world people or events (never fake faces of real interviewees like NPR shoppers!), remind the user to enable YouTube's **Altered/Synthetic Content disclosure** box at upload (disclosure alone does not block monetization).
 
 ---
 
@@ -75,21 +81,22 @@ YouTube's **Inauthentic Content** policy penalizes mass-produced, generic, templ
 | `neuro-retention-psychologist` | `.agents/skills/neuro-retention-psychologist/SKILL.md` | Brain & attention audit: prediction error, Zeigarnik loops, loss aversion, cognitive load, peak-end |
 | `netflix-docu-craft` | `.agents/skills/netflix-docu-craft/SKILL.md` | Dhruv Rathee × Nitish Rajput × Mighty Monk × ZEM TV × Johnny Harris × Netflix visual & pacing blueprint |
 | `human-docu-writer` | `.agents/skills/human-docu-writer/SKILL.md` | Writing/editing 10-min full-arc (Hook → Issue → System → Solution → Conclusion) English scripts |
-| `visual-story-director` | `.agents/skills/visual-story-director/SKILL.md` | Beat sheets, 2D characters, Remotion graphics, charts, Wikimedia proof |
-| `viral-kinetic-captions` | `.agents/skills/viral-kinetic-captions/SKILL.md` | Whisper alignment, token merging (`$500,000`), studio-font kinetic captions |
+| `visual-story-director` | `.agents/skills/visual-story-director/SKILL.md` | Locked 16:9 `Partition1947`-style direction: Wikimedia full-bleed photos, `#F4F0E6` cutouts, charts, punchlines |
+| `viral-kinetic-captions` | `.agents/skills/viral-kinetic-captions/SKILL.md` | Whisper alignment, token merging (`$500,000`), borderless captions + kinetic suppression |
 | `youtube-policy-monetization-guard` | `.agents/skills/youtube-policy-monetization-guard/SKILL.md` | Pre-render audit: Advertiser-Friendly (no yellow `$`), Inauthentic Content, Copyright/Fair Use, AI disclosure |
-| `ypp-honesty-quality-gate` | `.agents/skills/ypp-honesty-quality-gate/SKILL.md` | Automated `qa_gate.py` + contact-sheet QA + **STRICT 100/100 Zero-Defect Gate** |
+| `ypp-honesty-quality-gate` | `.agents/skills/ypp-honesty-quality-gate/SKILL.md` | Automated `qa_gate.py` (sync drift, static hold, void %, credits) + contact-sheet QA + **STRICT 100/100 Gate** |
 | `funnel-shorts-repurposer` | `.agents/skills/funnel-shorts-repurposer/SKILL.md` | Cutting 2–3 high-retention `9:16` Shorts per episode funneling back to long-form |
 
 Also preserve and respect existing engine skills inside `my-docu-engine/.agents/skills/` (Remotion official docs/best-practices) and `my-docu-engine/.claude/skills/` (`motion-direction`, `sound-design`, `video-rules`, `remotion-motion-graphics`, `coldframe`).
 
-### Production Scripts & Installed Packages
+### Reusable `16:9` Engine Kit, Scripts & Installed Packages
+- **Reusable `16:9` Documentary Kit (`my-docu-engine/src/docu16x9/`):** `theme.ts`, `sync.ts`, `EditorialBackdrop.tsx`, `SourceCutout.tsx`, `KineticPunchline.tsx`, `DocuCharts.tsx`, `BorderlessCaptions.tsx`, `FoleySfx.tsx`, `index.ts`.
 - **Installed Remotion studio packages (`my-docu-engine/package.json`):** `@remotion/google-fonts`, `@remotion/captions`, `@remotion/shapes`, `@remotion/motion-blur`, `@remotion/paths`, `@remotion/transitions`, `@remotion/noise`, `@remotion/media-utils`.
 - **Installed Python aligner:** `faster-whisper` (`1.2.1`, CPU `int8`).
 - **Automation scripts (`my-docu-engine/scripts/`):**
   - `align_whisper.py` — millisecond word timings + currency/percent token merging (`$500,000`, `£100K`, `36.6%`) + `.srt` export
   - `mix_audio.py` — `ffmpeg sidechaincompress` auto-ducking + 2-pass `loudnorm` (`-14.0 LUFS`, `≤ -1.0 dBTP`)
-  - `qa_gate.py` — automated `ffprobe`, A/V sync (`≤ 50ms`), decode check, `blackdetect`, `loudnorm`, `4×4` contact sheet
+  - `qa_gate.py` — automated `ffprobe`, A/V sync (`≤ 50ms`), decode check, `blackdetect`, `loudnorm`, **trigger sync drift (`≤ 150ms`), static hold (`≤ 2.5s`), dark void (`≤ 30%`), credits attribution check**, and `4×4` contact sheet
   - `fetch_wikimedia_proof.py` — ≥1280px commercial-safe PD/CC0/CC-BY Wikimedia photo fetcher + auto `credits.json`
 
 ---
@@ -103,10 +110,14 @@ Also preserve and respect existing engine skills inside `my-docu-engine/.agents/
   - Concatenate verified chunks losslessly with `ffmpeg -f concat -safe 0 -c copy` + final audio loudness check.
 - **Automated QA Before Delivery (Mandatory):**
   - TypeScript check: `npx tsc --noEmit 2>&1 | grep -v Composition.tsx` → **0 errors**.
-  - Run `python3 scripts/qa_gate.py <out.mp4> --mode 16:9` → **must exit `0`**:
+  - Run `python3 scripts/qa_gate.py <out.mp4> --mode 16:9 --sync-manifest <triggers.json> --credits <credits.json>` → **must exit `0`**:
     - `1920×1080` (16:9) or `1080×1920` (9:16), `30fps`, `yuv420p`, `aac 48kHz stereo`
     - Full bitstream decode: **0 errors**
     - A/V sync delta: **≤ 50 ms**
+    - Visual trigger drift vs Whisper word: **≤ 150 ms**
+    - Max consecutive static hold: **≤ 2.5 s**
+    - Empty pure-dark void per sampled frame: **≤ 30%**
+    - Wikimedia attribution: **100% present (`license`, `author`, `sourceUrl`)**
     - Zero unintended black frames (`blackdetect`)
     - Loudness: **`-14.0 ± 1.0 LUFS`**, true peak **`≤ -1.0 dBTP`**
   - Open and **visually inspect** `qa_contact_sheet.jpg` with the image viewer.

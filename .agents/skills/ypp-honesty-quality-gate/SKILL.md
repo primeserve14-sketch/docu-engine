@@ -17,37 +17,33 @@ Based on YouTube's Inauthentic Content policy (July 2025/2026 updates):
 - [ ] **Source Attribution:** Real numbers carry verified source tags on screen + full Source Sheet in description; Wikimedia images credited.
 - [ ] **AI Disclosure Reminder:** Flag any realistic AI-generated depiction of real-world people/events so the creator ticks YouTube's **Altered/Synthetic Content** upload checkbox.
 
-## 2. Automated Technical QA Pipeline (Run Every Time!)
+## 2. Automated Technical QA Pipeline (`qa_gate.py` — Run Every Time!)
 
-Run these exact checks on every rendered chunk and final concatenated MP4:
+Run the upgraded automated QA gate on every rendered chunk and final concatenated MP4:
 
 ```bash
 # 1. TypeScript strict check (ignore legacy Composition.tsx only)
 npx tsc --noEmit 2>&1 | grep -v Composition.tsx || true
 
-# 2. Stream specs & exact duration (video vs audio <= 50ms delta)
-ffprobe -v error -show_entries stream=codec_name,width,height,pix_fmt,r_frame_rate,sample_rate,channels,duration -of default=noprint_wrappers=1 out.mp4
-
-# 3. Full bitstream decode (MUST return 0 errors)
-ffmpeg -v error -i out.mp4 -f null -
-
-# 4. Black frame detection (MUST report zero unintended black segments)
-ffmpeg -v info -i out.mp4 -vf "blackdetect=d=0.1:pix_th=0.05" -an -f null - 2>&1 | grep black_start || echo "NO_BLACK_FRAMES"
-
-# 5. Loudness check (Target: -14.0 ± 1.0 LUFS, true peak <= -1.0 dBTP)
-ffmpeg -i out.mp4 -af loudnorm=print_format=json -f null - 2>&1 | tail -n 14
-
-# 6. Contact sheet (visually inspect with image viewer!)
-ffmpeg -y -v error -i out.mp4 -vf "fps=1/5,scale=480:-1,tile=4x4" -frames:v 1 out/qa_contact_sheet.jpg
+# 2. Full automated QA gate (ALL checks auto-FAIL on any violation!)
+python3 scripts/qa_gate.py out.mp4 \
+  --mode 16:9 \
+  --sync-manifest src/episodes/ep01_<slug>/data/sync_manifest.json \
+  --credits public/episodes/ep01_<slug>/credits.json \
+  --out-dir out/qa
 ```
 
-### Hard Technical Pass Criteria
+### Hard Technical Pass Criteria (Auto-FAIL if ANY Misses!)
 - Video: `h264`, `yuv420p`, `1920×1080` (16:9) or `1080×1920` (9:16), `30fps`
-- Audio: `aac`, `48000 Hz`, stereo, `-14.0 ± 1.0 LUFS`, true peak `≤ -1.0 dBTP`
-- A/V sync delta: **`≤ 0.050s` (50 ms)**
+- Audio: `aac`, `48000 Hz`, stereo, **`-14.0 ± 1.0 LUFS`**, true peak **`≤ -1.0 dBTP`**
+- A/V sync delta: **`≤ 50 ms`**
+- **Visual trigger sync drift (`--sync-manifest`):** **`≤ 150 ms`** vs mapped `faster-whisper` word timestamp (`word_start_ms`). Zero premature reveals!
+- **Static hold detector:** max consecutive near-identical frames **`≤ 2.5 s`** (1.5–2.5s visual beat law).
+- **Empty dark void detector:** no sampled scene frame may exceed **`30%`** pure empty dark void (`luma < 12` non-photographic void).
+- **Wikimedia attribution (`--credits`):** 100% of fetched assets must contain non-empty `license`, `author`, and `sourceUrl` (PD/CC0/CC-BY only).
 - Decode errors: **`0`**
 - Unintended black frames: **`0`**
-- Visual contact sheet: **Actually opened and inspected** — zero overlaps, zero cut-off captions, zero fallback fonts, zero ugly dark boxes, proper Wikimedia credits.
+- Visual contact sheet: **Actually opened and inspected** — zero overlaps, zero cut-off captions, zero fallback fonts, zero ugly dark boxes, proper framed `#F4F0E6` cutouts & Wikimedia credits.
 
 ## 3. STRICT 100/100 Zero-Defect Gate (1% Flaw = BLOCK & REPORT!)
 
@@ -56,13 +52,13 @@ No video passes on "good enough" or 80%. **Every single category must hit 100% p
 | Category | Required Pass Standard |
 |---|---|
 | **Hook & CTR Packaging** | Title + thumbnail complement, 0–30s pays off click immediately, strong curiosity gap |
-| **Full 10-Min Narrative Arc** | Complete Hook → Issue → System → Solution → Conclusion with zero abrupt mid-video feel |
-| **Research & Human Feel** | Web-verified 2025–2026 primary sources, zero banned AI phrases, natural human cadence |
-| **Visual Craft & Variety** | 2–4s visual beats, balanced 2D chars + charts + Wikimedia proof, smooth Ken Burns, zero overlap |
-| **Kinetic Captions** | `Archivo Black`/`DM Sans`, merged `$500,000`/`£100K`/`36.6%` tokens, zero boxes, tight Whisper sync |
-| **Audio & Mix** | Human/ElevenLabs VO, `sidechaincompress` ducked BGM, CC0 SFX, `-14.0 ± 1.0 LUFS`, `≤ -1.0 dBTP` |
+| **Full 10-Min Narrative Arc** | Complete Hook → Issue → System → Regulation → Guardrails → Conclusion with zero abrupt mid-video feel |
+| **Research & Human Feel** | Web-verified 2025–2026 primary sources, zero banned AI phrases, legal caveats exact (e.g. UK Section 75 `£100–£30K`) |
+| **Visual Craft (`16:9` Locked)** | 90%+ real Wikimedia full-bleed photos + Ken Burns, framed `#F4F0E6` cutouts, DSLR-blurred charts, giant kinetic punchlines, **`≤ 2.5s`** beat law, **`≤ 30%`** void |
+| **Kinetic Captions** | `Archivo Black`/`DM Sans`, merged `$500,000`/`£100K`/`36.6%` tokens, borderless, suppressed during punchlines, **`≤ 150ms`** sync drift |
+| **Audio & Mix** | Human/ElevenLabs VO, multi-act investigative BGM (`sidechaincompress`), synced CC0 foley SFX, `-14.0 ± 1.0 LUFS`, `≤ -1.0 dBTP` |
 | **YouTube Policy Guard** | `youtube-policy-monetization-guard` returned `100% CLEARED TO RENDER` (no yellow `$`, PD/CC assets, disclaimer) |
-| **Tech QA (`qa_gate.py`)** | `0` TS errors, `0` decode errors, `0` black frames, A/V sync `≤ 50ms`, contact sheet visually inspected |
+| **Tech QA (`qa_gate.py`)** | `0` TS errors, `0` decode errors, `0` black frames, A/V sync `≤ 50ms`, sync drift `≤ 150ms`, static hold `≤ 2.5s`, void `≤ 30%`, credits 100%, contact sheet visually inspected |
 
 - **100/100 (All 8 PASS):** Approved for Google Drive delivery & upload.
 - **< 100 (Even 1 Minor Flaw):** **BLOCK DELIVERY.** Report exact timestamp + defect + fix plan to the user, patch, re-render affected chunk, re-verify, and re-check until 100/100 PASS.

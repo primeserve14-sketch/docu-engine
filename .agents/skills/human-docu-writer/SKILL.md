@@ -46,14 +46,15 @@ Every ~55–75 words, close one small question AND open the next:
 - *"So fine, just move somewhere cheaper, right? Except when people do the math, a different tax shows up."*
 - *"Here's the part that actually explains why a £100,000 salary can feel worse than £99,000."*
 
-## 5. Factual Integrity & Source Inline Table
+## 5. Factual Integrity, Legal Precision & Source Inline Table
 
 Every script MUST end with a compact **Fact & Source Sheet**:
 - Claim / Exact Number | Geography & Year | Primary Source URL or Report Name | Spoken Wording (`estimate` / `median` / `effective rate` — never conflate marginal vs effective tax!)
-- Flag any composite persona explicitly in the script (e.g., *"Take a realistic combined household in San Francisco..."*) so we never fabricate fake real-world people.
+- **Exact legal/regulatory qualifiers required:** e.g., when citing UK **Section 75** Consumer Credit Act protection, explicitly state *"on single items over £100 (up to £30,000)"* and scope FCA rules to *third-party interest-free agreements taken out on or after July 15, 2026*. Never imply a named survey stat came from a different survey.
+- Flag any composite persona explicitly in the script (e.g., *"Take a realistic combined household in San Francisco..."*) so we never fabricate fake real-world people. Never generate AI faces pretending to be real named interviewees.
 
-## 6. Output Format for Production Handoff
+## 6. Output Format for Production Handoff (ElevenLabs / Studio Mic)
 
 Deliver two clean artifacts per episode:
-1. **`VO_SCRIPT.txt`** — Pure spoken words only, paragraph-paced with natural breath pauses, ready to read or record in ElevenLabs/studio mic (no stage directions mixed into spoken text!).
-2. **`BEAT_SCRIPT.md`** — Time-estimated script paired side-by-side with `[VISUAL]` cues (character action / chart / Wikimedia proof photo), `[SFX]`, and `[SOURCE]` notes so `visual-story-director` can build Remotion scenes cleanly.
+1. **`VO_SCRIPT.txt`** — Pure spoken words only, split cleanly into 3 recording chunks (`chunk1`, `chunk2`, `chunk3` for ~3–4 min each) so the creator can record 1 merged MP3 or 3 separate MP3s in ElevenLabs/studio mic with zero stage directions mixed into spoken text.
+2. **`BEAT_SCRIPT.md`** — Time-estimated script paired side-by-side with `[VISUAL]` cues (Wikimedia full-bleed photo / `#F4F0E6` framed source cutout / DSLR-blurred chart / giant kinetic punchline), `[SFX]` (`paper_slide`, `marker_swipe`, `stamp_hit`, `whoosh`, `pop`, `sub_boom`), and `[SOURCE]` notes so `visual-story-director` binds every visual strictly to `faster-whisper` word timestamps.

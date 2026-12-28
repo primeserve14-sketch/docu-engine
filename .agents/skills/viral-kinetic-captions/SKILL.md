@@ -61,12 +61,21 @@ const scale = isActive && isPower ? 1 + 0.12 * popSpring : isActive ? 1.03 : 1;
 ```
 Always use `paintOrder: "stroke fill"` so outlines never eat into thin strokes on `DM Sans` or `Archivo Black`. Always clamp spring/interpolation values so nothing pops before `word.start`.
 
-## 5. Pre-Render Caption Checklist
+## 5. Suppression During Giant Kinetic Punchlines (Mandatory!)
+
+Whenever a full-screen `KineticPunchline` takeover plays (rhetorical punchline, shocking twist, or section divider):
+- **Suppress bottom `BorderlessCaptions` cleanly** by passing `suppressRanges={[{ fromFrame, toFrame }]}` into `<BorderlessCaptions />`.
+- **NEVER** let bottom captions appear simultaneously underneath giant full-screen typography.
+- Bind `fromFrame` / `toFrame` directly to the Whisper timestamps of the punchline words (`±100ms` precision via `src/docu16x9/sync.ts`).
+
+## 6. Pre-Render Caption Checklist
 
 - [ ] Font is `Archivo Black` or `DM Sans Bold` (verified visually on rendered PNG — NOT fallback `DejaVu Sans`).
-- [ ] Zero background rectangle box, zero blurry neon glow.
-- [ ] Split numbers merged cleanly (`$500,000`, `36.6%`, `60.8%`).
+- [ ] Zero background rectangle box, zero blurry neon glow (`paintOrder: "stroke fill"` + drop shadow).
+- [ ] Split numbers merged cleanly (`$500,000`, `£100K`, `36.6%`).
 - [ ] Zero typos, zero proper-noun errors, zero orphan lines.
 - [ ] Active words amber (`#F5B041`), power/number words crimson (`#E63946`) with subtle crisp pop.
-- [ ] Zero overlap with characters, charts, or source tags across contact sheet frames.
+- [ ] Bottom captions suppressed during every `KineticPunchline` takeover range.
+- [ ] Visual trigger drift verified **`≤ 150ms`** via `qa_gate.py --sync-manifest`.
+- [ ] Zero overlap with cutouts, charts, or source credits across contact sheet frames.
 - [ ] Clean `.srt` exported alongside rendered MP4.
