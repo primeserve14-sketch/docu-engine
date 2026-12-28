@@ -1,0 +1,126 @@
+# AGENTS.md — Tier-1 US/UK Documentary Production Engine
+
+> **Repository Root:** `primeserve14-sketch/docu-engine`
+> **Remotion Engine:** `my-docu-engine/` (Remotion `4.0.551`, React `19.3.1`, TypeScript `5.9.3`, Coldframe CI)
+> **Operator Environment:** Android phone (Realme P4) via Antigravity Remote Agents + GitHub (CPU-only cloud sandbox, 4 CPU / 15 GB RAM)
+
+---
+
+## 1. Mission & Hard Deadline (34-Day YPP Sprint)
+
+- **Hard Deadline:** **January 31, 2027 (23:59 UTC)** — lock in legacy YouTube Partner Program (YPP) full ad revenue entry threshold (**1,000 subscribers + 4,000 valid public long-form watch hours** in the last 365 days).
+- **What Changes on February 1, 2027** (verified via YouTube Help `answer/12843009` & YouTube Blog):
+  - Full ad/Premium YPP entry **doubles** for new channels to **8,000 qualified watch hours** (last 365 days) OR **20M qualified Shorts views** (last 90 days) + 1,000 subscribers.
+  - Shorts Feed watch hours **do not count** toward the 4,000-hour long-form threshold.
+  - **Operational Buffer:** YouTube's Earn tab can take **48–72 hours** to reflect qualified watch hours — aim to cross 4,000 hours by **January 27–28, 2027** so the application submits cleanly before Feb 1.
+- **Target Math:**
+  - At **5 min AVD**: 4,000 hrs ≈ **48,000 long-form views**.
+  - At **8 min AVD**: 4,000 hrs ≈ **30,000 long-form views**.
+  - Strategy: **8–12 min** long-form documentaries (mid-roll eligible) + **2–3 Shorts** per episode funneling traffic back to the full video via Related Video links.
+
+### Weekly Sprint Schedule (Dec 28, 2026 → Jan 31, 2027)
+| Week | Dates | Deliverable |
+|---|---|---|
+| **Week 1** | Dec 28 – Jan 3 | Lock `AGENTS.md` + 5 skills, ship **Ep 1** (`8–12 min`: `$500K Paycheck-to-Paycheck`) + 2–3 funnel Shorts |
+| **Week 2** | Jan 4 – Jan 10 | Ship **Ep 2** (high-CTR US/UK money/economics mystery); audit Ep 1 CTR & 30s retention, upgrade hooks |
+| **Week 3** | Jan 11 – Jan 17 | Ship **Ep 3** + **Ep 4** (double down on winning CTR angle) |
+| **Week 4–5** | Jan 18 – Jan 31 | Ship **Ep 5** + **Ep 6**; title/thumbnail/playlist optimization → cross 4,000 hrs & 1,000 subs → submit YPP |
+
+---
+
+## 2. Target Audience — Tier-1 English Only
+
+- **Primary Markets:** **#1 United States**, **#2 United Kingdom**, **Secondary: Canada & Australia**.
+- **Target Viewer:** 22–45-year-old English-speaking professionals curious about money, wealth psychology, housing, taxes, and hidden economic systems.
+- **Native Western Framing (Non-Negotiable):**
+  - Use **100% natural US/UK English** inside video scripts, titles, captions, and on-screen graphics. Zero Hinglish or Indian phrasing inside English episodes.
+  - Anchor stories in real Western institutions, cities, and verified data: Federal Reserve, Goldman Sachs, IRS, HMRC, Wall Street, BLS, ONS, NYC, San Francisco, London, Toronto, Sydney.
+  - Use **`$`** and **`£`** accurately with real rounded figures and cited years/sources.
+  - Every episode ships with: **3–5 high-CTR title options**, **1–2 thumbnail concepts**, **a 0–30s hook**, and **bingeable end-screen/playlist handoff**.
+
+---
+
+## 3. Zero-AI Feel & 100% Human Touch (YPP Safe)
+
+YouTube's **Inauthentic Content** policy penalizes mass-produced, generic, templated AI content. Every episode MUST look and sound unmistakably human-crafted:
+
+1. **Writing (Zero AI Clichés):**
+   - Benchmark: **Johnny Harris, MagnatesMedia, CNBC Make It, Economics Explained**.
+   - **Strictly Banned Phrases:** `"In today's fast-paced world"`, `"Let's dive in"`, `"Delve into"`, `"It's important to note"`, `"In conclusion"`, `"Buckle up"`, or robotic listicles.
+   - Verified stats with dates/sources, natural contractions, spoken rhythm, dry wit, and micro-tension loops every 20–30s.
+2. **Voiceover & Audio Mix:**
+   - **NEVER** use flat/robotic TTS for English YouTube episodes. Sync strictly to the user-uploaded human or ElevenLabs voiceover.
+   - Align word-level timings with **Whisper / faster-whisper / WhisperX** (millisecond precision), always merging split numeric tokens (`$500,000`, `36.6%`, `60.8%`) and proofreading typos before rendering.
+   - Mix topic-matched instrumental BGM ducked cleanly under speech + subtle peak-aligned CC0 SFX (`my-docu-engine/public/sfx/`), mastered to **-14 LUFS** (`true peak <= -1.0 dBTP`).
+3. **Visuals & Editing (Zero Static Slides, Zero Cookie-Cutter Templates):**
+   - Visual beat evolves every **2–4 seconds** with purposeful storytelling.
+   - Combine:
+     - **Pure-code 2D animated cartoon characters / custom Remotion motion graphics** acting out each narrative beat.
+     - **Animated data charts & graphs** (U-curves, bar comparisons, waterfalls, stat counters with `tabular-nums`) ONLY when data is spoken — never overlapping characters or captions.
+     - **Real documentary proof photos/maps** from Wikipedia / Wikimedia Commons with `Source: Wikimedia Commons` credit and gentle Ken Burns motion (slow zoom/pan, never jarring camera pumping).
+4. **Viral Kinetic Captions:**
+   - Bold studio fonts: **`Archivo Black`** / **`DM Sans Bold`** (via `@remotion/google-fonts` or bundled `.woff2`). **NEVER** use `DejaVu Sans` for English episodes.
+   - **NO ugly dark background boxes**, **NO blurry neon glow**. Use crisp dark outline/stroke + soft drop shadow in the bottom safe zone.
+   - Active spoken word highlights in **golden-amber (`#F5B041` / `#E8A838`)**; key numbers & power words scale-pop in **bold crimson red (`#E63946` / `#D9383A`)**.
+5. **AI Disclosure Note:**
+   - When an episode includes any realistic AI-generated visual portraying real-world people or events, remind the user to enable YouTube's **Altered/Synthetic Content disclosure** box at upload (disclosure alone does not block monetization).
+
+---
+
+## 4. Modular Skills Index (Read Before Executing!)
+
+| Skill | Path | When to Invoke |
+|---|---|---|
+| `tier1-topic-ctr-radar` | `.agents/skills/tier1-topic-ctr-radar/SKILL.md` | Topic selection, US/UK/CA/AU outlier framing, titles, thumbnails, 0–30s hooks |
+| `netflix-docu-craft` | `.agents/skills/netflix-docu-craft/SKILL.md` | Dhruv Rathee × Nitish Rajput × Mighty Monk × ZEM TV × Johnny Harris × Netflix visual & pacing blueprint |
+| `human-docu-writer` | `.agents/skills/human-docu-writer/SKILL.md` | Writing/editing 10-min full-arc (Hook → Issue → System → Solution → Conclusion) English scripts |
+| `visual-story-director` | `.agents/skills/visual-story-director/SKILL.md` | Beat sheets, 2D characters, Remotion graphics, charts, Wikimedia proof |
+| `viral-kinetic-captions` | `.agents/skills/viral-kinetic-captions/SKILL.md` | Whisper alignment, token merging (`$500,000`), studio-font kinetic captions |
+| `youtube-policy-monetization-guard` | `.agents/skills/youtube-policy-monetization-guard/SKILL.md` | Pre-render audit: Advertiser-Friendly (no yellow `$`), Inauthentic Content, Copyright/Fair Use, AI disclosure |
+| `ypp-honesty-quality-gate` | `.agents/skills/ypp-honesty-quality-gate/SKILL.md` | Automated `qa_gate.py` + contact-sheet QA + **STRICT 100/100 Zero-Defect Gate** |
+| `funnel-shorts-repurposer` | `.agents/skills/funnel-shorts-repurposer/SKILL.md` | Cutting 2–3 high-retention `9:16` Shorts per episode funneling back to long-form |
+
+Also preserve and respect existing engine skills inside `my-docu-engine/.agents/skills/` (Remotion official docs/best-practices) and `my-docu-engine/.claude/skills/` (`motion-direction`, `sound-design`, `video-rules`, `remotion-motion-graphics`, `coldframe`).
+
+### Production Scripts & Installed Packages
+- **Installed Remotion studio packages (`my-docu-engine/package.json`):** `@remotion/google-fonts`, `@remotion/captions`, `@remotion/shapes`, `@remotion/motion-blur`, `@remotion/paths`, `@remotion/transitions`, `@remotion/noise`, `@remotion/media-utils`.
+- **Installed Python aligner:** `faster-whisper` (`1.2.1`, CPU `int8`).
+- **Automation scripts (`my-docu-engine/scripts/`):**
+  - `align_whisper.py` — millisecond word timings + currency/percent token merging (`$500,000`, `£100K`, `36.6%`) + `.srt` export
+  - `mix_audio.py` — `ffmpeg sidechaincompress` auto-ducking + 2-pass `loudnorm` (`-14.0 LUFS`, `≤ -1.0 dBTP`)
+  - `qa_gate.py` — automated `ffprobe`, A/V sync (`≤ 50ms`), decode check, `blackdetect`, `loudnorm`, `4×4` contact sheet
+  - `fetch_wikimedia_proof.py` — ≥1280px commercial-safe PD/CC0/CC-BY Wikimedia photo fetcher + auto `credits.json`
+
+---
+
+## 5. Hardware, Chunking & Delivery Workflow (STRICT 100/100 ZERO-DEFECT GATE)
+
+- **Never start a heavy full render without explicit user confirmation.**
+- **Pre-Render Policy Audit:** Run `youtube-policy-monetization-guard` on the script + asset list BEFORE rendering. Even **1% risk** = STOP, report to user, fix, and re-audit.
+- **Restart-Safe Chunks (CPU Cloud Sandbox):**
+  - Build and render 8–12 minute episodes in **60–180 second chunks** (`chunks/ep01_c01.mp4`, etc.) or via GitHub Actions **Coldframe** (`.github/workflows/coldframe.yml`).
+  - Concatenate verified chunks losslessly with `ffmpeg -f concat -safe 0 -c copy` + final audio loudness check.
+- **Automated QA Before Delivery (Mandatory):**
+  - TypeScript check: `npx tsc --noEmit 2>&1 | grep -v Composition.tsx` → **0 errors**.
+  - Run `python3 scripts/qa_gate.py <out.mp4> --mode 16:9` → **must exit `0`**:
+    - `1920×1080` (16:9) or `1080×1920` (9:16), `30fps`, `yuv420p`, `aac 48kHz stereo`
+    - Full bitstream decode: **0 errors**
+    - A/V sync delta: **≤ 50 ms**
+    - Zero unintended black frames (`blackdetect`)
+    - Loudness: **`-14.0 ± 1.0 LUFS`**, true peak **`≤ -1.0 dBTP`**
+  - Open and **visually inspect** `qa_contact_sheet.jpg` with the image viewer.
+  - **STRICT 100/100 ZERO-DEFECT GATE:** Every single criterion (hook, narrative arc, verified web sources, visuals, captions, audio, YPP/advertiser safety, tech QA) must pass at **100% — zero glitches, zero shortcuts**. If even **1% flaw** exists, **BLOCK delivery**, report the exact timestamped defect to the user, update it together, re-render the affected chunk, and re-verify before approving.
+- **Delivery (Android Phone Friendly):**
+  - **Primary:** Upload finished `.mp4`, `.mp3`, thumbnail `.png`, and `.srt` to connected **Google Drive** (best for files > 50–100 MB and direct mobile playback).
+  - **Secondary:** Commit small source code, scripts, manifests, and `.srt` to GitHub. Never commit `node_modules/` or huge raw renders to `main`.
+
+---
+
+## 6. Repository Safety & Existing Compositions
+
+- Keep existing compositions in `my-docu-engine/src/Root.tsx` working unless asked to change them (`DhruvDocu16x9`, `DhruvDocu9x16`, `Partition1947`, `TestShort`, `TechExplainer`, `Story2D`, `QuoteReel`, `StickmanScene`).
+- Store each new English episode in isolated folders:
+  - Code: `my-docu-engine/src/episodes/ep01_<slug>/`
+  - Assets: `my-docu-engine/public/episodes/ep01_<slug>/`
+  - Outputs: `my-docu-engine/out/episodes/ep01_<slug>/`
+- Note: `my-docu-engine/AGENTS.md` contains legacy notes for the earlier Hindi `DhruvDocu` factory. For the Tier-1 English channel sprint, **this root `AGENTS.md` is the master rulebook**.
