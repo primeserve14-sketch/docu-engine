@@ -1,0 +1,52 @@
+{
+  "origDurationSec": 595.988,
+  "newDurationSec": 603.788,
+  "totalInsertedSec": 7.8,
+  "fadeMs": 25,
+  "breaks": [
+    {
+      "id": "part01",
+      "label": "PART 01",
+      "title": "THE $25 GROCERY TRAP",
+      "origCutSec": 28.32,
+      "pauseSec": 1.8,
+      "startSec": 28.32,
+      "endSec": 30.12,
+      "afterPhrase": "You will still be paying for them six weeks from now.",
+      "beforePhrase": "A few years ago, buy now pay later..."
+    },
+    {
+      "id": "part02",
+      "label": "PART 02",
+      "title": "HOW \"0% INTEREST\" MAKES BILLIONS",
+      "origCutSec": 199.65,
+      "pauseSec": 2.0,
+      "startSec": 201.45,
+      "endSec": 203.45,
+      "afterPhrase": "Almost half of everyone using the product.",
+      "beforePhrase": "Wait a second. If almost half the customers are stumbling..."
+    },
+    {
+      "id": "part03",
+      "label": "PART 03",
+      "title": "THE $150B PHANTOM DEBT",
+      "origCutSec": 287.9,
+      "pauseSec": 2.0,
+      "startSec": 291.7,
+      "endSec": 293.7,
+      "afterPhrase": "one thumb-tap away.",
+      "beforePhrase": "Now zoom out, because this stopped being just a personal budgeting headache..."
+    },
+    {
+      "id": "part04",
+      "label": "PART 04",
+      "title": "THE CONCLUSION: 3 RULES TO WIN",
+      "origCutSec": 438.14,
+      "pauseSec": 2.0,
+      "startSec": 443.94,
+      "endSec": 445.94,
+      "afterPhrase": "credit card holders have relied on for decades.",
+      "beforePhrase": "Now, to be completely fair\u2014because every honest story has two sides..."
+    }
+  ]
+}

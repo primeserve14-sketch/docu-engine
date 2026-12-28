@@ -163,6 +163,40 @@ def check_credits(path: str) -> tuple[int, list[str]]:
     return len(items), issues
 
 
+def run_pro_viewer_audit(words_path: str | None, timeline_path: str | None, kit_dir: str | None) -> tuple[dict, list[str]]:
+    """Rule 7 pro_viewer_audit: caption gaps > 2.5s during speech, chapter breaks, and '?' placeholder presence."""
+    issues: list[str] = []
+    meta: dict = {"captionGapsOver2_5s": 0, "chapterBreaks": 0, "mysteryPlaceholderReady": False}
+    breaks: list[dict] = []
+    if timeline_path and os.path.exists(timeline_path):
+        tl = json.load(open(timeline_path, encoding="utf-8"))
+        breaks = tl.get("chapterBreaks", [])
+        meta["chapterBreaks"] = len(breaks)
+    if words_path and os.path.exists(words_path):
+        raw = json.load(open(words_path, encoding="utf-8"))
+        words = raw.get("words", raw if isinstance(raw, list) else [])
+        def in_break(t0: float, t1: float) -> bool:
+            return any(float(b["startSec"]) - 0.5 <= t0 <= float(b["endSec"]) + 0.5 or (t0 <= float(b["startSec"]) and t1 >= float(b["endSec"])) for b in breaks)
+        gaps = []
+        for i in range(len(words) - 1):
+            a = float(words[i]["end"])
+            b = float(words[i + 1]["start"])
+            if b - a > 2.5 and not in_break(a, b):
+                gaps.append({"fromSec": round(a, 2), "toSec": round(b, 2), "gapSec": round(b - a, 2)})
+        meta["captionGapsOver2_5s"] = len(gaps)
+        for g in gaps:
+            issues.append(f"Caption gap FAIL: {g['gapSec']}s silent gap during speech at {g['fromSec']}s -> {g['toSec']}s > 2.5s")
+    if kit_dir and os.path.isdir(kit_dir):
+        dc = os.path.join(kit_dir, "DocuCharts.tsx")
+        if os.path.exists(dc):
+            txt = open(dc, encoding="utf-8").read()
+            has_q = ("REVEALING..." in txt) and ("?" in txt)
+            meta["mysteryPlaceholderReady"] = has_q
+            if not has_q:
+                issues.append("Empty multi-column void FAIL: DocuCharts.tsx missing '?' mystery placeholder")
+    return meta, issues
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video")
@@ -177,6 +211,10 @@ def main():
     ap.add_argument("--static-diff-thresh", type=float, default=1.2)
     ap.add_argument("--max-void-ratio", type=float, default=0.30)
     ap.add_argument("--void-luma-thresh", type=int, default=12)
+    ap.add_argument("--pro-viewer-audit", action="store_true", help="Enforce strict -14.0 +/- 0.5 LUFS, TP <= -1.2 dBTP, caption gaps, and mystery '?' checks")
+    ap.add_argument("--words", default=None, help="Whisper words JSON for caption gap check")
+    ap.add_argument("--timeline", default=None, help="Episode timeline JSON for chapterBreaks check")
+    ap.add_argument("--kit-dir", default=None, help="Path to src/docu16x9/ for structural audit")
     args = ap.parse_args()
 
     os.makedirs(args.out_dir, exist_ok=True)
@@ -245,16 +283,19 @@ def main():
         ln = json.loads(m.group(0))
         lufs = float(ln["input_i"])
         tp = float(ln["input_tp"])
-        if abs(lufs - args.target_lufs) > 1.0:
-            failures.append(f"Loudness {lufs:.2f} LUFS outside {args.target_lufs} ± 1.0 LUFS")
-        if tp > -1.0:
-            failures.append(f"True peak {tp:.2f} dBTP > -1.0 dBTP")
+        lufs_tol = 0.5 if args.pro_viewer_audit else 1.0
+        tp_lim = -1.2 if args.pro_viewer_audit else -1.0
+        if abs(lufs - args.target_lufs) > lufs_tol:
+            failures.append(f"Loudness {lufs:.2f} LUFS outside {args.target_lufs} ± {lufs_tol} LUFS")
+        if tp > tp_lim:
+            failures.append(f"True peak {tp:.2f} dBTP > {tp_lim} dBTP")
 
-    # 5. Static hold check (max 2.5s rule)
+    # 5. Static hold check
+    max_static_limit = args.max_static_sec
     max_static_sec, static_at_sec = measure_static_holds(args.video, diff_thresh=args.static_diff_thresh)
-    if max_static_sec > args.max_static_sec:
+    if max_static_sec > max_static_limit:
         failures.append(
-            f"Static hold FAIL: {max_static_sec:.2f}s static near t={static_at_sec}s > {args.max_static_sec:.2f}s limit"
+            f"Static hold FAIL: {max_static_sec:.2f}s static near t={static_at_sec}s > {max_static_limit:.2f}s limit"
         )
 
     # 6. Empty dark void check (max 30% rule)
@@ -283,6 +324,12 @@ def main():
             failures.extend(credit_issues)
     elif args.require_credits:
         failures.append("Wikimedia credits check FAIL: --require-credits set but --credits not provided")
+
+    # 8b. Rule 7 pro_viewer_audit (caption gaps, chapter breaks, mystery '?' cards)
+    pro_audit = None
+    if args.pro_viewer_audit or args.words or args.timeline or args.kit_dir:
+        pro_audit, pro_issues = run_pro_viewer_audit(args.words, args.timeline, args.kit_dir)
+        failures.extend(pro_issues)
 
     # 9. Contact sheet (16 evenly spaced frames across full video)
     step = max(1.0, v_dur / 16.0)
@@ -313,6 +360,7 @@ def main():
         "syncTriggersChecked": len(sync_checked),
         "maxSyncDriftMs": max((x["driftMs"] for x in sync_checked), default=0.0),
         "creditsEntriesChecked": credits_count,
+        "proViewerAudit": pro_audit,
         "contactSheet": sheet_path,
         "techPass": len(failures) == 0,
         "failures": failures,

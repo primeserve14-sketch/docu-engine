@@ -1,0 +1,693 @@
+{
+  "maxAllowedDriftMs": 100,
+  "triggers": [
+    {
+      "id": "s01_split",
+      "query": "split your $100",
+      "occurrence": 1,
+      "wordStartMs": 12520,
+      "visualStartMs": 12533,
+      "driftMs": 13
+    },
+    {
+      "id": "s01_25",
+      "query": "$25",
+      "occurrence": 1,
+      "wordStartMs": 15920,
+      "visualStartMs": 15933,
+      "driftMs": 13
+    },
+    {
+      "id": "s01_zero",
+      "query": "Zero interest",
+      "occurrence": 1,
+      "wordStartMs": 17080,
+      "visualStartMs": 17067,
+      "driftMs": -13
+    },
+    {
+      "id": "s01_taps",
+      "query": "2 taps",
+      "occurrence": 1,
+      "wordStartMs": 19920,
+      "visualStartMs": 19933,
+      "driftMs": 13
+    },
+    {
+      "id": "s02_eggs",
+      "query": "eat those eggs",
+      "occurrence": 1,
+      "wordStartMs": 23960,
+      "visualStartMs": 23967,
+      "driftMs": 7
+    },
+    {
+      "id": "s02_weeks",
+      "query": "6 weeks",
+      "occurrence": 1,
+      "wordStartMs": 26900,
+      "visualStartMs": 26900,
+      "driftMs": 0
+    },
+    {
+      "id": "s03_npr",
+      "query": "NPR talked",
+      "occurrence": 1,
+      "wordStartMs": 39120,
+      "visualStartMs": 39133,
+      "driftMs": 13
+    },
+    {
+      "id": "s03_insane",
+      "query": "financing her groceries",
+      "occurrence": 1,
+      "wordStartMs": 43760,
+      "visualStartMs": 43767,
+      "driftMs": 7
+    },
+    {
+      "id": "s03_alone",
+      "query": "nowhere near alone",
+      "occurrence": 1,
+      "wordStartMs": 52300,
+      "visualStartMs": 52300,
+      "driftMs": 0
+    },
+    {
+      "id": "s04_29",
+      "query": "29%",
+      "occurrence": 1,
+      "wordStartMs": 56460,
+      "visualStartMs": 56467,
+      "driftMs": 7
+    },
+    {
+      "id": "s04_14",
+      "query": "14%",
+      "occurrence": 1,
+      "wordStartMs": 61800,
+      "visualStartMs": 61800,
+      "driftMs": 0
+    },
+    {
+      "id": "s04_doubled",
+      "query": "more than doubled",
+      "occurrence": 1,
+      "wordStartMs": 63780,
+      "visualStartMs": 63767,
+      "driftMs": -13
+    },
+    {
+      "id": "s05_genz",
+      "query": "38%",
+      "occurrence": 1,
+      "wordStartMs": 70520,
+      "visualStartMs": 70533,
+      "driftMs": 13
+    },
+    {
+      "id": "s05_parents",
+      "query": "34%",
+      "occurrence": 1,
+      "wordStartMs": 72540,
+      "visualStartMs": 72533,
+      "driftMs": -7
+    },
+    {
+      "id": "s05_100k",
+      "query": "33%",
+      "occurrence": 1,
+      "wordStartMs": 75120,
+      "visualStartMs": 75133,
+      "driftMs": 13
+    },
+    {
+      "id": "s06_33",
+      "query": "jumped 33%",
+      "occurrence": 1,
+      "wordStartMs": 85960,
+      "visualStartMs": 85967,
+      "driftMs": 7
+    },
+    {
+      "id": "s06_oxygen",
+      "query": "feels like oxygen",
+      "occurrence": 1,
+      "wordStartMs": 95180,
+      "visualStartMs": 95167,
+      "driftMs": -13
+    },
+    {
+      "id": "s07_pain",
+      "query": "pain of paying",
+      "occurrence": 1,
+      "wordStartMs": 104800,
+      "visualStartMs": 104800,
+      "driftMs": 0
+    },
+    {
+      "id": "s07_3000",
+      "query": "$3,000",
+      "occurrence": 1,
+      "wordStartMs": 118240,
+      "visualStartMs": 118233,
+      "driftMs": -7
+    },
+    {
+      "id": "s07_brake",
+      "query": "built-in brake pedal",
+      "occurrence": 1,
+      "wordStartMs": 124880,
+      "visualStartMs": 124867,
+      "driftMs": -13
+    },
+    {
+      "id": "s08_klarna",
+      "query": "Klarna",
+      "occurrence": 1,
+      "wordStartMs": 133900,
+      "visualStartMs": 133900,
+      "driftMs": 0
+    },
+    {
+      "id": "s08_affirm",
+      "query": "Affirm",
+      "occurrence": 1,
+      "wordStartMs": 137000,
+      "visualStartMs": 137000,
+      "driftMs": 0
+    },
+    {
+      "id": "s08_afterpay",
+      "query": "Afterpay",
+      "occurrence": 1,
+      "wordStartMs": 140080,
+      "visualStartMs": 140067,
+      "driftMs": -13
+    },
+    {
+      "id": "s08_paypal",
+      "query": "PayPal",
+      "occurrence": 1,
+      "wordStartMs": 143120,
+      "visualStartMs": 143133,
+      "driftMs": 13
+    },
+    {
+      "id": "s09_68",
+      "query": "68%",
+      "occurrence": 1,
+      "wordStartMs": 150160,
+      "visualStartMs": 150167,
+      "driftMs": 7
+    },
+    {
+      "id": "s09_83",
+      "query": "83%",
+      "occurrence": 1,
+      "wordStartMs": 157680,
+      "visualStartMs": 157667,
+      "driftMs": -13
+    },
+    {
+      "id": "s09_75",
+      "query": "75%",
+      "occurrence": 1,
+      "wordStartMs": 161700,
+      "visualStartMs": 161700,
+      "driftMs": 0
+    },
+    {
+      "id": "s10_slices",
+      "query": "tiny slices",
+      "occurrence": 1,
+      "wordStartMs": 164540,
+      "visualStartMs": 164533,
+      "driftMs": -7
+    },
+    {
+      "id": "s10_shatters",
+      "query": "illusion shatters",
+      "occurrence": 1,
+      "wordStartMs": 166780,
+      "visualStartMs": 166767,
+      "driftMs": -13
+    },
+    {
+      "id": "s10_63",
+      "query": "63%",
+      "occurrence": 1,
+      "wordStartMs": 168940,
+      "visualStartMs": 168933,
+      "driftMs": -7
+    },
+    {
+      "id": "s10_3plus",
+      "query": "3 or more",
+      "occurrence": 1,
+      "wordStartMs": 175800,
+      "visualStartMs": 175800,
+      "driftMs": 0
+    },
+    {
+      "id": "s10_pymnts",
+      "query": "PYMNTS",
+      "occurrence": 1,
+      "wordStartMs": 178480,
+      "visualStartMs": 178467,
+      "driftMs": -13
+    },
+    {
+      "id": "s10_89",
+      "query": "89%",
+      "occurrence": 1,
+      "wordStartMs": 182960,
+      "visualStartMs": 182967,
+      "driftMs": 7
+    },
+    {
+      "id": "s11_47",
+      "query": "47%",
+      "occurrence": 1,
+      "wordStartMs": 190880,
+      "visualStartMs": 190867,
+      "driftMs": -13
+    },
+    {
+      "id": "s11_41",
+      "query": "41%",
+      "occurrence": 1,
+      "wordStartMs": 194500,
+      "visualStartMs": 194500,
+      "driftMs": 0
+    },
+    {
+      "id": "s11_34",
+      "query": "34%",
+      "occurrence": 1,
+      "wordStartMs": 196560,
+      "visualStartMs": 196567,
+      "driftMs": 7
+    },
+    {
+      "id": "s11_half",
+      "query": "Almost half",
+      "occurrence": 1,
+      "wordStartMs": 198860,
+      "visualStartMs": 198867,
+      "driftMs": 7
+    },
+    {
+      "id": "s12_91",
+      "query": "91%",
+      "occurrence": 1,
+      "wordStartMs": 225620,
+      "visualStartMs": 225633,
+      "driftMs": 13
+    },
+    {
+      "id": "s13_pipe1",
+      "query": "Pipe number 1",
+      "occurrence": 1,
+      "wordStartMs": 232920,
+      "visualStartMs": 232933,
+      "driftMs": 13
+    },
+    {
+      "id": "s13_2pct",
+      "query": "2 or 3%",
+      "occurrence": 1,
+      "wordStartMs": 239020,
+      "visualStartMs": 239033,
+      "driftMs": 13
+    },
+    {
+      "id": "s13_6pct",
+      "query": "6%",
+      "occurrence": 1,
+      "wordStartMs": 245680,
+      "visualStartMs": 245667,
+      "driftMs": -13
+    },
+    {
+      "id": "s13_comm",
+      "query": "sales commission",
+      "occurrence": 1,
+      "wordStartMs": 258940,
+      "visualStartMs": 258933,
+      "driftMs": -7
+    },
+    {
+      "id": "s14_pipe2",
+      "query": "pipe number 2",
+      "occurrence": 1,
+      "wordStartMs": 261840,
+      "visualStartMs": 261833,
+      "driftMs": -7
+    },
+    {
+      "id": "s14_longer",
+      "query": "Longer Monthly Financing",
+      "occurrence": 1,
+      "wordStartMs": 269840,
+      "visualStartMs": 269833,
+      "driftMs": -7
+    },
+    {
+      "id": "s14_36",
+      "query": "36%",
+      "occurrence": 1,
+      "wordStartMs": 276600,
+      "visualStartMs": 276600,
+      "driftMs": 0
+    },
+    {
+      "id": "s14_avg",
+      "query": "average American credit card",
+      "occurrence": 1,
+      "wordStartMs": 280660,
+      "visualStartMs": 280667,
+      "driftMs": 7
+    },
+    {
+      "id": "s15_econ",
+      "query": "Economists have an",
+      "occurrence": 1,
+      "wordStartMs": 299620,
+      "visualStartMs": 299633,
+      "driftMs": 13
+    },
+    {
+      "id": "s15_phantom",
+      "query": "Phantom Debt",
+      "occurrence": 1,
+      "wordStartMs": 304480,
+      "visualStartMs": 304467,
+      "driftMs": -13
+    },
+    {
+      "id": "s16_19t",
+      "query": "$19.1",
+      "occurrence": 1,
+      "wordStartMs": 312320,
+      "visualStartMs": 312333,
+      "driftMs": 13
+    },
+    {
+      "id": "s16_5t",
+      "query": "5 trillion",
+      "occurrence": 1,
+      "wordStartMs": 315600,
+      "visualStartMs": 315600,
+      "driftMs": 0
+    },
+    {
+      "id": "s16b_mort",
+      "query": "your mortgage",
+      "occurrence": 1,
+      "wordStartMs": 319400,
+      "visualStartMs": 319400,
+      "driftMs": 0
+    },
+    {
+      "id": "s16b_car",
+      "query": "car note",
+      "occurrence": 1,
+      "wordStartMs": 320840,
+      "visualStartMs": 320833,
+      "driftMs": -7
+    },
+    {
+      "id": "s16b_student",
+      "query": "student loans",
+      "occurrence": 1,
+      "wordStartMs": 321580,
+      "visualStartMs": 321567,
+      "driftMs": -13
+    },
+    {
+      "id": "s16b_card",
+      "query": "credit card balances",
+      "occurrence": 1,
+      "wordStartMs": 322840,
+      "visualStartMs": 322833,
+      "driftMs": -7
+    },
+    {
+      "id": "s16b_off",
+      "query": "completely off traditional",
+      "occurrence": 1,
+      "wordStartMs": 332160,
+      "visualStartMs": 332167,
+      "driftMs": 7
+    },
+    {
+      "id": "s17_2000",
+      "query": "$2,000",
+      "occurrence": 1,
+      "wordStartMs": 342060,
+      "visualStartMs": 342067,
+      "driftMs": 7
+    },
+    {
+      "id": "s17_600",
+      "query": "$600 a month",
+      "occurrence": 1,
+      "wordStartMs": 351460,
+      "visualStartMs": 351467,
+      "driftMs": 7
+    },
+    {
+      "id": "s18_150b",
+      "query": "$150 billion",
+      "occurrence": 1,
+      "wordStartMs": 367680,
+      "visualStartMs": 367667,
+      "driftMs": -13
+    },
+    {
+      "id": "s18_london",
+      "query": "London or Toronto",
+      "occurrence": 1,
+      "wordStartMs": 373460,
+      "visualStartMs": 373467,
+      "driftMs": 7
+    },
+    {
+      "id": "s18_toronto",
+      "query": "Toronto thinking",
+      "occurrence": 1,
+      "wordStartMs": 374000,
+      "visualStartMs": 374000,
+      "driftMs": 0
+    },
+    {
+      "id": "s18_can",
+      "query": "Canada",
+      "occurrence": 1,
+      "wordStartMs": 381480,
+      "visualStartMs": 381467,
+      "driftMs": -13
+    },
+    {
+      "id": "s18_aus",
+      "query": "Australia",
+      "occurrence": 1,
+      "wordStartMs": 382240,
+      "visualStartMs": 382233,
+      "driftMs": -7
+    },
+    {
+      "id": "s18_uk",
+      "query": "United Kingdom",
+      "occurrence": 1,
+      "wordStartMs": 383200,
+      "visualStartMs": 383200,
+      "driftMs": 0
+    },
+    {
+      "id": "s19_fca",
+      "query": "Financial Conduct Authority",
+      "occurrence": 1,
+      "wordStartMs": 393460,
+      "visualStartMs": 393467,
+      "driftMs": 7
+    },
+    {
+      "id": "s19_loophole",
+      "query": "legal loophole",
+      "occurrence": 1,
+      "wordStartMs": 406240,
+      "visualStartMs": 406233,
+      "driftMs": -7
+    },
+    {
+      "id": "s19_refund",
+      "query": "refund shield",
+      "occurrence": 1,
+      "wordStartMs": 417460,
+      "visualStartMs": 417467,
+      "driftMs": 7
+    },
+    {
+      "id": "s20_shut",
+      "query": "slammed shut",
+      "occurrence": 1,
+      "wordStartMs": 421960,
+      "visualStartMs": 421967,
+      "driftMs": 7
+    },
+    {
+      "id": "s20_afford",
+      "query": "afford the repayments",
+      "occurrence": 1,
+      "wordStartMs": 426000,
+      "visualStartMs": 426000,
+      "driftMs": 0
+    },
+    {
+      "id": "s20_ombuds",
+      "query": "ombudsman",
+      "occurrence": 1,
+      "wordStartMs": 434000,
+      "visualStartMs": 434000,
+      "driftMs": 0
+    },
+    {
+      "id": "s20_sec75",
+      "query": "Section 75",
+      "occurrence": 1,
+      "wordStartMs": 436720,
+      "visualStartMs": 436733,
+      "driftMs": 13
+    },
+    {
+      "id": "s21_wash",
+      "query": "washing machine",
+      "occurrence": 1,
+      "wordStartMs": 457560,
+      "visualStartMs": 457567,
+      "driftMs": 7
+    },
+    {
+      "id": "s21_22",
+      "query": "22%",
+      "occurrence": 1,
+      "wordStartMs": 460320,
+      "visualStartMs": 460333,
+      "driftMs": 13
+    },
+    {
+      "id": "s21_beat",
+      "query": "beat the bank",
+      "occurrence": 1,
+      "wordStartMs": 474320,
+      "visualStartMs": 474333,
+      "driftMs": 13
+    },
+    {
+      "id": "s22_11",
+      "query": "11%",
+      "occurrence": 1,
+      "wordStartMs": 477280,
+      "visualStartMs": 477267,
+      "driftMs": -13
+    },
+    {
+      "id": "s22_effortless",
+      "query": "effortless to tap",
+      "occurrence": 1,
+      "wordStartMs": 483000,
+      "visualStartMs": 483000,
+      "driftMs": 0
+    },
+    {
+      "id": "s22_predict",
+      "query": "predictable",
+      "occurrence": 1,
+      "wordStartMs": 484240,
+      "visualStartMs": 484233,
+      "driftMs": -7
+    },
+    {
+      "id": "s23_villain",
+      "query": "frictionless stacking",
+      "occurrence": 1,
+      "wordStartMs": 494080,
+      "visualStartMs": 494067,
+      "driftMs": -13
+    },
+    {
+      "id": "s23_g1",
+      "query": "First, never finance",
+      "occurrence": 1,
+      "wordStartMs": 510760,
+      "visualStartMs": 510767,
+      "driftMs": 7
+    },
+    {
+      "id": "s23_g2",
+      "query": "Second, keep one",
+      "occurrence": 1,
+      "wordStartMs": 517940,
+      "visualStartMs": 517933,
+      "driftMs": -7
+    },
+    {
+      "id": "s23_g3",
+      "query": "And third, before",
+      "occurrence": 1,
+      "wordStartMs": 527280,
+      "visualStartMs": 527267,
+      "driftMs": -13
+    },
+    {
+      "id": "s24_borrows",
+      "query": "borrows calm",
+      "occurrence": 1,
+      "wordStartMs": 539180,
+      "visualStartMs": 539167,
+      "driftMs": -13
+    },
+    {
+      "id": "s24_500k",
+      "query": "$500,000",
+      "occurrence": 1,
+      "wordStartMs": 548680,
+      "visualStartMs": 548667,
+      "driftMs": -13
+    },
+    {
+      "id": "s24_rewatch",
+      "query": "Wait, before you click",
+      "occurrence": 1,
+      "wordStartMs": 554540,
+      "visualStartMs": 554533,
+      "driftMs": -7
+    },
+    {
+      "id": "s24_hear",
+      "query": "Now, I want to hear",
+      "occurrence": 1,
+      "wordStartMs": 584500,
+      "visualStartMs": 584500,
+      "driftMs": 0
+    },
+    {
+      "id": "s24_comment",
+      "query": "Drop a comment",
+      "occurrence": 1,
+      "wordStartMs": 586240,
+      "visualStartMs": 586233,
+      "driftMs": -7
+    },
+    {
+      "id": "s24_sub",
+      "query": "hit subscribe",
+      "occurrence": 1,
+      "wordStartMs": 599740,
+      "visualStartMs": 599733,
+      "driftMs": -7
+    }
+  ]
+}

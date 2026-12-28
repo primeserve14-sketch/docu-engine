@@ -1,17 +1,18 @@
 import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
 import { CLAMP, DOCU_THEME as T } from "../../docu16x9";
-import timelineData from "./data/ep01_timeline.json";
-import wordsData from "./data/words_clean.json";
+import timelineData from "./data/ep01_timeline_v2.json";
+import wordsData from "./data/words_v2.json";
 
 export const IMG_BASE = "episodes/ep01_bnpl_phantom_debt/images";
-export const AUDIO_MASTER = "episodes/ep01_bnpl_phantom_debt/audio/master_vo_bgm.mp3";
+export const AUDIO_MASTER = "episodes/ep01_bnpl_phantom_debt/audio/master_vo_bgm_v2.mp3";
 
 export const EP01_FPS = timelineData.fps;
 export const EP01_TOTAL_FRAMES = timelineData.totalFrames;
 export const EP01_SCENES = timelineData.scenes;
 export const EP01_TRIGGERS = timelineData.triggers as Record<string, number>;
 export const EP01_SUPPRESS = timelineData.suppressRanges;
+export const EP01_CHAPTER_BREAKS = timelineData.chapterBreaks;
 export const EP01_CHUNKS = timelineData.chunks;
 export const EP01_WORDS = wordsData.words;
 
@@ -64,47 +65,61 @@ export const WIKI_CREDIT = {
 } as const;
 
 export const CHAPTER_FOR_SCENE: Record<string, { label: string; title: string }> = {
-  s01_hook: { label: "ACT 01", title: "The $25 Grocery Button" },
-  s02_punch_eggs: { label: "ACT 01", title: "The $25 Grocery Button" },
-  s03_npr_abby: { label: "ACT 01", title: "Real Shoppers, Real Math" },
-  s04_grocery_doubled: { label: "ACT 01", title: "Grocery BNPL Doubled" },
-  s05_who_is_tapping: { label: "ACT 01", title: "Who Is Clicking It?" },
-  s06_inflation_squeeze: { label: "ACT 01", title: "The Grocery Squeeze" },
-  s07_pain_of_paying: { label: "ACT 01", title: "The Pain of Paying" },
-  s08_stacking_calendar: { label: "ACT 01", title: "Four Apps, One Checking Account" },
-  s09_overspend_bars: { label: "ACT 01", title: "The Overspending Effect" },
-  s10_pymnts_stacking: { label: "ACT 01", title: "Stacking Breakdown" },
-  s11_late_payments_trend: { label: "ACT 01", title: "Almost Half Paid Late" },
-  s12_no_late_fees: { label: "ACT 02", title: "Follow the Money" },
-  s13_two_pipes: { label: "ACT 02", title: "The Two Revenue Pipes" },
-  s14_apr_trap: { label: "ACT 02", title: "Where 0% Disappears" },
-  s15_phantom_punch: { label: "ACT 03", title: "Phantom Debt" },
-  s16_ny_fed_19t: { label: "ACT 03", title: "$19.1 Trillion Household Debt" },
-  s17_credit_blindspot: { label: "ACT 03", title: "Invisible to Banks" },
-  s18_150b_global: { label: "ACT 03", title: "$150B+ Global Wave" },
-  s19_uk_fca_ruling: { label: "ACT 04", title: "UK Steps In (July 15, 2026)" },
-  s20_fca_before_after: { label: "ACT 04", title: "Closing the Loophole" },
-  s21_fair_balance: { label: "ACT 04", title: "The Honest Counter-Point" },
-  s22_lendingtree_reasons: { label: "ACT 04", title: "Why People Actually Pick It" },
-  s23_villain_guardrails: { label: "ACT 05", title: "Three Simple Guardrails" },
+  s01_hook: { label: "COLD OPEN", title: "The $25 Grocery Button" },
+  s02_punch_eggs: { label: "COLD OPEN", title: "Six Weeks for Eggs" },
+  ch_part01: { label: "PART 01", title: "The $25 Grocery Trap" },
+  s03_npr_abby: { label: "PART 01", title: "Inside America's Checkout" },
+  s04_grocery_doubled: { label: "PART 01", title: "Grocery BNPL Doubled" },
+  s05_who_is_tapping: { label: "PART 01", title: "Not Just Broke Students" },
+  s06_inflation_squeeze: { label: "PART 01", title: "The Grocery Squeeze" },
+  s07_pain_of_paying: { label: "PART 01", title: "The Pain of Paying" },
+  s08_stacking_calendar: { label: "PART 01", title: "Four Apps, One Checking Account" },
+  s09_overspend_bars: { label: "PART 01", title: "Spending Without the Sting" },
+  s10_pymnts_stacking: { label: "PART 01", title: "When the Illusion Shatters" },
+  s11_late_payments_trend: { label: "PART 01", title: "Almost Half Paid Late" },
+  ch_part02: { label: "PART 02", title: 'How "0% Interest" Makes Billions' },
+  s12_no_late_fees: { label: "PART 02", title: "The Late Fee Myth" },
+  s13_two_pipes: { label: "PART 02", title: "The Two Revenue Pipes" },
+  s14_apr_trap: { label: "PART 02", title: "Where 0% Disappears" },
+  ch_part03: { label: "PART 03", title: "The $150B Phantom Debt" },
+  s15_phantom_punch: { label: "PART 03", title: "Phantom Debt" },
+  s16_ny_fed_19t: { label: "PART 03", title: "$19.1 Trillion Household Debt" },
+  s16b_visible_checklist: { label: "PART 03", title: "Visible vs. Off the Radar" },
+  s17_credit_blindspot: { label: "PART 03", title: "Invisible to Banks" },
+  s18_150b_us: { label: "PART 03", title: "$150B+ Shadow Debt" },
+  s18b_global_map: { label: "PART 03", title: "The Global Checkout Wave" },
+  s19_uk_fca_ruling: { label: "PART 03", title: "UK Steps In (July 15, 2026)" },
+  s20_fca_before_after: { label: "PART 03", title: "Closing the Loophole" },
+  ch_part04: { label: "PART 04", title: "The Conclusion: 3 Rules to Win" },
+  s21_fair_balance: { label: "PART 04", title: "The Honest Counter-Point" },
+  s22_lendingtree_reasons: { label: "PART 04", title: "Why People Pick BNPL" },
+  s23a_villain: { label: "PART 04", title: "The Real Villain" },
+  s23b_guardrails: { label: "PART 04", title: "Three Simple Guardrails" },
   s24_outro_full: { label: "EPILOGUE", title: "Next: $500K Paycheck-to-Paycheck" },
 };
 
 /** Crisp editorial scene shell (ZERO 1-frame black dip between non-overlapping Sequences!) */
 export const SceneShell: React.FC<{
   durationInFrames: number;
+  children: React.ReactNode;
   first?: boolean;
   last?: boolean;
-  children: React.ReactNode;
-}> = ({ durationInFrames, first = false, last = false, children }) => {
+}> = ({ durationInFrames, children, last = false }) => {
   const frame = useCurrentFrame();
-  const enter = first ? 1 : 1;
-  const exit = last
-    ? interpolate(frame, [Math.max(0, durationInFrames - 18), durationInFrames], [1, 0], { ...CLAMP, easing: T.ease.in })
+  const op = last
+    ? interpolate(frame, [Math.max(0, durationInFrames - 14), durationInFrames], [1, 0], {
+        ...CLAMP,
+        easing: T.ease.in,
+      })
     : 1;
-  return <AbsoluteFill style={{ opacity: Math.min(enter, exit) }}>{children}</AbsoluteFill>;
+  return (
+    <AbsoluteFill style={{ opacity: op, background: "#14100C" }}>
+      {children}
+    </AbsoluteFill>
+  );
 };
 
+/** Reusable crisp stat callout badge strictly gated to trigger frame */
 export const PopBadge: React.FC<{
   at: number;
   label: string;
@@ -115,26 +130,39 @@ export const PopBadge: React.FC<{
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   if (frame < at) return null;
-  const sp = spring({ frame: frame - at, fps, config: T.spring.snappy });
-  const col = accent === "crimson" ? T.colors.crimson : accent === "teal" ? T.colors.teal : T.colors.amber;
+  const sp = spring({ frame: frame - at, fps, config: T.spring.pop });
+  const color =
+    accent === "crimson"
+      ? T.colors.crimson
+      : accent === "teal"
+      ? T.colors.teal
+      : T.colors.amber;
   return (
     <div
       style={{
-        background: "rgba(14,11,8,0.88)",
-        border: `2px solid ${col}`,
+        display: "inline-flex",
+        flexDirection: "column",
+        background: "rgba(14,11,8,0.92)",
+        border: `2px solid ${color}`,
         borderRadius: 12,
-        padding: "16px 26px",
-        boxShadow: `0 18px 48px rgba(0,0,0,0.72), 0 0 24px ${col}33`,
-        transform: `translateY(${interpolate(sp, [0, 1], [24, 0], CLAMP)}px) scale(${interpolate(sp, [0, 1], [0.92, 1], CLAMP)})`,
-        opacity: interpolate(sp, [0, 0.35], [0, 1], CLAMP),
+        padding: "14px 24px",
+        boxShadow: `0 18px 46px rgba(0,0,0,0.72), 0 0 22px ${color}28`,
+        backdropFilter: "blur(8px)",
+        transform: `translateY(${interpolate(sp, [0, 1], [18, 0], CLAMP)}px) scale(${interpolate(
+          sp,
+          [0, 1],
+          [0.92, 1],
+          CLAMP
+        )})`,
+        opacity: interpolate(sp, [0, 0.3], [0, 1], CLAMP),
         ...style,
       }}
     >
-      <div style={{ fontFamily: T.fonts.display, fontSize: 32, color: col, fontVariantNumeric: "tabular-nums" }}>
+      <div style={{ fontFamily: T.fonts.display, fontSize: 30, color, letterSpacing: "0.02em", lineHeight: 1.05 }}>
         {label}
       </div>
       {sub && (
-        <div style={{ fontFamily: T.fonts.body, fontSize: 19, fontWeight: 700, color: T.colors.text, marginTop: 4 }}>
+        <div style={{ fontFamily: T.fonts.body, fontSize: 18, color: T.colors.paper, marginTop: 4, fontWeight: 600 }}>
           {sub}
         </div>
       )}

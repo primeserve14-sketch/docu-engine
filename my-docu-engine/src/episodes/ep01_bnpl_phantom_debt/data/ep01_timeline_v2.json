@@ -1,0 +1,434 @@
+{
+  "fps": 30,
+  "durationSec": 603.788,
+  "totalFrames": 18114,
+  "scenes": [
+    {
+      "id": "s01_hook",
+      "fromFrame": 0,
+      "toFrame": 634,
+      "fromSec": 0.0,
+      "toSec": 21.12
+    },
+    {
+      "id": "s02_punch_eggs",
+      "fromFrame": 634,
+      "toFrame": 850,
+      "fromSec": 21.12,
+      "toSec": 28.32
+    },
+    {
+      "id": "ch_part01",
+      "fromFrame": 850,
+      "toFrame": 904,
+      "fromSec": 28.32,
+      "toSec": 30.12
+    },
+    {
+      "id": "s03_npr_abby",
+      "fromFrame": 904,
+      "toFrame": 1627,
+      "fromSec": 30.12,
+      "toSec": 54.22
+    },
+    {
+      "id": "s04_grocery_doubled",
+      "fromFrame": 1627,
+      "toFrame": 1957,
+      "fromSec": 54.22,
+      "toSec": 65.22
+    },
+    {
+      "id": "s05_who_is_tapping",
+      "fromFrame": 1957,
+      "toFrame": 2518,
+      "fromSec": 65.22,
+      "toSec": 83.94
+    },
+    {
+      "id": "s06_inflation_squeeze",
+      "fromFrame": 2518,
+      "toFrame": 2914,
+      "fromSec": 83.94,
+      "toSec": 97.14
+    },
+    {
+      "id": "s07_pain_of_paying",
+      "fromFrame": 2914,
+      "toFrame": 3794,
+      "fromSec": 97.14,
+      "toSec": 126.46
+    },
+    {
+      "id": "s08_stacking_calendar",
+      "fromFrame": 3794,
+      "toFrame": 4349,
+      "fromSec": 126.46,
+      "toSec": 144.98
+    },
+    {
+      "id": "s09_overspend_bars",
+      "fromFrame": 4349,
+      "toFrame": 4897,
+      "fromSec": 144.98,
+      "toSec": 163.22
+    },
+    {
+      "id": "s10_pymnts_stacking",
+      "fromFrame": 4897,
+      "toFrame": 5613,
+      "fromSec": 163.22,
+      "toSec": 187.1
+    },
+    {
+      "id": "s11_late_payments_trend",
+      "fromFrame": 5613,
+      "toFrame": 6044,
+      "fromSec": 187.1,
+      "toSec": 201.45
+    },
+    {
+      "id": "ch_part02",
+      "fromFrame": 6044,
+      "toFrame": 6104,
+      "fromSec": 201.45,
+      "toSec": 203.45
+    },
+    {
+      "id": "s12_no_late_fees",
+      "fromFrame": 6104,
+      "toFrame": 6876,
+      "fromSec": 203.45,
+      "toSec": 229.2
+    },
+    {
+      "id": "s13_two_pipes",
+      "fromFrame": 6876,
+      "toFrame": 7849,
+      "fromSec": 229.2,
+      "toSec": 261.64
+    },
+    {
+      "id": "s14_apr_trap",
+      "fromFrame": 7849,
+      "toFrame": 8751,
+      "fromSec": 261.64,
+      "toSec": 291.7
+    },
+    {
+      "id": "ch_part03",
+      "fromFrame": 8751,
+      "toFrame": 8811,
+      "fromSec": 291.7,
+      "toSec": 293.7
+    },
+    {
+      "id": "s15_phantom_punch",
+      "fromFrame": 8811,
+      "toFrame": 9179,
+      "fromSec": 293.7,
+      "toSec": 305.96
+    },
+    {
+      "id": "s16_ny_fed_19t",
+      "fromFrame": 9179,
+      "toFrame": 9562,
+      "fromSec": 305.96,
+      "toSec": 318.74
+    },
+    {
+      "id": "s16b_visible_checklist",
+      "fromFrame": 9562,
+      "toFrame": 10147,
+      "fromSec": 318.74,
+      "toSec": 338.24
+    },
+    {
+      "id": "s17_credit_blindspot",
+      "fromFrame": 10147,
+      "toFrame": 10981,
+      "fromSec": 338.24,
+      "toSec": 366.02
+    },
+    {
+      "id": "s18_150b_us",
+      "fromFrame": 10981,
+      "toFrame": 11183,
+      "fromSec": 366.02,
+      "toSec": 372.78
+    },
+    {
+      "id": "s18b_global_map",
+      "fromFrame": 11183,
+      "toFrame": 11714,
+      "fromSec": 372.78,
+      "toSec": 390.46
+    },
+    {
+      "id": "s19_uk_fca_ruling",
+      "fromFrame": 11714,
+      "toFrame": 12590,
+      "fromSec": 390.46,
+      "toSec": 419.68
+    },
+    {
+      "id": "s20_fca_before_after",
+      "fromFrame": 12590,
+      "toFrame": 13318,
+      "fromSec": 419.68,
+      "toSec": 443.94
+    },
+    {
+      "id": "ch_part04",
+      "fromFrame": 13318,
+      "toFrame": 13378,
+      "fromSec": 443.94,
+      "toSec": 445.94
+    },
+    {
+      "id": "s21_fair_balance",
+      "fromFrame": 13378,
+      "toFrame": 14265,
+      "fromSec": 445.94,
+      "toSec": 475.5
+    },
+    {
+      "id": "s22_lendingtree_reasons",
+      "fromFrame": 14265,
+      "toFrame": 14701,
+      "fromSec": 475.5,
+      "toSec": 490.04
+    },
+    {
+      "id": "s23a_villain",
+      "fromFrame": 14701,
+      "toFrame": 15323,
+      "fromSec": 490.04,
+      "toSec": 510.76
+    },
+    {
+      "id": "s23b_guardrails",
+      "fromFrame": 15323,
+      "toFrame": 16073,
+      "fromSec": 510.76,
+      "toSec": 535.76
+    },
+    {
+      "id": "s24_outro_full",
+      "fromFrame": 16073,
+      "toFrame": 18114,
+      "fromSec": 535.76,
+      "toSec": 603.788
+    }
+  ],
+  "triggers": {
+    "s01_split": 376,
+    "s01_25": 478,
+    "s01_zero": 512,
+    "s01_taps": 598,
+    "s02_eggs": 719,
+    "s02_weeks": 807,
+    "s03_npr": 1174,
+    "s03_insane": 1313,
+    "s03_alone": 1569,
+    "s04_29": 1694,
+    "s04_14": 1854,
+    "s04_doubled": 1913,
+    "s05_genz": 2116,
+    "s05_parents": 2176,
+    "s05_100k": 2254,
+    "s06_33": 2579,
+    "s06_oxygen": 2855,
+    "s07_pain": 3144,
+    "s07_3000": 3547,
+    "s07_brake": 3746,
+    "s08_klarna": 4017,
+    "s08_affirm": 4110,
+    "s08_afterpay": 4202,
+    "s08_paypal": 4294,
+    "s09_68": 4505,
+    "s09_83": 4730,
+    "s09_75": 4851,
+    "s10_slices": 4936,
+    "s10_shatters": 5003,
+    "s10_63": 5068,
+    "s10_3plus": 5274,
+    "s10_pymnts": 5354,
+    "s10_89": 5489,
+    "s11_47": 5726,
+    "s11_41": 5835,
+    "s11_34": 5897,
+    "s11_half": 5966,
+    "s12_91": 6769,
+    "s13_pipe1": 6988,
+    "s13_2pct": 7171,
+    "s13_6pct": 7370,
+    "s13_comm": 7768,
+    "s14_pipe2": 7855,
+    "s14_longer": 8095,
+    "s14_36": 8298,
+    "s14_avg": 8420,
+    "s15_econ": 8989,
+    "s15_phantom": 9134,
+    "s16_19t": 9370,
+    "s16_5t": 9468,
+    "s16b_mort": 9582,
+    "s16b_car": 9625,
+    "s16b_student": 9647,
+    "s16b_card": 9685,
+    "s16b_off": 9965,
+    "s17_2000": 10262,
+    "s17_600": 10544,
+    "s18_150b": 11030,
+    "s18_london": 11204,
+    "s18_toronto": 11220,
+    "s18_can": 11444,
+    "s18_aus": 11467,
+    "s18_uk": 11496,
+    "s19_fca": 11804,
+    "s19_loophole": 12187,
+    "s19_refund": 12524,
+    "s20_shut": 12659,
+    "s20_afford": 12780,
+    "s20_ombuds": 13020,
+    "s20_sec75": 13102,
+    "s21_wash": 13727,
+    "s21_22": 13810,
+    "s21_beat": 14230,
+    "s22_11": 14318,
+    "s22_effortless": 14490,
+    "s22_predict": 14527,
+    "s23_villain": 14822,
+    "s23_g1": 15323,
+    "s23_g2": 15538,
+    "s23_g3": 15818,
+    "s24_borrows": 16175,
+    "s24_500k": 16460,
+    "s24_rewatch": 16636,
+    "s24_hear": 17535,
+    "s24_comment": 17587,
+    "s24_sub": 17992
+  },
+  "suppressRanges": [
+    {
+      "fromFrame": 850,
+      "toFrame": 904
+    },
+    {
+      "fromFrame": 6044,
+      "toFrame": 6104
+    },
+    {
+      "fromFrame": 8751,
+      "toFrame": 8811
+    },
+    {
+      "fromFrame": 13318,
+      "toFrame": 13378
+    },
+    {
+      "fromFrame": 9130,
+      "toFrame": 9176
+    },
+    {
+      "fromFrame": 16171,
+      "toFrame": 16257
+    }
+  ],
+  "chapterBreaks": [
+    {
+      "id": "part01",
+      "label": "PART 01",
+      "title": "THE $25 GROCERY TRAP",
+      "origCutSec": 28.32,
+      "pauseSec": 1.8,
+      "startSec": 28.32,
+      "endSec": 30.12,
+      "afterPhrase": "You will still be paying for them six weeks from now.",
+      "beforePhrase": "A few years ago, buy now pay later..."
+    },
+    {
+      "id": "part02",
+      "label": "PART 02",
+      "title": "HOW \"0% INTEREST\" MAKES BILLIONS",
+      "origCutSec": 199.65,
+      "pauseSec": 2.0,
+      "startSec": 201.45,
+      "endSec": 203.45,
+      "afterPhrase": "Almost half of everyone using the product.",
+      "beforePhrase": "Wait a second. If almost half the customers are stumbling..."
+    },
+    {
+      "id": "part03",
+      "label": "PART 03",
+      "title": "THE $150B PHANTOM DEBT",
+      "origCutSec": 287.9,
+      "pauseSec": 2.0,
+      "startSec": 291.7,
+      "endSec": 293.7,
+      "afterPhrase": "one thumb-tap away.",
+      "beforePhrase": "Now zoom out, because this stopped being just a personal budgeting headache..."
+    },
+    {
+      "id": "part04",
+      "label": "PART 04",
+      "title": "THE CONCLUSION: 3 RULES TO WIN",
+      "origCutSec": 438.14,
+      "pauseSec": 2.0,
+      "startSec": 443.94,
+      "endSec": 445.94,
+      "afterPhrase": "credit card holders have relied on for decades.",
+      "beforePhrase": "Now, to be completely fair\u2014because every honest story has two sides..."
+    }
+  ],
+  "chunks": [
+    {
+      "id": "c1",
+      "fromFrame": 0,
+      "toFrame": 2518,
+      "durationInFrames": 2518
+    },
+    {
+      "id": "c2a",
+      "fromFrame": 2518,
+      "toFrame": 4349,
+      "durationInFrames": 1831
+    },
+    {
+      "id": "c2b",
+      "fromFrame": 4349,
+      "toFrame": 6104,
+      "durationInFrames": 1755
+    },
+    {
+      "id": "c3a",
+      "fromFrame": 6104,
+      "toFrame": 8751,
+      "durationInFrames": 2647
+    },
+    {
+      "id": "c3b",
+      "fromFrame": 8751,
+      "toFrame": 10981,
+      "durationInFrames": 2230
+    },
+    {
+      "id": "c4a",
+      "fromFrame": 10981,
+      "toFrame": 13378,
+      "durationInFrames": 2397
+    },
+    {
+      "id": "c4b",
+      "fromFrame": 13378,
+      "toFrame": 16073,
+      "durationInFrames": 2695
+    },
+    {
+      "id": "c5",
+      "fromFrame": 16073,
+      "toFrame": 18114,
+      "durationInFrames": 2041
+    }
+  ]
+}

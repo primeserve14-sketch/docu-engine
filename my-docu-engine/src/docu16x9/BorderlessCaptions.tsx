@@ -15,7 +15,7 @@ type CaptionChunk = {
 };
 
 const POWER_RE =
-  /^[\$£€]?\d[\d.,]*[KMBT%]?$|^(broke|trap|cliff|zero|taxed|vanished|myth|crash|hidden|phantom|insane|double|doubled|half|shadow|silent|billion|trillion|late|thirty-six|sixty)$/i;
+  /^[\$£€]?\d[\d.,]*[KMBT%]?$|^(broke|trap|cliff|zero|zero-interest|taxed|vanished|myth|crash|hidden|phantom|debt|insane|double|doubled|half|shadow|silent|billion|billions|trillion|late|thirty-six|sixty|shatters|regulated|loophole|villain|stacking|borrows|calm)$/i;
 
 const ORPHAN_END = /^(of|to|the|a|an|in|on|for|and|but|at|by|from|with)$/i;
 
@@ -34,11 +34,16 @@ function chunkWords(words: WhisperWord[], maxWords = 6, maxChars = 40): CaptionC
     const avoidOrphan =
       hitLimit && next && ORPHAN_END.test(w.word) && buf.length < maxWords + 1;
 
-    if (!next || hardPunct || gap > 0.38 || (softPunct && buf.length >= 3) || (hitLimit && !avoidOrphan)) {
+    if (!next || hardPunct || gap > 0.62 || (softPunct && buf.length >= 3) || (hitLimit && !avoidOrphan)) {
       chunks.push({
         words: buf,
         start: buf[0].start,
-        end: next ? Math.min(buf[buf.length - 1].end + 0.35, next.start) : buf[buf.length - 1].end + 0.4,
+        // Bridge micro-pauses up to 0.60s so captions stay rock-steady without flicker!
+        end: next
+          ? next.start - buf[buf.length - 1].end <= 0.62
+            ? next.start
+            : buf[buf.length - 1].end + 0.45
+          : buf[buf.length - 1].end + 0.55,
       });
       buf = [];
     }

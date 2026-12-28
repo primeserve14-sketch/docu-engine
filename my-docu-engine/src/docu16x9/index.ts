@@ -27,3 +27,6 @@ export {
   type SuppressRange,
 } from "./BorderlessCaptions";
 export { FoleySfx, type DocuFoleyRole } from "./FoleySfx";
+export { ChapterTitleCard } from "./ChapterTitleCard";
+export { WorldMapArc, type MapPinTarget } from "./WorldMapArc";
+export { ChecklistCard, type ChecklistRow } from "./ChecklistCard";
