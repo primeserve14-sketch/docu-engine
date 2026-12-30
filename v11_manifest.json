@@ -1,0 +1,149 @@
+{
+  "output": "/home/antigravity/primeserve14-sketch/docu-engine/my-docu-engine/out/ep01_v11/ep01_bnpl_phantom_debt_1080p_v11_cinema_final.mp4",
+  "base_v10": "/home/antigravity/primeserve14-sketch/docu-engine/my-docu-engine/public/shorts_ep1/raw/ep01_bnpl_phantom_debt_1080p_v10_2d_master.mp4",
+  "duration_target": 603.882,
+  "logo": {
+    "file": "coldframe_logo.png",
+    "x": 1520,
+    "y": 28,
+    "size": "42x40",
+    "opacity": 0.56
+  },
+  "progress_bar": {
+    "color": "#E5A93C",
+    "opacity": 0.72,
+    "height_px": 3,
+    "y": 0
+  },
+  "plates": [
+    {
+      "file": "plate_broll_hook1.mp4",
+      "start": 0.0,
+      "end": 4.5
+    },
+    {
+      "file": "plate_broll_hook2.mp4",
+      "start": 4.5,
+      "end": 8.5
+    },
+    {
+      "file": "plate_pdf_cfpb2022.mp4",
+      "start": 13.0,
+      "end": 17.8
+    },
+    {
+      "file": "plate_hook_150b.mp4",
+      "start": 17.8,
+      "end": 22.8
+    },
+    {
+      "file": "plate_broll_mall_groceries.mp4",
+      "start": 57.5,
+      "end": 63.5
+    },
+    {
+      "file": "plate_broll_cash_pain.mp4",
+      "start": 104.0,
+      "end": 110.0
+    },
+    {
+      "file": "plate_pdf_cfpb2025_01.mp4",
+      "start": 168.0,
+      "end": 175.5
+    },
+    {
+      "file": "plate_broll_cash_fees.mp4",
+      "start": 215.0,
+      "end": 221.0
+    },
+    {
+      "file": "plate_pdf_cfpb2025_12.mp4",
+      "start": 232.0,
+      "end": 239.0
+    },
+    {
+      "file": "plate_broll_wallst.mp4",
+      "start": 304.5,
+      "end": 310.5
+    },
+    {
+      "file": "plate_map_us_uk.mp4",
+      "start": 372.5,
+      "end": 382.0
+    },
+    {
+      "file": "plate_broll_uk_parl.mp4",
+      "start": 389.0,
+      "end": 397.8
+    },
+    {
+      "file": "plate_pdf_fca_ps26_1.mp4",
+      "start": 418.8,
+      "end": 426.8
+    },
+    {
+      "file": "plate_broll_tap_callback.mp4",
+      "start": 520.0,
+      "end": 525.0
+    }
+  ],
+  "stingers": [
+    {
+      "file": "stinger_act1.png",
+      "start": 30.2,
+      "end": 33.4
+    },
+    {
+      "file": "stinger_act2.png",
+      "start": 203.6,
+      "end": 206.8
+    },
+    {
+      "file": "stinger_act3.png",
+      "start": 293.9,
+      "end": 297.1
+    },
+    {
+      "file": "stinger_act4.png",
+      "start": 446.0,
+      "end": 449.2
+    }
+  ],
+  "stat_hits": [
+    {
+      "file": "stat_29.png",
+      "start": 56.2,
+      "end": 57.45
+    },
+    {
+      "file": "stat_33.png",
+      "start": 74.85,
+      "end": 77.45
+    },
+    {
+      "file": "stat_68.png",
+      "start": 149.9,
+      "end": 152.6
+    },
+    {
+      "file": "stat_89.png",
+      "start": 182.6,
+      "end": 185.3
+    },
+    {
+      "file": "stat_47.png",
+      "start": 190.6,
+      "end": 193.3
+    },
+    {
+      "file": "stat_36apr.png",
+      "start": 276.35,
+      "end": 279.05
+    },
+    {
+      "file": "stat_150b.png",
+      "start": 367.45,
+      "end": 370.15
+    }
+  ]
+}
