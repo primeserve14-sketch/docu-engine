@@ -1,0 +1,170 @@
+{
+  "short01": {
+    "file": "coldframe_short_01_pain_of_paying.mp4",
+    "size_mb": 18.72,
+    "duration": 66.6,
+    "video": "1080x1920 30/1 h264 yuv420p",
+    "audio": "aac 48000Hz 2ch",
+    "av_delta_ms": 19.0,
+    "faststart": true,
+    "decode_errors": "",
+    "blacks": [],
+    "gate_a_dark_pct": {
+      "a1_early": {
+        "t": 3.0,
+        "dark_pct": 0.0,
+        "bot_luma": 104.1
+      },
+      "a1_late": {
+        "t": 7.0,
+        "dark_pct": 13.64,
+        "bot_luma": 34.7
+      },
+      "a2_early": {
+        "t": 20.0,
+        "dark_pct": 0.0,
+        "bot_luma": 36.2
+      },
+      "a2_mid": {
+        "t": 36.05,
+        "dark_pct": 5.35,
+        "bot_luma": 63.6
+      },
+      "a3_outro": {
+        "t": 63.6,
+        "dark_pct": 8.61,
+        "bot_luma": 43.6
+      }
+    },
+    "gate_a_pass": true,
+    "gate_b_a1_rms_db": {
+      "min": -26.28,
+      "p10": -20.93,
+      "median": -13.34
+    },
+    "gate_b_pass": true,
+    "gate_c_lufs": {
+      "full": -14.32,
+      "tp": -1.44,
+      "lra": 1.4,
+      "a1": -14.31,
+      "a2": -14.31,
+      "a3": -14.49,
+      "spread": 0.18
+    },
+    "gate_c_pass": true,
+    "pass": true
+  },
+  "short02": {
+    "file": "coldframe_short_02_0_percent_billions.mp4",
+    "size_mb": 16.01,
+    "duration": 57.579,
+    "video": "1080x1920 30/1 h264 yuv420p",
+    "audio": "aac 48000Hz 2ch",
+    "av_delta_ms": 12.3,
+    "faststart": true,
+    "decode_errors": "",
+    "blacks": [],
+    "gate_a_dark_pct": {
+      "a1_early": {
+        "t": 3.0,
+        "dark_pct": 1.38,
+        "bot_luma": 60.6
+      },
+      "a1_late": {
+        "t": 7.0,
+        "dark_pct": 11.11,
+        "bot_luma": 44.4
+      },
+      "a2_early": {
+        "t": 20.0,
+        "dark_pct": 3.46,
+        "bot_luma": 54.9
+      },
+      "a2_mid": {
+        "t": 30.8,
+        "dark_pct": 0.75,
+        "bot_luma": 64.6
+      },
+      "a3_outro": {
+        "t": 54.58,
+        "dark_pct": 0.81,
+        "bot_luma": 51.0
+      }
+    },
+    "gate_a_pass": true,
+    "gate_b_a1_rms_db": {
+      "min": -25.49,
+      "p10": -21.28,
+      "median": -14.04
+    },
+    "gate_b_pass": true,
+    "gate_c_lufs": {
+      "full": -14.33,
+      "tp": -1.71,
+      "lra": 1.5,
+      "a1": -14.54,
+      "a2": -14.22,
+      "a3": -14.55,
+      "spread": 0.33
+    },
+    "gate_c_pass": true,
+    "pass": true
+  },
+  "short03": {
+    "file": "coldframe_short_03_uk_crackdown.mp4",
+    "size_mb": 16.35,
+    "duration": 58.2,
+    "video": "1080x1920 30/1 h264 yuv420p",
+    "audio": "aac 48000Hz 2ch",
+    "av_delta_ms": 24.0,
+    "faststart": true,
+    "decode_errors": "",
+    "blacks": [],
+    "gate_a_dark_pct": {
+      "a1_early": {
+        "t": 3.0,
+        "dark_pct": 0.01,
+        "bot_luma": 63.3
+      },
+      "a1_late": {
+        "t": 7.0,
+        "dark_pct": 6.77,
+        "bot_luma": 51.0
+      },
+      "a2_early": {
+        "t": 20.0,
+        "dark_pct": 0.27,
+        "bot_luma": 50.0
+      },
+      "a2_mid": {
+        "t": 31.16,
+        "dark_pct": 0.0,
+        "bot_luma": 89.1
+      },
+      "a3_outro": {
+        "t": 55.2,
+        "dark_pct": 0.26,
+        "bot_luma": 52.9
+      }
+    },
+    "gate_a_pass": true,
+    "gate_b_a1_rms_db": {
+      "min": -24.51,
+      "p10": -19.35,
+      "median": -13.67
+    },
+    "gate_b_pass": true,
+    "gate_c_lufs": {
+      "full": -14.32,
+      "tp": -1.67,
+      "lra": 1.0,
+      "a1": -14.31,
+      "a2": -14.21,
+      "a3": -14.65,
+      "spread": 0.44
+    },
+    "gate_c_pass": true,
+    "pass": true
+  }
+}
