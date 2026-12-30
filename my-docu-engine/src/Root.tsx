@@ -3,6 +3,12 @@ import { Partition1947, PARTITION1947_DURATION_FRAMES } from "./styles/Partition
 import { Ep01Bnpl2Min, EP01_BNPL_DURATION_FRAMES } from "./episodes/ep01_bnpl_2min/Ep01Bnpl2Min";
 import { Ep01PhantomDebt } from "./episodes/ep01_bnpl_phantom_debt/Ep01PhantomDebt";
 import { EP01_TOTAL_FRAMES } from "./episodes/ep01_bnpl_phantom_debt/shared";
+import {
+  ColdframeShort01,
+  ColdframeShort02,
+  ColdframeShort03,
+  SHORT_DURATIONS,
+} from "./episodes/coldframe_shorts_ep1";
 import docuManifest from "./data/docu_manifest.json";
 import { TechExplainer } from "./styles/TechExplainer";
 import { Story2D } from "./styles/Story2D";
@@ -341,4 +347,7 @@ export const RemotionRoot: React.FC=()=>(<><Composition id="TestShort" component
   <Composition id="DhruvDocu9x16" component={DhruvDocu} defaultProps={{ mode: "9:16" }} calculateMetadata={async () => ({ durationInFrames: Math.max(90, docuManifest.durationInFrames || 450) })} durationInFrames={450} fps={30} width={1080} height={1920}/>
   <Composition id="Partition1947" component={Partition1947} durationInFrames={PARTITION1947_DURATION_FRAMES} fps={30} width={1920} height={1080}/>
   <Composition id="Ep01Bnpl2Min" component={Ep01Bnpl2Min} durationInFrames={EP01_BNPL_DURATION_FRAMES} fps={30} width={1080} height={1920}/>
-  <Composition id="Ep01PhantomDebt" component={Ep01PhantomDebt} durationInFrames={EP01_TOTAL_FRAMES} fps={30} width={1920} height={1080}/></>);
+  <Composition id="Ep01PhantomDebt" component={Ep01PhantomDebt} durationInFrames={EP01_TOTAL_FRAMES} fps={30} width={1920} height={1080}/>
+  <Composition id="ColdframeShort01" component={ColdframeShort01} durationInFrames={SHORT_DURATIONS.short01} fps={30} width={1080} height={1920}/>
+  <Composition id="ColdframeShort02" component={ColdframeShort02} durationInFrames={SHORT_DURATIONS.short02} fps={30} width={1080} height={1920}/>
+  <Composition id="ColdframeShort03" component={ColdframeShort03} durationInFrames={SHORT_DURATIONS.short03} fps={30} width={1080} height={1920}/></>);

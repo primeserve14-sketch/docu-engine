@@ -1,0 +1,854 @@
+{
+  "words": [
+    {
+      "word": "Nearly",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "half",
+      "start": 0.28,
+      "end": 0.72
+    },
+    {
+      "word": "of",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "word": "all",
+      "start": 0.96,
+      "end": 1.36
+    },
+    {
+      "word": "Buy",
+      "start": 1.36,
+      "end": 1.56
+    },
+    {
+      "word": "Now,",
+      "start": 1.56,
+      "end": 1.74
+    },
+    {
+      "word": "Pay",
+      "start": 1.74,
+      "end": 1.96
+    },
+    {
+      "word": "Later",
+      "start": 1.96,
+      "end": 2.14
+    },
+    {
+      "word": "users",
+      "start": 2.14,
+      "end": 2.4
+    },
+    {
+      "word": "in",
+      "start": 2.4,
+      "end": 2.68
+    },
+    {
+      "word": "America",
+      "start": 2.68,
+      "end": 3.08
+    },
+    {
+      "word": "have",
+      "start": 3.08,
+      "end": 3.38
+    },
+    {
+      "word": "missed",
+      "start": 3.38,
+      "end": 3.6
+    },
+    {
+      "word": "a",
+      "start": 3.6,
+      "end": 3.78
+    },
+    {
+      "word": "payment.",
+      "start": 3.78,
+      "end": 4.14
+    },
+    {
+      "word": "And",
+      "start": 5.38,
+      "end": 5.6
+    },
+    {
+      "word": "yet,",
+      "start": 5.6,
+      "end": 5.9
+    },
+    {
+      "word": "these",
+      "start": 6.28,
+      "end": 6.36
+    },
+    {
+      "word": "zero-interest",
+      "start": 6.36,
+      "end": 7.24
+    },
+    {
+      "word": "apps",
+      "start": 7.24,
+      "end": 7.54
+    },
+    {
+      "word": "are",
+      "start": 7.54,
+      "end": 7.72
+    },
+    {
+      "word": "making",
+      "start": 7.72,
+      "end": 7.98
+    },
+    {
+      "word": "billions",
+      "start": 7.98,
+      "end": 8.46
+    },
+    {
+      "word": "every",
+      "start": 8.46,
+      "end": 9.04
+    },
+    {
+      "word": "single",
+      "start": 9.04,
+      "end": 9.38
+    },
+    {
+      "word": "year.",
+      "start": 9.38,
+      "end": 9.76
+    },
+    {
+      "word": "That",
+      "start": 10.02,
+      "end": 10.36
+    },
+    {
+      "word": "is",
+      "start": 10.36,
+      "end": 10.5
+    },
+    {
+      "word": "where",
+      "start": 10.5,
+      "end": 10.68
+    },
+    {
+      "word": "the",
+      "start": 10.68,
+      "end": 10.8
+    },
+    {
+      "word": "real",
+      "start": 10.8,
+      "end": 11.16
+    },
+    {
+      "word": "business",
+      "start": 11.16,
+      "end": 11.48
+    },
+    {
+      "word": "model",
+      "start": 11.48,
+      "end": 11.72
+    },
+    {
+      "word": "gets",
+      "start": 11.72,
+      "end": 11.96
+    },
+    {
+      "word": "fascinating.",
+      "start": 11.96,
+      "end": 12.5
+    },
+    {
+      "word": "Most",
+      "start": 13.22,
+      "end": 13.48
+    },
+    {
+      "word": "people",
+      "start": 13.48,
+      "end": 13.7
+    },
+    {
+      "word": "assume",
+      "start": 13.7,
+      "end": 14.02
+    },
+    {
+      "word": "Buy",
+      "start": 14.02,
+      "end": 14.34
+    },
+    {
+      "word": "Now,",
+      "start": 14.34,
+      "end": 14.52
+    },
+    {
+      "word": "Pay",
+      "start": 14.52,
+      "end": 14.68
+    },
+    {
+      "word": "Later",
+      "start": 14.68,
+      "end": 14.92
+    },
+    {
+      "word": "apps",
+      "start": 14.92,
+      "end": 15.14
+    },
+    {
+      "word": "get",
+      "start": 15.14,
+      "end": 15.36
+    },
+    {
+      "word": "rich",
+      "start": 15.36,
+      "end": 15.6
+    },
+    {
+      "word": "off",
+      "start": 15.6,
+      "end": 15.8
+    },
+    {
+      "word": "late",
+      "start": 15.8,
+      "end": 16.0
+    },
+    {
+      "word": "fees.",
+      "start": 16.0,
+      "end": 16.28
+    },
+    {
+      "word": "They",
+      "start": 16.68,
+      "end": 16.86
+    },
+    {
+      "word": "actually",
+      "start": 16.86,
+      "end": 17.12
+    },
+    {
+      "word": "don't.",
+      "start": 17.12,
+      "end": 17.54
+    },
+    {
+      "word": "Not",
+      "start": 17.88,
+      "end": 17.96
+    },
+    {
+      "word": "mostly.",
+      "start": 17.96,
+      "end": 18.32
+    },
+    {
+      "word": "In",
+      "start": 18.88,
+      "end": 19.0
+    },
+    {
+      "word": "fact,",
+      "start": 19.0,
+      "end": 19.22
+    },
+    {
+      "word": "when",
+      "start": 19.54,
+      "end": 19.68
+    },
+    {
+      "word": "borrowers",
+      "start": 19.68,
+      "end": 20.02
+    },
+    {
+      "word": "message",
+      "start": 20.02,
+      "end": 20.44
+    },
+    {
+      "word": "customer",
+      "start": 20.44,
+      "end": 20.78
+    },
+    {
+      "word": "support",
+      "start": 20.78,
+      "end": 21.16
+    },
+    {
+      "word": "and",
+      "start": 21.16,
+      "end": 21.4
+    },
+    {
+      "word": "simply",
+      "start": 21.4,
+      "end": 21.72
+    },
+    {
+      "word": "ask",
+      "start": 21.72,
+      "end": 22.02
+    },
+    {
+      "word": "for",
+      "start": 22.02,
+      "end": 22.22
+    },
+    {
+      "word": "a",
+      "start": 22.22,
+      "end": 22.36
+    },
+    {
+      "word": "late",
+      "start": 22.36,
+      "end": 22.56
+    },
+    {
+      "word": "fee",
+      "start": 22.56,
+      "end": 22.72
+    },
+    {
+      "word": "to",
+      "start": 22.72,
+      "end": 22.82
+    },
+    {
+      "word": "be",
+      "start": 22.82,
+      "end": 22.96
+    },
+    {
+      "word": "waived,",
+      "start": 22.96,
+      "end": 23.26
+    },
+    {
+      "word": "91%",
+      "start": 23.84,
+      "end": 24.64
+    },
+    {
+      "word": "of",
+      "start": 24.64,
+      "end": 24.84
+    },
+    {
+      "word": "them",
+      "start": 24.84,
+      "end": 25.02
+    },
+    {
+      "word": "get",
+      "start": 25.02,
+      "end": 25.18
+    },
+    {
+      "word": "it",
+      "start": 25.18,
+      "end": 25.34
+    },
+    {
+      "word": "reduced",
+      "start": 25.34,
+      "end": 25.66
+    },
+    {
+      "word": "or",
+      "start": 25.66,
+      "end": 25.96
+    },
+    {
+      "word": "erased",
+      "start": 25.96,
+      "end": 26.34
+    },
+    {
+      "word": "completely.",
+      "start": 26.34,
+      "end": 26.96
+    },
+    {
+      "word": "The",
+      "start": 26.96,
+      "end": 27.68
+    },
+    {
+      "word": "real",
+      "start": 27.68,
+      "end": 28.04
+    },
+    {
+      "word": "money",
+      "start": 28.04,
+      "end": 28.24
+    },
+    {
+      "word": "machine",
+      "start": 28.24,
+      "end": 28.6
+    },
+    {
+      "word": "runs",
+      "start": 28.6,
+      "end": 28.86
+    },
+    {
+      "word": "on",
+      "start": 28.86,
+      "end": 29.08
+    },
+    {
+      "word": "two",
+      "start": 29.08,
+      "end": 29.34
+    },
+    {
+      "word": "much",
+      "start": 29.34,
+      "end": 29.76
+    },
+    {
+      "word": "bigger",
+      "start": 29.76,
+      "end": 30.1
+    },
+    {
+      "word": "pipes.",
+      "start": 30.1,
+      "end": 30.34
+    },
+    {
+      "word": "Pipe",
+      "start": 31.18,
+      "end": 31.18
+    },
+    {
+      "word": "number",
+      "start": 31.18,
+      "end": 31.34
+    },
+    {
+      "word": "one",
+      "start": 31.34,
+      "end": 31.66
+    },
+    {
+      "word": "is",
+      "start": 31.66,
+      "end": 31.94
+    },
+    {
+      "word": "the",
+      "start": 31.94,
+      "end": 32.1
+    },
+    {
+      "word": "store",
+      "start": 32.1,
+      "end": 32.34
+    },
+    {
+      "word": "itself.",
+      "start": 32.34,
+      "end": 32.72
+    },
+    {
+      "word": "When",
+      "start": 33.32,
+      "end": 33.4
+    },
+    {
+      "word": "you",
+      "start": 33.4,
+      "end": 33.52
+    },
+    {
+      "word": "buy",
+      "start": 33.52,
+      "end": 33.68
+    },
+    {
+      "word": "a",
+      "start": 33.62,
+      "end": 33.68
+    },
+    {
+      "word": "$100",
+      "start": 33.68,
+      "end": 34.26
+    },
+    {
+      "word": "pair",
+      "start": 34.26,
+      "end": 34.46
+    },
+    {
+      "word": "of",
+      "start": 34.46,
+      "end": 34.6
+    },
+    {
+      "word": "shoes",
+      "start": 34.6,
+      "end": 34.8
+    },
+    {
+      "word": "with",
+      "start": 34.8,
+      "end": 35.0
+    },
+    {
+      "word": "a",
+      "start": 35.0,
+      "end": 35.12
+    },
+    {
+      "word": "normal",
+      "start": 35.12,
+      "end": 35.4
+    },
+    {
+      "word": "credit",
+      "start": 35.4,
+      "end": 35.64
+    },
+    {
+      "word": "card,",
+      "start": 35.64,
+      "end": 36.0
+    },
+    {
+      "word": "the",
+      "start": 36.34,
+      "end": 36.38
+    },
+    {
+      "word": "retailer",
+      "start": 36.38,
+      "end": 36.64
+    },
+    {
+      "word": "pays",
+      "start": 36.64,
+      "end": 36.96
+    },
+    {
+      "word": "maybe",
+      "start": 36.96,
+      "end": 37.28
+    },
+    {
+      "word": "2-3%",
+      "start": 37.28,
+      "end": 38.14
+    },
+    {
+      "word": "to",
+      "start": 38.14,
+      "end": 38.34
+    },
+    {
+      "word": "process",
+      "start": 38.34,
+      "end": 38.58
+    },
+    {
+      "word": "it.",
+      "start": 38.58,
+      "end": 38.88
+    },
+    {
+      "word": "When",
+      "start": 39.26,
+      "end": 39.4
+    },
+    {
+      "word": "you",
+      "start": 39.4,
+      "end": 39.52
+    },
+    {
+      "word": "tap",
+      "start": 39.52,
+      "end": 39.72
+    },
+    {
+      "word": "a",
+      "start": 39.72,
+      "end": 39.86
+    },
+    {
+      "word": "Buy",
+      "start": 39.86,
+      "end": 40.06
+    },
+    {
+      "word": "Now,",
+      "start": 40.06,
+      "end": 40.24
+    },
+    {
+      "word": "Pay",
+      "start": 40.24,
+      "end": 40.42
+    },
+    {
+      "word": "Later",
+      "start": 40.42,
+      "end": 40.68
+    },
+    {
+      "word": "button,",
+      "start": 40.68,
+      "end": 40.92
+    },
+    {
+      "word": "the",
+      "start": 41.22,
+      "end": 41.4
+    },
+    {
+      "word": "store",
+      "start": 41.4,
+      "end": 41.62
+    },
+    {
+      "word": "often",
+      "start": 41.62,
+      "end": 41.94
+    },
+    {
+      "word": "hands",
+      "start": 41.94,
+      "end": 42.18
+    },
+    {
+      "word": "over",
+      "start": 42.18,
+      "end": 42.42
+    },
+    {
+      "word": "four,",
+      "start": 42.42,
+      "end": 42.86
+    },
+    {
+      "word": "five,",
+      "start": 43.06,
+      "end": 43.32
+    },
+    {
+      "word": "sometimes",
+      "start": 43.7,
+      "end": 43.92
+    },
+    {
+      "word": "6%",
+      "start": 43.92,
+      "end": 44.68
+    },
+    {
+      "word": "of",
+      "start": 44.68,
+      "end": 44.84
+    },
+    {
+      "word": "the",
+      "start": 44.84,
+      "end": 45.0
+    },
+    {
+      "word": "entire",
+      "start": 45.0,
+      "end": 45.5
+    },
+    {
+      "word": "sale",
+      "start": 45.5,
+      "end": 45.88
+    },
+    {
+      "word": "straight",
+      "start": 45.88,
+      "end": 46.36
+    },
+    {
+      "word": "to",
+      "start": 46.36,
+      "end": 46.54
+    },
+    {
+      "word": "the",
+      "start": 46.54,
+      "end": 46.66
+    },
+    {
+      "word": "lending",
+      "start": 46.66,
+      "end": 46.8
+    },
+    {
+      "word": "app.",
+      "start": 46.8,
+      "end": 47.12
+    },
+    {
+      "word": "This",
+      "start": 47.34,
+      "end": 47.52
+    },
+    {
+      "word": "is",
+      "start": 47.52,
+      "end": 47.66
+    },
+    {
+      "word": "just",
+      "start": 47.66,
+      "end": 47.88
+    },
+    {
+      "word": "one",
+      "start": 47.88,
+      "end": 48.26
+    },
+    {
+      "word": "piece",
+      "start": 48.26,
+      "end": 48.6
+    },
+    {
+      "word": "of",
+      "start": 48.6,
+      "end": 48.84
+    },
+    {
+      "word": "a",
+      "start": 48.78,
+      "end": 48.84
+    },
+    {
+      "word": "$150B",
+      "start": 48.84,
+      "end": 50.68
+    },
+    {
+      "word": "trap.",
+      "start": 50.68,
+      "end": 50.98
+    },
+    {
+      "word": "Watch",
+      "start": 51.5,
+      "end": 51.72
+    },
+    {
+      "word": "the",
+      "start": 51.72,
+      "end": 51.92
+    },
+    {
+      "word": "full",
+      "start": 51.92,
+      "end": 52.18
+    },
+    {
+      "word": "10-minute",
+      "start": 52.18,
+      "end": 52.5
+    },
+    {
+      "word": "documentary",
+      "start": 52.5,
+      "end": 53.0
+    },
+    {
+      "word": "on",
+      "start": 53.0,
+      "end": 53.3
+    },
+    {
+      "word": "Coldframe",
+      "start": 53.3,
+      "end": 53.68
+    },
+    {
+      "word": "Docs,",
+      "start": 53.68,
+      "end": 54.2
+    },
+    {
+      "word": "link",
+      "start": 54.3,
+      "end": 54.48
+    },
+    {
+      "word": "in",
+      "start": 54.48,
+      "end": 54.64
+    },
+    {
+      "word": "bio,",
+      "start": 54.64,
+      "end": 54.86
+    },
+    {
+      "word": "or",
+      "start": 55.2,
+      "end": 55.34
+    },
+    {
+      "word": "tap",
+      "start": 55.34,
+      "end": 55.52
+    },
+    {
+      "word": "the",
+      "start": 55.52,
+      "end": 55.7
+    },
+    {
+      "word": "channel",
+      "start": 55.7,
+      "end": 55.98
+    },
+    {
+      "word": "right",
+      "start": 55.98,
+      "end": 56.28
+    },
+    {
+      "word": "now.",
+      "start": 56.28,
+      "end": 56.58
+    }
+  ]
+}

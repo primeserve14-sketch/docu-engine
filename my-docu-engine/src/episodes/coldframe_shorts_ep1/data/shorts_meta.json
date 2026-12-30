@@ -1,0 +1,59 @@
+{
+  "short01": {
+    "id": "short01",
+    "outName": "coldframe_short_01_pain_of_paying.mp4",
+    "totalSec": 66.5714,
+    "act1EndSec": 10.2645,
+    "act2StartSec": 10.2645,
+    "act2EndSec": 56.3145,
+    "act3StartSec": 56.3145,
+    "act2DurSec": 46.1,
+    "lufs": {
+      "master": -14.03,
+      "tp": -1.5,
+      "act1": -14.0,
+      "act2": -14.03,
+      "act3": -14.14
+    },
+    "audioFile": "shorts_ep1/prep/short01_master_audio.mp3",
+    "act2VideoFile": "shorts_ep1/prep/short01_act2_cropped.mp4"
+  },
+  "short02": {
+    "id": "short02",
+    "outName": "coldframe_short_02_0_percent_billions.mp4",
+    "totalSec": 57.5595,
+    "act1EndSec": 9.8026,
+    "act2StartSec": 9.8026,
+    "act2EndSec": 47.3026,
+    "act3StartSec": 47.3026,
+    "act2DurSec": 37.55,
+    "lufs": {
+      "master": -14.03,
+      "tp": -1.5,
+      "act1": -14.31,
+      "act2": -13.92,
+      "act3": -14.19
+    },
+    "audioFile": "shorts_ep1/prep/short02_master_audio.mp3",
+    "act2VideoFile": "shorts_ep1/prep/short02_act2_cropped.mp4"
+  },
+  "short03": {
+    "id": "short03",
+    "outName": "coldframe_short_03_uk_crackdown.mp4",
+    "totalSec": 58.1703,
+    "act1EndSec": 9.8334,
+    "act2StartSec": 9.8334,
+    "act2EndSec": 47.9134,
+    "act3StartSec": 47.9134,
+    "act2DurSec": 38.13,
+    "lufs": {
+      "master": -14.04,
+      "tp": -1.5,
+      "act1": -14.07,
+      "act2": -13.91,
+      "act3": -14.37
+    },
+    "audioFile": "shorts_ep1/prep/short03_master_audio.mp3",
+    "act2VideoFile": "shorts_ep1/prep/short03_act2_cropped.mp4"
+  }
+}

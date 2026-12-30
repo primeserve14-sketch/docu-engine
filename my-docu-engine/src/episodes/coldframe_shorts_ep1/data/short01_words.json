@@ -1,0 +1,934 @@
+{
+  "words": [
+    {
+      "word": "Ever",
+      "start": 0.0,
+      "end": 0.22
+    },
+    {
+      "word": "wonder",
+      "start": 0.22,
+      "end": 0.52
+    },
+    {
+      "word": "why",
+      "start": 0.52,
+      "end": 0.8
+    },
+    {
+      "word": "splitting",
+      "start": 0.8,
+      "end": 1.1
+    },
+    {
+      "word": "a",
+      "start": 1.1,
+      "end": 1.34
+    },
+    {
+      "word": "$100",
+      "start": 1.34,
+      "end": 1.74
+    },
+    {
+      "word": "purchase",
+      "start": 1.74,
+      "end": 2.3
+    },
+    {
+      "word": "into",
+      "start": 2.3,
+      "end": 2.58
+    },
+    {
+      "word": "4",
+      "start": 2.58,
+      "end": 2.96
+    },
+    {
+      "word": "0%",
+      "start": 2.96,
+      "end": 3.72
+    },
+    {
+      "word": "payments",
+      "start": 3.72,
+      "end": 4.06
+    },
+    {
+      "word": "feels",
+      "start": 4.06,
+      "end": 4.44
+    },
+    {
+      "word": "completely",
+      "start": 4.44,
+      "end": 5.12
+    },
+    {
+      "word": "free?",
+      "start": 5.12,
+      "end": 5.54
+    },
+    {
+      "word": "That",
+      "start": 6.22,
+      "end": 6.4
+    },
+    {
+      "word": "feeling",
+      "start": 6.4,
+      "end": 6.66
+    },
+    {
+      "word": "is",
+      "start": 6.66,
+      "end": 6.88
+    },
+    {
+      "word": "not",
+      "start": 6.88,
+      "end": 7.12
+    },
+    {
+      "word": "an",
+      "start": 7.12,
+      "end": 7.26
+    },
+    {
+      "word": "accident.",
+      "start": 7.26,
+      "end": 7.62
+    },
+    {
+      "word": "It",
+      "start": 8.1,
+      "end": 8.18
+    },
+    {
+      "word": "is",
+      "start": 8.18,
+      "end": 8.38
+    },
+    {
+      "word": "engineered",
+      "start": 8.38,
+      "end": 8.82
+    },
+    {
+      "word": "to",
+      "start": 8.82,
+      "end": 9.32
+    },
+    {
+      "word": "hack",
+      "start": 9.32,
+      "end": 9.62
+    },
+    {
+      "word": "your",
+      "start": 9.62,
+      "end": 9.86
+    },
+    {
+      "word": "brain.",
+      "start": 9.86,
+      "end": 10.14
+    },
+    {
+      "word": "Behavioral",
+      "start": 10.66,
+      "end": 10.66
+    },
+    {
+      "word": "economists",
+      "start": 10.66,
+      "end": 11.14
+    },
+    {
+      "word": "call",
+      "start": 11.14,
+      "end": 11.42
+    },
+    {
+      "word": "it",
+      "start": 11.42,
+      "end": 11.64
+    },
+    {
+      "word": "the",
+      "start": 11.64,
+      "end": 11.76
+    },
+    {
+      "word": "pain",
+      "start": 11.76,
+      "end": 12.1
+    },
+    {
+      "word": "of",
+      "start": 12.1,
+      "end": 12.38
+    },
+    {
+      "word": "paying.",
+      "start": 12.38,
+      "end": 12.66
+    },
+    {
+      "word": "When",
+      "start": 13.22,
+      "end": 13.36
+    },
+    {
+      "word": "you",
+      "start": 13.36,
+      "end": 13.48
+    },
+    {
+      "word": "hand",
+      "start": 13.48,
+      "end": 13.66
+    },
+    {
+      "word": "over",
+      "start": 13.66,
+      "end": 13.86
+    },
+    {
+      "word": "a",
+      "start": 13.86,
+      "end": 14.0
+    },
+    {
+      "word": "$100",
+      "start": 14.0,
+      "end": 14.34
+    },
+    {
+      "word": "bill",
+      "start": 14.34,
+      "end": 14.68
+    },
+    {
+      "word": "in",
+      "start": 14.68,
+      "end": 14.82
+    },
+    {
+      "word": "cash,",
+      "start": 14.82,
+      "end": 15.1
+    },
+    {
+      "word": "your",
+      "start": 15.52,
+      "end": 15.6
+    },
+    {
+      "word": "brain",
+      "start": 15.6,
+      "end": 15.88
+    },
+    {
+      "word": "literally",
+      "start": 15.88,
+      "end": 16.38
+    },
+    {
+      "word": "registers",
+      "start": 16.38,
+      "end": 16.88
+    },
+    {
+      "word": "a",
+      "start": 16.88,
+      "end": 17.12
+    },
+    {
+      "word": "flash",
+      "start": 17.12,
+      "end": 17.4
+    },
+    {
+      "word": "of",
+      "start": 17.4,
+      "end": 17.56
+    },
+    {
+      "word": "discomfort.",
+      "start": 17.56,
+      "end": 18.02
+    },
+    {
+      "word": "Even",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "word": "with",
+      "start": 18.8,
+      "end": 18.92
+    },
+    {
+      "word": "a",
+      "start": 18.92,
+      "end": 19.04
+    },
+    {
+      "word": "credit",
+      "start": 19.04,
+      "end": 19.22
+    },
+    {
+      "word": "card,",
+      "start": 19.22,
+      "end": 19.52
+    },
+    {
+      "word": "everything",
+      "start": 19.9,
+      "end": 20.22
+    },
+    {
+      "word": "eventually",
+      "start": 20.22,
+      "end": 20.62
+    },
+    {
+      "word": "collides",
+      "start": 20.62,
+      "end": 21.08
+    },
+    {
+      "word": "on",
+      "start": 21.08,
+      "end": 21.24
+    },
+    {
+      "word": "one",
+      "start": 21.24,
+      "end": 21.62
+    },
+    {
+      "word": "ugly",
+      "start": 21.62,
+      "end": 22.02
+    },
+    {
+      "word": "statement",
+      "start": 22.02,
+      "end": 22.4
+    },
+    {
+      "word": "at",
+      "start": 22.4,
+      "end": 22.6
+    },
+    {
+      "word": "the",
+      "start": 22.6,
+      "end": 22.68
+    },
+    {
+      "word": "end",
+      "start": 22.68,
+      "end": 22.8
+    },
+    {
+      "word": "of",
+      "start": 22.8,
+      "end": 22.9
+    },
+    {
+      "word": "the",
+      "start": 22.9,
+      "end": 22.96
+    },
+    {
+      "word": "month.",
+      "start": 22.96,
+      "end": 23.18
+    },
+    {
+      "word": "You",
+      "start": 23.58,
+      "end": 23.78
+    },
+    {
+      "word": "open",
+      "start": 23.78,
+      "end": 23.98
+    },
+    {
+      "word": "your",
+      "start": 23.98,
+      "end": 24.14
+    },
+    {
+      "word": "banking",
+      "start": 24.14,
+      "end": 24.38
+    },
+    {
+      "word": "app,",
+      "start": 24.38,
+      "end": 24.7
+    },
+    {
+      "word": "you",
+      "start": 24.96,
+      "end": 25.04
+    },
+    {
+      "word": "see",
+      "start": 25.04,
+      "end": 25.2
+    },
+    {
+      "word": "$3,000",
+      "start": 25.2,
+      "end": 25.92
+    },
+    {
+      "word": "staring",
+      "start": 25.92,
+      "end": 26.48
+    },
+    {
+      "word": "back",
+      "start": 26.48,
+      "end": 26.8
+    },
+    {
+      "word": "at",
+      "start": 26.8,
+      "end": 26.96
+    },
+    {
+      "word": "you,",
+      "start": 26.96,
+      "end": 27.14
+    },
+    {
+      "word": "and",
+      "start": 27.28,
+      "end": 27.5
+    },
+    {
+      "word": "your",
+      "start": 27.5,
+      "end": 27.62
+    },
+    {
+      "word": "stomach",
+      "start": 27.62,
+      "end": 27.92
+    },
+    {
+      "word": "drops.",
+      "start": 27.92,
+      "end": 28.36
+    },
+    {
+      "word": "That",
+      "start": 28.36,
+      "end": 29.22
+    },
+    {
+      "word": "sting",
+      "start": 29.22,
+      "end": 29.6
+    },
+    {
+      "word": "is",
+      "start": 29.6,
+      "end": 29.86
+    },
+    {
+      "word": "uncomfortable,",
+      "start": 29.86,
+      "end": 30.42
+    },
+    {
+      "word": "but",
+      "start": 30.8,
+      "end": 31.06
+    },
+    {
+      "word": "it",
+      "start": 31.06,
+      "end": 31.14
+    },
+    {
+      "word": "is",
+      "start": 31.14,
+      "end": 31.32
+    },
+    {
+      "word": "also",
+      "start": 31.32,
+      "end": 31.66
+    },
+    {
+      "word": "your",
+      "start": 31.66,
+      "end": 31.86
+    },
+    {
+      "word": "built-in",
+      "start": 31.86,
+      "end": 32.38
+    },
+    {
+      "word": "brake",
+      "start": 32.38,
+      "end": 32.6
+    },
+    {
+      "word": "pedal.",
+      "start": 32.6,
+      "end": 32.94
+    },
+    {
+      "word": "Buy",
+      "start": 33.66,
+      "end": 33.68
+    },
+    {
+      "word": "Now,",
+      "start": 33.68,
+      "end": 33.88
+    },
+    {
+      "word": "Pay",
+      "start": 33.88,
+      "end": 34.06
+    },
+    {
+      "word": "Later",
+      "start": 34.06,
+      "end": 34.36
+    },
+    {
+      "word": "surgically",
+      "start": 34.36,
+      "end": 35.02
+    },
+    {
+      "word": "cuts",
+      "start": 35.02,
+      "end": 35.26
+    },
+    {
+      "word": "the",
+      "start": 35.26,
+      "end": 35.44
+    },
+    {
+      "word": "brake",
+      "start": 35.44,
+      "end": 35.6
+    },
+    {
+      "word": "line.",
+      "start": 35.6,
+      "end": 35.84
+    },
+    {
+      "word": "Instead",
+      "start": 36.24,
+      "end": 36.36
+    },
+    {
+      "word": "of",
+      "start": 36.36,
+      "end": 36.52
+    },
+    {
+      "word": "one",
+      "start": 36.52,
+      "end": 36.84
+    },
+    {
+      "word": "big",
+      "start": 36.84,
+      "end": 37.2
+    },
+    {
+      "word": "bill,",
+      "start": 37.2,
+      "end": 37.52
+    },
+    {
+      "word": "you",
+      "start": 37.9,
+      "end": 37.96
+    },
+    {
+      "word": "have",
+      "start": 37.96,
+      "end": 38.14
+    },
+    {
+      "word": "$25",
+      "start": 38.14,
+      "end": 38.74
+    },
+    {
+      "word": "leaving",
+      "start": 38.74,
+      "end": 39.2
+    },
+    {
+      "word": "your",
+      "start": 39.2,
+      "end": 39.46
+    },
+    {
+      "word": "checking",
+      "start": 39.46,
+      "end": 39.66
+    },
+    {
+      "word": "account",
+      "start": 39.66,
+      "end": 39.94
+    },
+    {
+      "word": "on",
+      "start": 39.94,
+      "end": 40.2
+    },
+    {
+      "word": "Tuesday",
+      "start": 40.2,
+      "end": 40.52
+    },
+    {
+      "word": "from",
+      "start": 40.52,
+      "end": 40.86
+    },
+    {
+      "word": "Klarna",
+      "start": 40.86,
+      "end": 41.24
+    },
+    {
+      "word": "for",
+      "start": 41.24,
+      "end": 41.52
+    },
+    {
+      "word": "groceries,",
+      "start": 41.52,
+      "end": 41.88
+    },
+    {
+      "word": "$35",
+      "start": 42.4,
+      "end": 42.92
+    },
+    {
+      "word": "on",
+      "start": 42.92,
+      "end": 43.32
+    },
+    {
+      "word": "Thursday",
+      "start": 43.32,
+      "end": 43.68
+    },
+    {
+      "word": "from",
+      "start": 43.68,
+      "end": 43.98
+    },
+    {
+      "word": "Affirm",
+      "start": 43.98,
+      "end": 44.36
+    },
+    {
+      "word": "for",
+      "start": 44.36,
+      "end": 44.62
+    },
+    {
+      "word": "sneakers,",
+      "start": 44.62,
+      "end": 44.92
+    },
+    {
+      "word": "$19",
+      "start": 45.48,
+      "end": 46.04
+    },
+    {
+      "word": "on",
+      "start": 46.04,
+      "end": 46.46
+    },
+    {
+      "word": "Saturday",
+      "start": 46.46,
+      "end": 46.76
+    },
+    {
+      "word": "from",
+      "start": 46.76,
+      "end": 47.06
+    },
+    {
+      "word": "Afterpay",
+      "start": 47.06,
+      "end": 47.56
+    },
+    {
+      "word": "for",
+      "start": 47.56,
+      "end": 47.78
+    },
+    {
+      "word": "takeout,",
+      "start": 47.78,
+      "end": 48.22
+    },
+    {
+      "word": "$12",
+      "start": 48.56,
+      "end": 48.98
+    },
+    {
+      "word": "next",
+      "start": 48.98,
+      "end": 49.44
+    },
+    {
+      "word": "Monday",
+      "start": 49.44,
+      "end": 49.74
+    },
+    {
+      "word": "from",
+      "start": 49.74,
+      "end": 50.06
+    },
+    {
+      "word": "PayPal",
+      "start": 50.06,
+      "end": 50.34
+    },
+    {
+      "word": "for",
+      "start": 50.34,
+      "end": 50.66
+    },
+    {
+      "word": "a",
+      "start": 50.66,
+      "end": 50.78
+    },
+    {
+      "word": "birthday",
+      "start": 50.78,
+      "end": 51.0
+    },
+    {
+      "word": "gift.",
+      "start": 51.0,
+      "end": 51.32
+    },
+    {
+      "word": "Every",
+      "start": 51.94,
+      "end": 52.32
+    },
+    {
+      "word": "single",
+      "start": 52.32,
+      "end": 52.68
+    },
+    {
+      "word": "slice",
+      "start": 52.68,
+      "end": 53.02
+    },
+    {
+      "word": "feels",
+      "start": 53.02,
+      "end": 53.34
+    },
+    {
+      "word": "harmless",
+      "start": 53.34,
+      "end": 53.78
+    },
+    {
+      "word": "on",
+      "start": 53.78,
+      "end": 54.0
+    },
+    {
+      "word": "its",
+      "start": 54.0,
+      "end": 54.14
+    },
+    {
+      "word": "own.",
+      "start": 54.14,
+      "end": 54.36
+    },
+    {
+      "word": "Your",
+      "start": 54.76,
+      "end": 54.88
+    },
+    {
+      "word": "brain",
+      "start": 54.88,
+      "end": 55.14
+    },
+    {
+      "word": "barely",
+      "start": 55.14,
+      "end": 55.66
+    },
+    {
+      "word": "flinches.",
+      "start": 55.66,
+      "end": 56.0
+    },
+    {
+      "word": "This",
+      "start": 56.0,
+      "end": 56.48
+    },
+    {
+      "word": "is",
+      "start": 56.48,
+      "end": 56.66
+    },
+    {
+      "word": "just",
+      "start": 56.66,
+      "end": 56.9
+    },
+    {
+      "word": "one",
+      "start": 56.9,
+      "end": 57.26
+    },
+    {
+      "word": "piece",
+      "start": 57.26,
+      "end": 57.6
+    },
+    {
+      "word": "of",
+      "start": 57.6,
+      "end": 57.84
+    },
+    {
+      "word": "a",
+      "start": 57.84,
+      "end": 57.98
+    },
+    {
+      "word": "$150B",
+      "start": 57.98,
+      "end": 59.42
+    },
+    {
+      "word": "trap.",
+      "start": 59.42,
+      "end": 59.98
+    },
+    {
+      "word": "Watch",
+      "start": 60.56,
+      "end": 60.74
+    },
+    {
+      "word": "the",
+      "start": 60.74,
+      "end": 60.94
+    },
+    {
+      "word": "full",
+      "start": 60.94,
+      "end": 61.18
+    },
+    {
+      "word": "10-minute",
+      "start": 61.18,
+      "end": 61.52
+    },
+    {
+      "word": "documentary",
+      "start": 61.52,
+      "end": 62.0
+    },
+    {
+      "word": "on",
+      "start": 62.0,
+      "end": 62.3
+    },
+    {
+      "word": "Coldframe",
+      "start": 62.3,
+      "end": 62.7
+    },
+    {
+      "word": "Docs,",
+      "start": 62.7,
+      "end": 63.2
+    },
+    {
+      "word": "link",
+      "start": 63.38,
+      "end": 63.48
+    },
+    {
+      "word": "in",
+      "start": 63.48,
+      "end": 63.64
+    },
+    {
+      "word": "bio,",
+      "start": 63.64,
+      "end": 63.86
+    },
+    {
+      "word": "or",
+      "start": 64.28,
+      "end": 64.34
+    },
+    {
+      "word": "tap",
+      "start": 64.34,
+      "end": 64.54
+    },
+    {
+      "word": "the",
+      "start": 64.54,
+      "end": 64.7
+    },
+    {
+      "word": "channel",
+      "start": 64.7,
+      "end": 64.96
+    },
+    {
+      "word": "right",
+      "start": 64.96,
+      "end": 65.28
+    },
+    {
+      "word": "now.",
+      "start": 65.28,
+      "end": 65.62
+    }
+  ]
+}

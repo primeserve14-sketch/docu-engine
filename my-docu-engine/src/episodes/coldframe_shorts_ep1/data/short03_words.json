@@ -1,0 +1,789 @@
+{
+  "words": [
+    {
+      "word": "Over",
+      "start": 0.0,
+      "end": 0.28
+    },
+    {
+      "word": "$150B",
+      "start": 0.28,
+      "end": 1.68
+    },
+    {
+      "word": "in",
+      "start": 1.68,
+      "end": 2.5
+    },
+    {
+      "word": "Buy",
+      "start": 2.5,
+      "end": 2.8
+    },
+    {
+      "word": "Now,",
+      "start": 2.8,
+      "end": 2.98
+    },
+    {
+      "word": "Pay",
+      "start": 2.98,
+      "end": 3.16
+    },
+    {
+      "word": "Later",
+      "start": 3.16,
+      "end": 3.38
+    },
+    {
+      "word": "debt",
+      "start": 3.38,
+      "end": 3.72
+    },
+    {
+      "word": "is",
+      "start": 3.72,
+      "end": 4.02
+    },
+    {
+      "word": "completely",
+      "start": 4.02,
+      "end": 4.66
+    },
+    {
+      "word": "invisible",
+      "start": 4.66,
+      "end": 5.3
+    },
+    {
+      "word": "to",
+      "start": 5.3,
+      "end": 5.58
+    },
+    {
+      "word": "banks.",
+      "start": 5.58,
+      "end": 5.88
+    },
+    {
+      "word": "And",
+      "start": 6.62,
+      "end": 6.76
+    },
+    {
+      "word": "one",
+      "start": 6.76,
+      "end": 7.04
+    },
+    {
+      "word": "major",
+      "start": 7.04,
+      "end": 7.3
+    },
+    {
+      "word": "country",
+      "start": 7.3,
+      "end": 7.72
+    },
+    {
+      "word": "just",
+      "start": 7.72,
+      "end": 8.04
+    },
+    {
+      "word": "decided",
+      "start": 8.04,
+      "end": 8.56
+    },
+    {
+      "word": "it",
+      "start": 8.56,
+      "end": 8.82
+    },
+    {
+      "word": "had",
+      "start": 8.82,
+      "end": 8.98
+    },
+    {
+      "word": "seen",
+      "start": 8.98,
+      "end": 9.32
+    },
+    {
+      "word": "enough.",
+      "start": 9.32,
+      "end": 9.68
+    },
+    {
+      "word": "On",
+      "start": 10.16,
+      "end": 10.3
+    },
+    {
+      "word": "July",
+      "start": 10.3,
+      "end": 10.46
+    },
+    {
+      "word": "15,",
+      "start": 10.46,
+      "end": 10.94
+    },
+    {
+      "word": "2026,",
+      "start": 11.16,
+      "end": 11.78
+    },
+    {
+      "word": "the",
+      "start": 12.2,
+      "end": 12.22
+    },
+    {
+      "word": "United",
+      "start": 12.22,
+      "end": 12.48
+    },
+    {
+      "word": "Kingdom's",
+      "start": 12.48,
+      "end": 13.04
+    },
+    {
+      "word": "Financial",
+      "start": 13.04,
+      "end": 13.34
+    },
+    {
+      "word": "Conduct",
+      "start": 13.34,
+      "end": 13.82
+    },
+    {
+      "word": "Authority",
+      "start": 13.82,
+      "end": 14.28
+    },
+    {
+      "word": "officially",
+      "start": 14.28,
+      "end": 14.9
+    },
+    {
+      "word": "pulled",
+      "start": 14.9,
+      "end": 15.34
+    },
+    {
+      "word": "Buy",
+      "start": 15.34,
+      "end": 15.62
+    },
+    {
+      "word": "Now,",
+      "start": 15.62,
+      "end": 15.8
+    },
+    {
+      "word": "Pay",
+      "start": 15.8,
+      "end": 15.98
+    },
+    {
+      "word": "Later",
+      "start": 15.98,
+      "end": 16.24
+    },
+    {
+      "word": "out",
+      "start": 16.24,
+      "end": 16.58
+    },
+    {
+      "word": "of",
+      "start": 16.58,
+      "end": 16.7
+    },
+    {
+      "word": "the",
+      "start": 16.7,
+      "end": 16.8
+    },
+    {
+      "word": "Wild",
+      "start": 16.8,
+      "end": 16.98
+    },
+    {
+      "word": "West",
+      "start": 16.98,
+      "end": 17.28
+    },
+    {
+      "word": "and",
+      "start": 17.28,
+      "end": 17.74
+    },
+    {
+      "word": "placed",
+      "start": 17.74,
+      "end": 17.98
+    },
+    {
+      "word": "it",
+      "start": 17.98,
+      "end": 18.18
+    },
+    {
+      "word": "under",
+      "start": 18.18,
+      "end": 18.4
+    },
+    {
+      "word": "full",
+      "start": 18.4,
+      "end": 18.76
+    },
+    {
+      "word": "financial",
+      "start": 18.76,
+      "end": 19.18
+    },
+    {
+      "word": "regulation.",
+      "start": 19.18,
+      "end": 19.78
+    },
+    {
+      "word": "Before",
+      "start": 20.46,
+      "end": 20.68
+    },
+    {
+      "word": "that",
+      "start": 20.68,
+      "end": 20.88
+    },
+    {
+      "word": "date,",
+      "start": 20.88,
+      "end": 21.16
+    },
+    {
+      "word": "third-party",
+      "start": 21.52,
+      "end": 21.94
+    },
+    {
+      "word": "pay-in-3",
+      "start": 21.94,
+      "end": 22.6
+    },
+    {
+      "word": "and",
+      "start": 22.6,
+      "end": 22.84
+    },
+    {
+      "word": "pay-in-4",
+      "start": 22.84,
+      "end": 23.4
+    },
+    {
+      "word": "loans",
+      "start": 23.4,
+      "end": 23.64
+    },
+    {
+      "word": "in",
+      "start": 23.64,
+      "end": 23.8
+    },
+    {
+      "word": "the",
+      "start": 23.8,
+      "end": 23.9
+    },
+    {
+      "word": "UK",
+      "start": 23.9,
+      "end": 24.22
+    },
+    {
+      "word": "operated",
+      "start": 24.22,
+      "end": 24.76
+    },
+    {
+      "word": "inside",
+      "start": 24.76,
+      "end": 25.2
+    },
+    {
+      "word": "a",
+      "start": 25.2,
+      "end": 25.36
+    },
+    {
+      "word": "massive",
+      "start": 25.36,
+      "end": 25.84
+    },
+    {
+      "word": "legal",
+      "start": 25.84,
+      "end": 26.22
+    },
+    {
+      "word": "loophole.",
+      "start": 26.22,
+      "end": 26.64
+    },
+    {
+      "word": "Lenders",
+      "start": 27.16,
+      "end": 27.54
+    },
+    {
+      "word": "didn't",
+      "start": 27.54,
+      "end": 27.9
+    },
+    {
+      "word": "need",
+      "start": 27.9,
+      "end": 28.14
+    },
+    {
+      "word": "full",
+      "start": 28.14,
+      "end": 28.48
+    },
+    {
+      "word": "FCA",
+      "start": 28.48,
+      "end": 28.84
+    },
+    {
+      "word": "authorization.",
+      "start": 28.84,
+      "end": 29.38
+    },
+    {
+      "word": "They",
+      "start": 30.08,
+      "end": 30.1
+    },
+    {
+      "word": "didn't",
+      "start": 30.1,
+      "end": 30.26
+    },
+    {
+      "word": "have",
+      "start": 30.26,
+      "end": 30.4
+    },
+    {
+      "word": "to",
+      "start": 30.4,
+      "end": 30.52
+    },
+    {
+      "word": "run",
+      "start": 30.52,
+      "end": 30.72
+    },
+    {
+      "word": "real",
+      "start": 30.72,
+      "end": 31.1
+    },
+    {
+      "word": "affordability",
+      "start": 31.1,
+      "end": 31.56
+    },
+    {
+      "word": "checks.",
+      "start": 31.56,
+      "end": 32.0
+    },
+    {
+      "word": "And",
+      "start": 32.54,
+      "end": 32.58
+    },
+    {
+      "word": "if",
+      "start": 32.58,
+      "end": 32.68
+    },
+    {
+      "word": "a",
+      "start": 32.68,
+      "end": 32.84
+    },
+    {
+      "word": "shady",
+      "start": 32.84,
+      "end": 33.12
+    },
+    {
+      "word": "retailer",
+      "start": 33.12,
+      "end": 33.56
+    },
+    {
+      "word": "took",
+      "start": 33.56,
+      "end": 33.82
+    },
+    {
+      "word": "your",
+      "start": 33.82,
+      "end": 34.02
+    },
+    {
+      "word": "money",
+      "start": 34.02,
+      "end": 34.24
+    },
+    {
+      "word": "and",
+      "start": 34.24,
+      "end": 34.48
+    },
+    {
+      "word": "vanished",
+      "start": 34.48,
+      "end": 34.92
+    },
+    {
+      "word": "overnight,",
+      "start": 34.92,
+      "end": 35.32
+    },
+    {
+      "word": "you",
+      "start": 35.86,
+      "end": 35.96
+    },
+    {
+      "word": "didn't",
+      "start": 35.96,
+      "end": 36.1
+    },
+    {
+      "word": "get",
+      "start": 36.1,
+      "end": 36.24
+    },
+    {
+      "word": "the",
+      "start": 36.24,
+      "end": 36.4
+    },
+    {
+      "word": "same",
+      "start": 36.4,
+      "end": 36.64
+    },
+    {
+      "word": "legal",
+      "start": 36.64,
+      "end": 37.04
+    },
+    {
+      "word": "refund",
+      "start": 37.04,
+      "end": 37.44
+    },
+    {
+      "word": "shield",
+      "start": 37.44,
+      "end": 37.7
+    },
+    {
+      "word": "you",
+      "start": 37.7,
+      "end": 37.86
+    },
+    {
+      "word": "get",
+      "start": 37.86,
+      "end": 38.02
+    },
+    {
+      "word": "with",
+      "start": 38.02,
+      "end": 38.16
+    },
+    {
+      "word": "a",
+      "start": 38.16,
+      "end": 38.28
+    },
+    {
+      "word": "credit",
+      "start": 38.28,
+      "end": 38.46
+    },
+    {
+      "word": "card.",
+      "start": 38.46,
+      "end": 38.9
+    },
+    {
+      "word": "From",
+      "start": 39.34,
+      "end": 39.48
+    },
+    {
+      "word": "July",
+      "start": 39.48,
+      "end": 39.72
+    },
+    {
+      "word": "15",
+      "start": 39.72,
+      "end": 40.12
+    },
+    {
+      "word": "onward,",
+      "start": 40.12,
+      "end": 40.54
+    },
+    {
+      "word": "that",
+      "start": 40.96,
+      "end": 41.08
+    },
+    {
+      "word": "loophole",
+      "start": 41.08,
+      "end": 41.5
+    },
+    {
+      "word": "slammed",
+      "start": 41.5,
+      "end": 42.06
+    },
+    {
+      "word": "shut.",
+      "start": 42.06,
+      "end": 42.46
+    },
+    {
+      "word": "UK",
+      "start": 42.98,
+      "end": 43.28
+    },
+    {
+      "word": "lenders",
+      "start": 43.28,
+      "end": 43.56
+    },
+    {
+      "word": "now",
+      "start": 43.56,
+      "end": 44.0
+    },
+    {
+      "word": "have",
+      "start": 44.0,
+      "end": 44.2
+    },
+    {
+      "word": "to",
+      "start": 44.2,
+      "end": 44.32
+    },
+    {
+      "word": "check",
+      "start": 44.32,
+      "end": 44.52
+    },
+    {
+      "word": "whether",
+      "start": 44.52,
+      "end": 44.7
+    },
+    {
+      "word": "you",
+      "start": 44.7,
+      "end": 44.9
+    },
+    {
+      "word": "can",
+      "start": 44.9,
+      "end": 45.06
+    },
+    {
+      "word": "genuinely",
+      "start": 45.06,
+      "end": 45.58
+    },
+    {
+      "word": "afford",
+      "start": 45.58,
+      "end": 46.04
+    },
+    {
+      "word": "the",
+      "start": 46.04,
+      "end": 46.18
+    },
+    {
+      "word": "repayments",
+      "start": 46.18,
+      "end": 46.68
+    },
+    {
+      "word": "before",
+      "start": 46.68,
+      "end": 47.1
+    },
+    {
+      "word": "approving",
+      "start": 47.1,
+      "end": 47.5
+    },
+    {
+      "word": "you.",
+      "start": 47.5,
+      "end": 47.74
+    },
+    {
+      "word": "This",
+      "start": 47.92,
+      "end": 48.12
+    },
+    {
+      "word": "is",
+      "start": 48.12,
+      "end": 48.28
+    },
+    {
+      "word": "just",
+      "start": 48.28,
+      "end": 48.5
+    },
+    {
+      "word": "one",
+      "start": 48.5,
+      "end": 48.86
+    },
+    {
+      "word": "piece",
+      "start": 48.86,
+      "end": 49.2
+    },
+    {
+      "word": "of",
+      "start": 49.2,
+      "end": 49.46
+    },
+    {
+      "word": "a",
+      "start": 49.46,
+      "end": 49.56
+    },
+    {
+      "word": "$150B",
+      "start": 49.56,
+      "end": 50.98
+    },
+    {
+      "word": "trap.",
+      "start": 50.98,
+      "end": 51.58
+    },
+    {
+      "word": "Watch",
+      "start": 52.04,
+      "end": 52.34
+    },
+    {
+      "word": "the",
+      "start": 52.34,
+      "end": 52.5
+    },
+    {
+      "word": "full",
+      "start": 52.5,
+      "end": 52.8
+    },
+    {
+      "word": "10-minute",
+      "start": 52.8,
+      "end": 53.12
+    },
+    {
+      "word": "documentary",
+      "start": 53.12,
+      "end": 53.58
+    },
+    {
+      "word": "on",
+      "start": 53.58,
+      "end": 53.92
+    },
+    {
+      "word": "Coldframe",
+      "start": 53.92,
+      "end": 54.3
+    },
+    {
+      "word": "Docs,",
+      "start": 54.3,
+      "end": 54.62
+    },
+    {
+      "word": "link",
+      "start": 54.62,
+      "end": 55.06
+    },
+    {
+      "word": "in",
+      "start": 55.06,
+      "end": 55.24
+    },
+    {
+      "word": "bio",
+      "start": 55.24,
+      "end": 55.48
+    },
+    {
+      "word": "or",
+      "start": 55.48,
+      "end": 55.94
+    },
+    {
+      "word": "tap",
+      "start": 55.94,
+      "end": 56.14
+    },
+    {
+      "word": "the",
+      "start": 56.14,
+      "end": 56.28
+    },
+    {
+      "word": "channel",
+      "start": 56.28,
+      "end": 56.56
+    },
+    {
+      "word": "right",
+      "start": 56.56,
+      "end": 56.9
+    },
+    {
+      "word": "now.",
+      "start": 56.9,
+      "end": 57.2
+    }
+  ]
+}
