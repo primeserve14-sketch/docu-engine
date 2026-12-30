@@ -15,7 +15,7 @@
       "act2": -14.03,
       "act3": -14.14
     },
-    "audioFile": "shorts_ep1/prep/short01_master_audio.mp3",
+    "audioFile": "shorts_ep1/prep_v2/short01_master_audio_v2.mp3",
     "act2VideoFile": "shorts_ep1/prep/short01_act2_cropped.mp4"
   },
   "short02": {
@@ -34,7 +34,7 @@
       "act2": -13.92,
       "act3": -14.19
     },
-    "audioFile": "shorts_ep1/prep/short02_master_audio.mp3",
+    "audioFile": "shorts_ep1/prep_v2/short02_master_audio_v2.mp3",
     "act2VideoFile": "shorts_ep1/prep/short02_act2_cropped.mp4"
   },
   "short03": {
@@ -53,7 +53,7 @@
       "act2": -13.91,
       "act3": -14.37
     },
-    "audioFile": "shorts_ep1/prep/short03_master_audio.mp3",
+    "audioFile": "shorts_ep1/prep_v2/short03_master_audio_v2.mp3",
     "act2VideoFile": "shorts_ep1/prep/short03_act2_cropped.mp4"
   }
 }
