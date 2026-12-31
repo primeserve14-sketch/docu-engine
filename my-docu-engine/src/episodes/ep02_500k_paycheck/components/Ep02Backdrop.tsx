@@ -66,7 +66,7 @@ export const Ep02Backdrop: React.FC<{
       <AbsoluteFill
         style={{
           transform: `scale(${scale}) translateY(${driftY}px)`,
-          filter: `brightness(${brightness}) contrast(1.08) saturate(0.84)${effectiveBlur > 0 ? ` blur(${effectiveBlur}px)` : ""}`,
+          filter: `brightness(${brightness}) contrast(1.12) saturate(0.76) sepia(0.08) hue-rotate(-6deg)${effectiveBlur > 0 ? ` blur(${effectiveBlur}px)` : ""}`,
         }}
       >
         <Loop durationInFrames={Math.max(30, clipLoopFrames)}>
@@ -83,6 +83,25 @@ export const Ep02Backdrop: React.FC<{
           />
         </Loop>
       </AbsoluteFill>
+
+      {/* Unified dark-editorial cool-slate shadow grade across all 8 Pexels clips */}
+      <AbsoluteFill
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(11, 20, 34, 0.34) 0%, rgba(16, 25, 38, 0.16) 45%, rgba(8, 13, 22, 0.42) 100%)",
+          mixBlendMode: "multiply",
+          pointerEvents: "none",
+        }}
+      />
+      {/* Subtle warm champagne midtone cohesion lift */}
+      <AbsoluteFill
+        style={{
+          background:
+            "radial-gradient(ellipse at 50% 44%, rgba(216, 178, 110, 0.11) 0%, transparent 62%)",
+          mixBlendMode: "screen",
+          pointerEvents: "none",
+        }}
+      />
 
       {/* Editorial color grade & vignette */}
       <AbsoluteFill

@@ -1,15 +1,15 @@
 import React from "react";
 import { Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CLAMP, EP02 } from "../theme";
+import { RoughHighlighterSweep, stepFrame12, wobbleDeg } from "./HandDrawnAnnotations";
 
 /**
- * Angled 3D archival paper-cutout proof sheet (#F4F0E6) with:
- * - Realistic masking tape strip + layered drop shadow
- * - 3D perspective page-in tilt
- * - Animated gold/crimson highlighter sweep synced to spoken cue
- * - Synced procedural paper-slide + felt-tip highlighter sweep SFX (-18 to -22 dB)
- * - Optional slamming red editorial stamp
- * - Clean source attribution line directly underneath
+ * Level 4 Vox / Johnny Harris 12fps Tactile Archival Paper-Cutout Sheet (#F4F0E6):
+ * - Quantizes card motion, stickers & highlighter sweeps to ~10-12fps (`Math.floor(t/3)*3`)
+ * - Tiny deliberate ±0.6deg hand-placed paper wobble
+ * - Off-white torn-paper edge border + deep layered contact shadow + subtle paper grain
+ * - Hand-drawn ragged SVG marker highlighter sweep (replaces sterile flat gradient boxes!)
+ * - Synced procedural paper-slide + felt-tip marker sweep SFX (-18 to -22 dB)
  */
 export const ProofCutout3D: React.FC<{
   masthead: string;
@@ -23,6 +23,7 @@ export const ProofCutout3D: React.FC<{
   tiltDeg?: number;
   width?: number;
   triggerFrameOffset?: number;
+  wobbleSeed?: number;
 }> = ({
   masthead,
   date,
@@ -35,22 +36,20 @@ export const ProofCutout3D: React.FC<{
   tiltDeg = -2.2,
   width = 980,
   triggerFrameOffset = 0,
+  wobbleSeed = 1,
 }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = Math.max(0, frame - triggerFrameOffset);
+  // Quantized ~10-12fps stop-motion cadence (while B-roll underneath stays silky 30fps!)
+  const sf = stepFrame12(t);
+  const handWobble = wobbleDeg(sf, wobbleSeed, 0.6);
 
-  const enterSp = spring({ frame: t, fps, config: EP02.spring.snappy });
-  const sweepPct = interpolate(t, [10, 32], [0, 100], {
-    ...CLAMP,
-    easing: EP02.ease.out,
-  });
-  const stampSp = spring({ frame: Math.max(0, t - 26), fps, config: EP02.spring.stamp });
-
-  const hlBg =
-    highlightColor === "crimson" ? "rgba(217, 56, 58, 0.30)" : "rgba(216, 178, 110, 0.48)";
+  const enterSp = spring({ frame: sf, fps, config: EP02.spring.snappy });
+  const stampSp = spring({ frame: Math.max(0, sf - 24), fps, config: EP02.spring.stamp });
 
   const parts = headline.split(highlightText);
+  const grainId = `paper-grain-${wobbleSeed}`;
 
   return (
     <div
@@ -58,13 +57,18 @@ export const ProofCutout3D: React.FC<{
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
-        transform: `perspective(1200px) rotateY(${interpolate(enterSp, [0, 1], [-8, 0], CLAMP)}deg) rotateZ(${tiltDeg}deg) translateY(${interpolate(
+        transform: `perspective(1200px) rotateY(${interpolate(enterSp, [0, 1], [-10, 0], CLAMP)}deg) rotateX(${interpolate(
           enterSp,
           [0, 1],
-          [38, 0],
+          [4, 0],
           CLAMP
-        )}px) scale(${interpolate(enterSp, [0, 1], [0.95, 1], CLAMP)})`,
-        opacity: interpolate(t, [0, 8], [0, 1], CLAMP),
+        )}deg) rotateZ(${tiltDeg + handWobble}deg) translateY(${interpolate(
+          enterSp,
+          [0, 1],
+          [40, 0],
+          CLAMP
+        )}px) scale(${interpolate(enterSp, [0, 1], [0.94, 1], CLAMP)})`,
+        opacity: interpolate(t, [0, 6], [0, 1], CLAMP),
       }}
     >
       <Sequence from={Math.max(0, triggerFrameOffset)} durationInFrames={24} layout="none">
@@ -73,6 +77,7 @@ export const ProofCutout3D: React.FC<{
       <Sequence from={Math.max(0, triggerFrameOffset + 10)} durationInFrames={20} layout="none">
         <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_marker_sweep.wav")} volume={0.18} />
       </Sequence>
+
       <div
         style={{
           position: "relative",
@@ -80,28 +85,55 @@ export const ProofCutout3D: React.FC<{
           backgroundColor: EP02.colors.paper,
           color: EP02.colors.ink,
           padding: "42px 48px 36px",
-          borderRadius: 6,
-          border: "2px solid #CFC6B2",
-          boxShadow: "0 34px 90px rgba(0,0,0,0.78), 0 4px 14px rgba(0,0,0,0.45)",
+          borderRadius: 4,
+          // Off-white torn-paper layered outer edge stroke + deep contact shadow
+          border: "2.5px solid #ECE6D8",
+          outline: "1px solid #BDB29A",
+          boxShadow:
+            "0 38px 98px rgba(0,0,0,0.84), 0 12px 28px rgba(0,0,0,0.58), 4px 6px 0 rgba(232,224,206,0.45)",
+          overflow: "visible",
         }}
       >
-        {/* Top masking tape strip */}
+        {/* Subtle organic archival paper grain overlay */}
+        <svg
+          width="100%"
+          height="100%"
+          style={{
+            position: "absolute",
+            inset: 0,
+            opacity: 0.08,
+            mixBlendMode: "multiply",
+            pointerEvents: "none",
+            borderRadius: 4,
+          }}
+        >
+          <filter id={grainId}>
+            <feTurbulence type="fractalNoise" baseFrequency="0.92" numOctaves={2} seed={wobbleSeed * 13} />
+            <feColorMatrix type="saturate" values="0" />
+          </filter>
+          <rect width="100%" height="100%" filter={`url(#${grainId})`} />
+        </svg>
+
+        {/* Top tactile masking tape strip with stepped hand-placed tilt */}
         <div
           style={{
             position: "absolute",
-            top: -18,
+            top: -19,
             left: "50%",
-            width: 170,
+            width: 174,
             height: 36,
-            backgroundColor: "rgba(216, 178, 110, 0.72)",
-            transform: "translateX(-50%) rotate(-1.6deg)",
-            boxShadow: "0 3px 10px rgba(0,0,0,0.28)",
+            backgroundColor: "rgba(216, 178, 110, 0.78)",
+            transform: `translateX(-50%) rotate(${-1.6 - handWobble * 0.5}deg)`,
+            boxShadow: "0 4px 12px rgba(0,0,0,0.34)",
+            borderLeft: "1px dashed rgba(255,255,255,0.45)",
+            borderRight: "1px dashed rgba(255,255,255,0.45)",
           }}
         />
 
         {/* Publication masthead */}
         <div
           style={{
+            position: "relative",
             display: "flex",
             justifyContent: "space-between",
             alignItems: "center",
@@ -132,12 +164,13 @@ export const ProofCutout3D: React.FC<{
           </span>
         </div>
 
-        {/* Headline with animated left-to-right highlighter sweep */}
+        {/* Headline with stepped hand-drawn SVG ragged highlighter sweep */}
         <div
           style={{
+            position: "relative",
             fontFamily: EP02.fonts.serif,
             fontSize: width < 820 ? 34 : 44,
-            lineHeight: 1.18,
+            lineHeight: 1.2,
             color: EP02.colors.ink,
             marginBottom: 18,
           }}
@@ -145,18 +178,14 @@ export const ProofCutout3D: React.FC<{
           {parts.length === 2 ? (
             <>
               {parts[0]}
-              <span
-                style={{
-                  position: "relative",
-                  display: "inline",
-                  padding: "0 6px",
-                  backgroundImage: `linear-gradient(transparent 10%, ${hlBg} 10%, ${hlBg} 92%, transparent 92%)`,
-                  backgroundRepeat: "no-repeat",
-                  backgroundSize: `${sweepPct}% 100%`,
-                }}
+              <RoughHighlighterSweep
+                localFrame={t}
+                startFrame={9}
+                durationFrames={21}
+                color={highlightColor}
               >
                 {highlightText}
-              </span>
+              </RoughHighlighterSweep>
               {parts[1]}
             </>
           ) : (
@@ -166,6 +195,7 @@ export const ProofCutout3D: React.FC<{
 
         <div
           style={{
+            position: "relative",
             fontFamily: EP02.fonts.body,
             fontSize: width < 820 ? 20 : 24,
             lineHeight: 1.4,
@@ -175,12 +205,12 @@ export const ProofCutout3D: React.FC<{
           {bodyLine}
         </div>
 
-        {stamp && t >= 26 && (
+        {stamp && sf >= 24 && (
           <div
             style={{
               position: "absolute",
               right: 28,
-              bottom: 24,
+              bottom: 22,
               border: `5px solid ${EP02.colors.crimson}`,
               color: EP02.colors.crimson,
               fontFamily: EP02.fonts.impact,
@@ -189,8 +219,9 @@ export const ProofCutout3D: React.FC<{
               letterSpacing: "0.12em",
               padding: "6px 18px",
               borderRadius: 4,
-              backgroundColor: "rgba(244, 240, 230, 0.88)",
-              transform: `rotate(-9deg) scale(${interpolate(stampSp, [0, 1], [1.9, 1], CLAMP)})`,
+              backgroundColor: "rgba(244, 240, 230, 0.90)",
+              boxShadow: "0 4px 12px rgba(0,0,0,0.28)",
+              transform: `rotate(${-9 + handWobble}deg) scale(${interpolate(stampSp, [0, 1], [1.9, 1], CLAMP)})`,
             }}
           >
             {stamp}
@@ -206,7 +237,7 @@ export const ProofCutout3D: React.FC<{
           fontSize: 15,
           letterSpacing: "0.08em",
           color: EP02.colors.goldBright,
-          textShadow: "0 2px 10px rgba(0,0,0,0.9)",
+          textShadow: "0 2px 10px rgba(0,0,0,0.92)",
         }}
       >
         {sourceCredit}

@@ -109,6 +109,38 @@ def main() -> None:
     slash = (smooth_lp(rng.standard_normal(len(t)).astype(np.float32), 9) - smooth_lp(rng.standard_normal(len(t)).astype(np.float32), 31)) * np.exp(-t * 36.0) * 0.25
     write_wav("ep02_waterfall_thud.wav", np.tanh((thud + slash) * 1.2), peak_db=-3.0)
 
+    # 7. Low ambient atmospheric hum under GlobalMigrationMap flight arcs (4.2s)
+    dur = 4.20
+    t = np.arange(int(dur * SR), dtype=np.float32) / SR
+    fade = np.sin(np.pi * np.clip(t / dur, 0.0, 1.0)) ** 0.85
+    hum_l = (
+        0.55 * np.sin(2 * np.pi * 69.3 * t)     # C#2 low drone
+        + 0.30 * np.sin(2 * np.pi * 103.8 * t)  # G#2 fifth
+        + 0.16 * np.sin(2 * np.pi * 138.6 * t + 0.4)
+    ) * (0.86 + 0.14 * np.sin(2 * np.pi * 0.55 * t)) * fade
+    hum_r = (
+        0.55 * np.sin(2 * np.pi * 69.5 * t + 0.15)
+        + 0.30 * np.sin(2 * np.pi * 104.1 * t + 0.3)
+        + 0.16 * np.sin(2 * np.pi * 138.2 * t)
+    ) * (0.86 + 0.14 * np.sin(2 * np.pi * 0.52 * t + 0.5)) * fade
+    write_wav("ep02_map_hum.wav", np.stack([hum_l, hum_r], axis=1), peak_db=-6.0)
+
+    # 8. Single dark felt-piano / low impact hit for shock stats (36.6%, 46%, 62%, $0)
+    dur = 1.65
+    t = np.arange(int(dur * SR), dtype=np.float32) / SR
+    f0 = 69.3  # C#2 dark moody root
+    env = np.minimum(1.0, t / 0.008) * np.exp(-t * 2.1)
+    # Warm felt-piano harmonic stack + subtle hammer click + sub reinforcement
+    piano = (
+        0.65 * np.sin(2 * np.pi * f0 * t)
+        + 0.28 * np.sin(2 * np.pi * (f0 * 2.001) * t) * np.exp(-t * 1.4)
+        + 0.14 * np.sin(2 * np.pi * (f0 * 3.003) * t) * np.exp(-t * 2.6)
+        + 0.06 * np.sin(2 * np.pi * (f0 * 4.006) * t) * np.exp(-t * 4.2)
+        + 0.42 * np.sin(2 * np.pi * (f0 * 0.5) * t) * np.exp(-t * 2.8)
+    ) * env
+    hammer = smooth_lp(rng.standard_normal(len(t)).astype(np.float32), 7) * np.exp(-t * 95.0) * 0.16
+    write_wav("ep02_piano_hit.wav", np.tanh((piano + hammer) * 1.25), peak_db=-2.5)
+
 
 if __name__ == "__main__":
     main()

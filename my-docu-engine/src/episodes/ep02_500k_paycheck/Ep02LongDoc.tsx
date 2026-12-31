@@ -27,7 +27,9 @@ import { Ep02Captions, type SuppressWindow } from "./components/Ep02Captions";
 import { UShapedCurveChart } from "./components/UShapedCurveChart";
 import { MonthlyWaterfall } from "./components/MonthlyWaterfall";
 import { GlobalComparisonPanel } from "./components/GlobalComparisonPanel";
+import { GlobalMigrationMap } from "./components/GlobalMigrationMap";
 import { ProofCutout3D } from "./components/ProofCutout3D";
+import { RoughMarkerCircle, dampedShake, stepFrame12, wobbleDeg } from "./components/HandDrawnAnnotations";
 
 const WORDS: Ep02Word[] = longData.words as Ep02Word[];
 export const EP02_LONG_FRAMES = Math.ceil((longData.durationSec || 585) * EP02.fps);
@@ -38,9 +40,14 @@ const GiantStatSlam: React.FC<{
   subText?: string;
   accent?: "gold" | "crimson" | "teal";
   localFrame: number;
-}> = ({ eyebrow, bigText, subText, accent = "crimson", localFrame }) => {
+  circle?: boolean;
+  shake?: boolean;
+}> = ({ eyebrow, bigText, subText, accent = "crimson", localFrame, circle = false, shake = false }) => {
   const { fps } = useVideoConfig();
-  const sp = spring({ frame: Math.max(0, localFrame), fps, config: EP02.spring.stamp });
+  const sf = stepFrame12(localFrame);
+  const sp = spring({ frame: sf, fps, config: EP02.spring.stamp });
+  const sh = shake ? dampedShake(localFrame, 4) : { x: 0, y: 0 };
+  const wob = circle ? wobbleDeg(sf, 11, 0.55) : 0;
   const color =
     accent === "crimson"
       ? EP02.colors.crimson
@@ -56,6 +63,7 @@ const GiantStatSlam: React.FC<{
         padding: "0 120px",
         textAlign: "center",
         zIndex: 62,
+        transform: `perspective(1200px) translate(${sh.x}px, ${sh.y}px) rotateZ(${wob}deg)`,
       }}
     >
       <div
@@ -72,17 +80,38 @@ const GiantStatSlam: React.FC<{
       </div>
       <div
         style={{
-          fontFamily: EP02.fonts.impact,
-          fontSize: bigText.length > 10 ? 116 : 158,
-          fontWeight: 900,
-          lineHeight: 0.96,
-          color,
-          letterSpacing: "-0.02em",
-          textShadow: `0 18px 54px rgba(0,0,0,0.92), 0 0 42px ${color}44`,
-          transform: `scale(${interpolate(sp, [0, 1], [1.28, 1], CLAMP)})`,
+          position: "relative",
+          display: "inline-flex",
+          justifyContent: "center",
+          alignItems: "center",
+          padding: circle ? "18px 46px" : 0,
         }}
       >
-        {bigText}
+        {circle && (
+          <RoughMarkerCircle
+            localFrame={localFrame}
+            startFrame={4}
+            durationFrames={18}
+            color={color}
+            width={bigText.length > 5 ? 690 : 480}
+            height={210}
+            strokeWidth={7.5}
+          />
+        )}
+        <div
+          style={{
+            fontFamily: EP02.fonts.impact,
+            fontSize: bigText.length > 10 ? 116 : 158,
+            fontWeight: 900,
+            lineHeight: 0.96,
+            color,
+            letterSpacing: "-0.02em",
+            textShadow: `0 18px 54px rgba(0,0,0,0.92), 0 0 42px ${color}44`,
+            transform: `scale(${interpolate(sp, [0, 1], [1.28, 1], CLAMP)})`,
+          }}
+        >
+          {bigText}
+        </div>
       </div>
       {subText && (
         <div
@@ -203,6 +232,7 @@ export const Ep02LongDoc: React.FC = () => {
       { fromFrame: cues.p6, toFrame: cues.p6 + 36 },
       { fromFrame: cues.thirtySix, toFrame: cues.thirtySix + 52 },
       { fromFrame: cues.fortySix, toFrame: cues.fortySix + 52 },
+      { fromFrame: cues.ukBonus, toFrame: cues.ukBonus + 52 },
       { fromFrame: cues.handcuffs, toFrame: cues.handcuffs + 48 },
       { fromFrame: cues.ninetyFive, toFrame: cues.ninetyFive + 52 },
       { fromFrame: cues.outroTease, toFrame: durationInFrames },
@@ -340,6 +370,7 @@ export const Ep02LongDoc: React.FC = () => {
             stamp="VERIFIED"
             highlightColor="crimson"
             triggerFrameOffset={cues.gsCold}
+            wobbleSeed={1}
           />
         </AbsoluteFill>
       )}
@@ -350,6 +381,8 @@ export const Ep02LongDoc: React.FC = () => {
           subText="LIVING PAYCHECK TO PAYCHECK"
           accent="crimson"
           localFrame={frame - cues.thirtySix}
+          circle
+          shake
         />
       )}
       {frame >= cues.fortySix && frame < cues.stingStart && (
@@ -359,8 +392,17 @@ export const Ep02LongDoc: React.FC = () => {
           subText="$500K+ earners almost match under-$50K households"
           accent="crimson"
           localFrame={frame - cues.fortySix}
+          circle
+          shake
         />
       )}
+
+      {/* Single dark felt-piano impact hit on shock stats (36.6%, 46%, 62%, final $0 slash) */}
+      {[cues.thirtySix, cues.fortySix, cues.ukBonus, cues.wfCard].map((cueF, idx) => (
+        <Sequence key={`piano-hit-${idx}`} from={Math.max(0, cueF)} durationInFrames={50} layout="none">
+          <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_piano_hit.wav")} volume={0.22} />
+        </Sequence>
+      ))}
 
       {/* 2.0-SECOND COLDFRAME INTRO STING (LONG VIDEO ONLY!) */}
       {frame >= cues.stingStart && frame < cues.stingStart + 60 && (
@@ -400,6 +442,7 @@ export const Ep02LongDoc: React.FC = () => {
           subText="Fixed bills lock in your best year of income — zero breathing room."
           accent="crimson"
           localFrame={frame - cues.handcuffs}
+          shake
         />
       )}
       {frame >= cues.bls && frame < cues.p4 && (
@@ -414,12 +457,13 @@ export const Ep02LongDoc: React.FC = () => {
             highlightColor="gold"
             tiltDeg={1.8}
             triggerFrameOffset={cues.bls}
+            wobbleSeed={2}
           />
         </AbsoluteFill>
       )}
 
       {/* PART 04: BRITAIN'S 62% SQUEEZE & THE GLOBAL SPREAD */}
-      {frame >= cues.p4 + 36 && frame < cues.adp && (
+      {frame >= cues.p4 + 36 && frame < cues.ukBonus && (
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
           <ProofCutout3D
             masthead="HM REVENUE & CUSTOMS • GOV.UK"
@@ -431,8 +475,20 @@ export const Ep02LongDoc: React.FC = () => {
             stamp="62% TRAP"
             highlightColor="crimson"
             triggerFrameOffset={cues.p4 + 36}
+            wobbleSeed={3}
           />
         </AbsoluteFill>
+      )}
+      {frame >= cues.ukBonus && frame < cues.adp && (
+        <GiantStatSlam
+          eyebrow="UK £100K–£125,140 TAX CLIFF"
+          bigText="62%"
+          subText="£20,000 bonus → only £7,600 take-home (2M+ hit in 2026/27)"
+          accent="crimson"
+          localFrame={frame - cues.ukBonus}
+          circle
+          shake
+        />
       )}
       {frame >= cues.adp && frame < cues.dubaiBeat && (
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
@@ -446,14 +502,21 @@ export const Ep02LongDoc: React.FC = () => {
             highlightColor="gold"
             tiltDeg={-1.6}
             triggerFrameOffset={cues.adp}
+            wobbleSeed={4}
           />
         </AbsoluteFill>
       )}
-      {frame >= cues.dubaiBeat && frame < cues.p5 && (
+      {frame >= cues.dubaiBeat && frame < Math.min(cues.p5, cues.dubaiBeat + 180) && (
+        <GlobalMigrationMap
+          triggerFrameOffset={cues.dubaiBeat}
+          durationInFrames={Math.min(180, Math.max(90, cues.p5 - cues.dubaiBeat))}
+        />
+      )}
+      {frame >= cues.dubaiBeat + 180 && frame < cues.p5 && (
         <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 70, zIndex: 58 }}>
           <GlobalComparisonPanel
-            revealedCount={frame >= cues.henley ? 3 : 2}
-            activeIndex={frame >= cues.henley ? 2 : 1}
+            revealedCount={3}
+            activeIndex={2}
             variant="16:9"
           />
         </AbsoluteFill>
@@ -540,6 +603,7 @@ export const Ep02LongDoc: React.FC = () => {
           subText="At $5K/mo or $40K/mo, you're still working just to keep the lights on."
           accent="crimson"
           localFrame={frame - cues.ninetyFive}
+          shake
         />
       )}
 

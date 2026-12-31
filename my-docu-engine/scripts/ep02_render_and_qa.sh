@@ -14,7 +14,7 @@ echo "=== 0/4: Verify Ep 2 Dedicated BGM & Procedural SFX ==="
 if [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/audio/ep02_dark_finance_bgm.mp3" ]; then
   python3 scripts/gen_ep02_bgm.py
 fi
-if [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/sfx/ep02_sub_boom.wav" ]; then
+if [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/sfx/ep02_sub_boom.wav" ] || [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/sfx/ep02_piano_hit.wav" ]; then
   python3 scripts/gen_ep02_sfx.py
 fi
 

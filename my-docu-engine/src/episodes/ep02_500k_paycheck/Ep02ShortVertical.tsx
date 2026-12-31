@@ -19,6 +19,7 @@ import { Ep02Captions, type SuppressWindow } from "./components/Ep02Captions";
 import { MonthlyWaterfall } from "./components/MonthlyWaterfall";
 import { GlobalComparisonPanel } from "./components/GlobalComparisonPanel";
 import { ProofCutout3D } from "./components/ProofCutout3D";
+import { RoughMarkerCircle, dampedShake, stepFrame12 } from "./components/HandDrawnAnnotations";
 
 export type ShortVariantId = "short01" | "short02" | "short03";
 
@@ -39,10 +40,13 @@ const VerticalHookBanner: React.FC<{
   headline: string;
   bigNumber: string;
   accent: "gold" | "crimson" | "teal";
-}> = ({ tag, headline, bigNumber, accent }) => {
+  circle?: boolean;
+}> = ({ tag, headline, bigNumber, accent, circle = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const sp = spring({ frame, fps, config: EP02.spring.stamp });
+  const sf = stepFrame12(frame);
+  const sp = spring({ frame: sf, fps, config: EP02.spring.stamp });
+  const sh = dampedShake(frame, 4);
   const color =
     accent === "crimson"
       ? EP02.colors.crimson
@@ -59,6 +63,7 @@ const VerticalHookBanner: React.FC<{
         right: 170, // Clears right 15% Reels/Shorts icon rail
         textAlign: "center",
         zIndex: 62,
+        transform: `perspective(1200px) translate(${sh.x}px, ${sh.y}px)`,
       }}
     >
       <div
@@ -78,17 +83,38 @@ const VerticalHookBanner: React.FC<{
       </div>
       <div
         style={{
+          position: "relative",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
           marginTop: 22,
-          fontFamily: EP02.fonts.impact,
-          fontSize: 128,
-          fontWeight: 900,
-          lineHeight: 0.94,
-          color,
-          textShadow: `0 16px 48px rgba(0,0,0,0.92), 0 0 36px ${color}44`,
-          transform: `scale(${interpolate(sp, [0, 1], [1.22, 1], CLAMP)})`,
+          padding: circle ? "12px 30px" : 0,
         }}
       >
-        {bigNumber}
+        {circle && (
+          <RoughMarkerCircle
+            localFrame={frame}
+            startFrame={3}
+            durationFrames={15}
+            color={color}
+            width={360}
+            height={170}
+            strokeWidth={7}
+          />
+        )}
+        <div
+          style={{
+            fontFamily: EP02.fonts.impact,
+            fontSize: 128,
+            fontWeight: 900,
+            lineHeight: 0.94,
+            color,
+            textShadow: `0 16px 48px rgba(0,0,0,0.92), 0 0 36px ${color}44`,
+            transform: `scale(${interpolate(sp, [0, 1], [1.22, 1], CLAMP)})`,
+          }}
+        >
+          {bigNumber}
+        </div>
       </div>
       <div
         style={{
@@ -257,6 +283,12 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
           ))}
         </>
       )}
+      {/* Dark felt-piano impact hit on Frame 1 shock stats (46% / 62%) */}
+      {(id === "short01" || id === "short03") && (
+        <Sequence from={0} durationInFrames={50} layout="none">
+          <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_piano_hit.wav")} volume={0.22} />
+        </Sequence>
+      )}
       {id === "short01" && frame < ctaStart && (
         <>
           {frame < 90 && (
@@ -265,6 +297,7 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
               bigNumber="46%"
               headline="Of $500K Earners Pay Only the Minimum"
               accent="crimson"
+              circle
             />
           )}
           {frame >= 90 && (
@@ -305,6 +338,7 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
                 highlightColor="gold"
                 width={780}
                 triggerFrameOffset={120}
+                wobbleSeed={2}
               />
             </div>
           )}
@@ -328,6 +362,7 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
               bigNumber="62%"
               headline="£20K Bonus → Only £7,600 Kept"
               accent="crimson"
+              circle
             />
           )}
           {frame >= 120 && frame < Math.round(durationInFrames * 0.56) && (
@@ -343,6 +378,7 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
                 highlightColor="crimson"
                 width={780}
                 triggerFrameOffset={120}
+                wobbleSeed={3}
               />
             </div>
           )}
