@@ -1,0 +1,629 @@
+import React, { useMemo } from "react";
+import {
+  AbsoluteFill,
+  Audio,
+  Sequence,
+  interpolate,
+  spring,
+  staticFile,
+  useCurrentFrame,
+  useVideoConfig,
+} from "remotion";
+import metaJson from "../../../public/episodes/ep02_500k_paycheck/data/ep02_meta.json";
+import longData from "../../../public/episodes/ep02_500k_paycheck/data/ep02_long_words.json";
+import {
+  CLAMP,
+  EP02,
+  EP02_BROLL,
+  EP02_CHAPTERS,
+  rollCounter,
+  triggerFrame,
+  type Ep02Word,
+} from "./theme";
+import { Ep02Backdrop } from "./components/Ep02Backdrop";
+import { ColdframeIntroSting } from "./components/ColdframeIntroSting";
+import { Ep02ChapterCard } from "./components/Ep02ChapterCard";
+import { Ep02Captions, type SuppressWindow } from "./components/Ep02Captions";
+import { UShapedCurveChart } from "./components/UShapedCurveChart";
+import { MonthlyWaterfall } from "./components/MonthlyWaterfall";
+import { GlobalComparisonPanel } from "./components/GlobalComparisonPanel";
+import { ProofCutout3D } from "./components/ProofCutout3D";
+
+const WORDS: Ep02Word[] = longData.words as Ep02Word[];
+export const EP02_LONG_FRAMES = Math.ceil((longData.durationSec || 585) * EP02.fps);
+
+const GiantStatSlam: React.FC<{
+  eyebrow: string;
+  bigText: string;
+  subText?: string;
+  accent?: "gold" | "crimson" | "teal";
+  localFrame: number;
+}> = ({ eyebrow, bigText, subText, accent = "crimson", localFrame }) => {
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: Math.max(0, localFrame), fps, config: EP02.spring.stamp });
+  const color =
+    accent === "crimson"
+      ? EP02.colors.crimson
+      : accent === "teal"
+      ? EP02.colors.teal
+      : EP02.colors.goldBright;
+
+  return (
+    <AbsoluteFill
+      style={{
+        justifyContent: "center",
+        alignItems: "center",
+        padding: "0 120px",
+        textAlign: "center",
+        zIndex: 62,
+      }}
+    >
+      <div
+        style={{
+          fontFamily: EP02.fonts.mono,
+          fontSize: 24,
+          letterSpacing: "0.32em",
+          color: EP02.colors.gold,
+          marginBottom: 16,
+          opacity: interpolate(localFrame, [0, 8], [0, 1], CLAMP),
+        }}
+      >
+        {eyebrow}
+      </div>
+      <div
+        style={{
+          fontFamily: EP02.fonts.impact,
+          fontSize: bigText.length > 10 ? 116 : 158,
+          fontWeight: 900,
+          lineHeight: 0.96,
+          color,
+          letterSpacing: "-0.02em",
+          textShadow: `0 18px 54px rgba(0,0,0,0.92), 0 0 42px ${color}44`,
+          transform: `scale(${interpolate(sp, [0, 1], [1.28, 1], CLAMP)})`,
+        }}
+      >
+        {bigText}
+      </div>
+      {subText && (
+        <div
+          style={{
+            marginTop: 22,
+            fontFamily: EP02.fonts.body,
+            fontSize: 34,
+            fontWeight: 700,
+            color: EP02.colors.white,
+            maxWidth: 1120,
+            textShadow: "0 4px 18px rgba(0,0,0,0.9)",
+            opacity: interpolate(localFrame, [5, 14], [0, 1], CLAMP),
+          }}
+        >
+          {subText}
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};
+
+export const Ep02LongDoc: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps, durationInFrames } = useVideoConfig();
+
+  // Dynamic Whisper word-level anchors (-0.06s default onset lead)
+  const cues = useMemo(() => {
+    const tf = (phrase: string, fallback: number, off = -0.06) =>
+      triggerFrame(WORDS, phrase, fps, off, 1, fallback);
+
+    const p1 = tf(EP02_CHAPTERS[0].anchor, 28);
+    const p2 = tf(EP02_CHAPTERS[1].anchor, 82);
+    const p3 = tf(EP02_CHAPTERS[2].anchor, 178);
+    const p4 = tf(EP02_CHAPTERS[3].anchor, 250);
+    const p5 = tf(EP02_CHAPTERS[4].anchor, 360);
+    const p6 = tf(EP02_CHAPTERS[5].anchor, 445);
+
+    const stingStart = Math.max(0, p1 - 60); // 2.0s intro sting right before PART 01
+    const gsCold = tf("Goldman Sachs surveyed", 9);
+    const thirtySix = tf("Thirty-six point six", 14);
+    const fortySix = tf("forty-six percent", 19);
+
+    const u60 = tf("sixty point eight", 36);
+    const u22 = tf("twenty-two point two", 46);
+    const u34 = tf("thirty-four point two", 58);
+    const u36 = tf("hits thirty-six point six", 64);
+
+    const wfTax = tf("federal, state, and local", 96);
+    const wfHouse = tf("Next comes the house", 110);
+    const wfKids = tf("Add two kids", 122);
+    const wfCars = tf("Max out retirement", 132);
+    const wfCard = tf("One surprise medical bill", 150);
+
+    const hedonic = tf("hedonic treadmill", 180);
+    const handcuffs = tf("golden handcuffs", 214);
+    const bls = tf("Bureau of Labor Statistics", 232);
+
+    const ukTax = tf("sixty percent tax trap", 262);
+    const ukBonus = tf("twenty-thousand-pound bonus", 284);
+    const adp = tf("A D P Research", 306);
+    const henley = tf("Henley's twenty twenty-six", 336);
+    const dubaiBeat = tf("Dubai and Singapore", 330);
+
+    const cashPoor = tf("cash-poor, not actually broke", 386);
+    const delay80 = tf("eighty percent of those", 412);
+    const delay45 = tf("forty-five percent have delayed", 424);
+
+    const gapFreedom = tf("Only the gap between", 454);
+    const ninetyFive = tf("ninety-five percent of your", 488);
+    const outroTease = Math.max(durationInFrames - 450, tf("And notice the single biggest", 510));
+
+    return {
+      stingStart,
+      p1,
+      p2,
+      p3,
+      p4,
+      p5,
+      p6,
+      gsCold,
+      thirtySix,
+      fortySix,
+      u60,
+      u22,
+      u34,
+      u36,
+      wfTax,
+      wfHouse,
+      wfKids,
+      wfCars,
+      wfCard,
+      hedonic,
+      handcuffs,
+      bls,
+      ukTax,
+      ukBonus,
+      adp,
+      henley,
+      dubaiBeat,
+      cashPoor,
+      delay80,
+      delay45,
+      gapFreedom,
+      ninetyFive,
+      outroTease,
+    };
+  }, [fps, durationInFrames]);
+
+  // Suppress bottom captions during intro sting, all 6 chapter cards, & giant kinetic takeovers
+  const suppressWindows: SuppressWindow[] = useMemo(
+    () => [
+      { fromFrame: cues.stingStart, toFrame: cues.stingStart + 60 },
+      { fromFrame: cues.p1, toFrame: cues.p1 + 36 },
+      { fromFrame: cues.p2, toFrame: cues.p2 + 36 },
+      { fromFrame: cues.p3, toFrame: cues.p3 + 36 },
+      { fromFrame: cues.p4, toFrame: cues.p4 + 36 },
+      { fromFrame: cues.p5, toFrame: cues.p5 + 36 },
+      { fromFrame: cues.p6, toFrame: cues.p6 + 36 },
+      { fromFrame: cues.thirtySix, toFrame: cues.thirtySix + 52 },
+      { fromFrame: cues.fortySix, toFrame: cues.fortySix + 52 },
+      { fromFrame: cues.handcuffs, toFrame: cues.handcuffs + 48 },
+      { fromFrame: cues.ninetyFive, toFrame: cues.ninetyFive + 52 },
+      { fromFrame: cues.outroTease, toFrame: durationInFrames },
+    ],
+    [cues, durationInFrames]
+  );
+
+  // Pick continuous moving B-roll clip matched to the active narrative section
+  const activeBroll = (() => {
+    if (frame < cues.gsCold) return { src: EP02_BROLL.nycNight, tint: "gold" as const, blur: 1.5 };
+    if (frame < cues.p1) return { src: EP02_BROLL.creditCard, tint: "crimson" as const, blur: 2.5 };
+    if (frame < cues.p2) return { src: EP02_BROLL.countingBills, tint: "slate" as const, blur: 5.0 };
+    if (frame < cues.wfHouse) return { src: EP02_BROLL.countingBills, tint: "crimson" as const, blur: 5.0 };
+    if (frame < cues.wfCars) return { src: EP02_BROLL.suburbanHomes, tint: "slate" as const, blur: 4.5 };
+    if (frame < cues.p3) return { src: EP02_BROLL.creditCard, tint: "crimson" as const, blur: 4.5 };
+    if (frame < cues.handcuffs) return { src: EP02_BROLL.stressedOffice, tint: "gold" as const, blur: 3.5 };
+    if (frame < cues.p4) return { src: EP02_BROLL.luxuryCarNight, tint: "crimson" as const, blur: 3.5 };
+    if (frame < cues.dubaiBeat) return { src: EP02_BROLL.londonCanary, tint: "gold" as const, blur: 4.0 };
+    if (frame < cues.p5) return { src: EP02_BROLL.dubaiNight, tint: "slate" as const, blur: 4.5 };
+    if (frame < cues.p6) return { src: EP02_BROLL.stressedOffice, tint: "slate" as const, blur: 4.2 };
+    if (frame < cues.outroTease) return { src: EP02_BROLL.nycNight, tint: "gold" as const, blur: 3.5 };
+    return { src: EP02_BROLL.suburbanHomes, tint: "slate" as const, blur: 6.0 };
+  })();
+
+  // Determine U-curve reveal step
+  const uStep =
+    frame >= cues.u36 ? 5 : frame >= cues.u34 ? 4 : frame >= cues.u22 ? 3 : frame >= cues.u60 ? 2 : 1;
+  const uStepFrame =
+    uStep === 5 ? cues.u36 : uStep === 4 ? cues.u34 : uStep === 3 ? cues.u22 : cues.u60;
+
+  // Determine Waterfall reveal step
+  const wfStep =
+    frame >= cues.wfCard
+      ? 5
+      : frame >= cues.wfCars
+      ? 4
+      : frame >= cues.wfKids
+      ? 3
+      : frame >= cues.wfHouse
+      ? 2
+      : frame >= cues.wfTax
+      ? 1
+      : 0;
+  const wfStepFrame =
+    wfStep === 5
+      ? cues.wfCard
+      : wfStep === 4
+      ? cues.wfCars
+      : wfStep === 3
+      ? cues.wfKids
+      : wfStep === 2
+      ? cues.wfHouse
+      : cues.wfTax;
+
+  return (
+    <AbsoluteFill style={{ backgroundColor: EP02.colors.slateBg, overflow: "hidden" }}>
+      {/* Stage 2 automatically enables mastered audio once ep02_mix_master.py runs */}
+      {metaJson.hasAudio && (
+        <Audio src={staticFile(metaJson.tracks.long.masterAudioFile)} volume={1} />
+      )}
+
+      {/* Continuous Moving B-Roll Base Layer (ZERO static empty voids!) */}
+      <Ep02Backdrop
+        src={activeBroll.src}
+        durationInFrames={durationInFrames}
+        zoomFrom={1.03}
+        zoomTo={1.08}
+        brightness={0.56}
+        blurPx={activeBroll.blur}
+        tint={activeBroll.tint}
+      />
+
+      {/* Top Documentary Header + Gold Progress Hairline */}
+      <div
+        style={{
+          position: "absolute",
+          top: 0,
+          left: 0,
+          right: 0,
+          height: 3,
+          backgroundColor: "rgba(255,255,255,0.12)",
+          zIndex: 82,
+        }}
+      >
+        <div
+          style={{
+            height: "100%",
+            width: `${(frame / Math.max(1, durationInFrames)) * 100}%`,
+            background: `linear-gradient(90deg, ${EP02.colors.gold}, ${EP02.colors.crimson})`,
+          }}
+        />
+      </div>
+      <div
+        style={{
+          position: "absolute",
+          top: 26,
+          left: 60,
+          right: 60,
+          display: "flex",
+          justifyContent: "space-between",
+          alignItems: "center",
+          fontFamily: EP02.fonts.mono,
+          fontSize: 16,
+          letterSpacing: "0.22em",
+          color: "rgba(246,247,250,0.68)",
+          zIndex: 80,
+          pointerEvents: "none",
+        }}
+      >
+        <span>
+          <span style={{ color: EP02.colors.gold }}>COLDFRAME</span> DOCS • EPISODE 02
+        </span>
+        <span>$500K PAYCHECK-TO-PAYCHECK</span>
+      </div>
+
+      {/* COLD OPEN (0:00 ZERO logo/title!) */}
+      {frame < cues.gsCold && (
+        <GiantStatSlam
+          eyebrow="HALF A MILLION DOLLARS A YEAR"
+          bigText={`$${rollCounter(frame, 0, 41667, 24)}/MO`}
+          subText="You would think money stress is officially over."
+          accent="gold"
+          localFrame={frame}
+        />
+      )}
+      {frame >= cues.gsCold && frame < cues.thirtySix && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
+          <ProofCutout3D
+            masthead="GOLDMAN SACHS ASSET MANAGEMENT"
+            date="OCTOBER 2026 • n=5,106"
+            headline="36.6% of $500,000+ households live paycheck to paycheck."
+            highlightText="36.6% of $500,000+ households"
+            bodyLine="Survey of US adults across working & retired generations — 5.7× the $87,460 median household income."
+            sourceCredit="Source: Goldman Sachs AM Retirement Survey & Insights Report (Oct 2026)"
+            stamp="VERIFIED"
+            highlightColor="crimson"
+            triggerFrameOffset={cues.gsCold}
+          />
+        </AbsoluteFill>
+      )}
+      {frame >= cues.thirtySix && frame < cues.thirtySix + 52 && (
+        <GiantStatSlam
+          eyebrow="EARNING $500,000+"
+          bigText="36.6%"
+          subText="LIVING PAYCHECK TO PAYCHECK"
+          accent="crimson"
+          localFrame={frame - cues.thirtySix}
+        />
+      )}
+      {frame >= cues.fortySix && frame < cues.stingStart && (
+        <GiantStatSlam
+          eyebrow="CREDIT CARD MINIMUM BALANCE"
+          bigText="46% vs 47%"
+          subText="$500K+ earners almost match under-$50K households"
+          accent="crimson"
+          localFrame={frame - cues.fortySix}
+        />
+      )}
+
+      {/* 2.0-SECOND COLDFRAME INTRO STING (LONG VIDEO ONLY!) */}
+      {frame >= cues.stingStart && frame < cues.stingStart + 60 && (
+        <Sequence from={cues.stingStart} durationInFrames={60} layout="none">
+          <ColdframeIntroSting hasIntroGif={metaJson.hasIntroGif} durationInFrames={60} />
+        </Sequence>
+      )}
+
+      {/* PART 01: U-SHAPED MONEY MYSTERY */}
+      {frame >= cues.p1 + 36 && frame < cues.p2 && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 70, zIndex: 58 }}>
+          <UShapedCurveChart revealStep={uStep} stepTriggerFrame={uStepFrame} variant="16:9" />
+        </AbsoluteFill>
+      )}
+
+      {/* PART 02: WHERE HALF A MILLION DOLLARS ACTUALLY DIES */}
+      {frame >= cues.p2 + 36 && frame < cues.p3 && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 72, zIndex: 58 }}>
+          <MonthlyWaterfall activeStep={wfStep} stepFrame={wfStepFrame} variant="16:9" />
+        </AbsoluteFill>
+      )}
+
+      {/* PART 03: THE 90-DAY RAISE TRAP */}
+      {frame >= cues.p3 + 36 && frame < cues.handcuffs && (
+        <GiantStatSlam
+          eyebrow="PSYCHOLOGY OF A RAISE"
+          bigText="90 DAYS"
+          subText="The Hedonic Treadmill: luxury resets into 'normal' in three months."
+          accent="gold"
+          localFrame={frame - (cues.p3 + 36)}
+        />
+      )}
+      {frame >= cues.handcuffs && frame < cues.bls && (
+        <GiantStatSlam
+          eyebrow="ECONOMISTS' NAME FOR IT"
+          bigText="GOLDEN HANDCUFFS"
+          subText="Fixed bills lock in your best year of income — zero breathing room."
+          accent="crimson"
+          localFrame={frame - cues.handcuffs}
+        />
+      )}
+      {frame >= cues.bls && frame < cues.p4 && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
+          <ProofCutout3D
+            masthead="U.S. BUREAU OF LABOR STATISTICS"
+            date="5-YEAR CPI SHIFT"
+            headline="US consumer prices climbed ~22% over the past five years."
+            highlightText="~22% over the past five years"
+            bodyLine="Even top-decile households pay dramatically more for the exact same life they bought in 2021."
+            sourceCredit="Source: BLS Consumer Price Index (CPI-U)"
+            highlightColor="gold"
+            tiltDeg={1.8}
+            triggerFrameOffset={cues.bls}
+          />
+        </AbsoluteFill>
+      )}
+
+      {/* PART 04: BRITAIN'S 62% SQUEEZE & THE GLOBAL SPREAD */}
+      {frame >= cues.p4 + 36 && frame < cues.adp && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
+          <ProofCutout3D
+            masthead="HM REVENUE & CUSTOMS • GOV.UK"
+            date="2026 / 27 TAX YEAR"
+            headline="Britain's £100K–£125,140 cliff hits 62% marginal tax."
+            highlightText="62% marginal tax"
+            bodyLine="A £20,000 bonus leaves only £7,600 take-home once Personal Allowance taper + NI apply. 2M+ affected."
+            sourceCredit="Source: HMRC / GOV.UK Income Tax & NI Thresholds (2026/27)"
+            stamp="62% TRAP"
+            highlightColor="crimson"
+            triggerFrameOffset={cues.p4 + 36}
+          />
+        </AbsoluteFill>
+      )}
+      {frame >= cues.adp && frame < cues.dubaiBeat && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", zIndex: 60 }}>
+          <ProofCutout3D
+            masthead="ADP RESEARCH • PEOPLE AT WORK"
+            date="34 COUNTRIES • ~38,000 WORKERS"
+            headline="57% of the global workforce lives paycheck to paycheck."
+            highlightText="57% of the global workforce"
+            bodyLine="North America: 58%  •  United Kingdom: 49%  •  Holding 3+ jobs worldwide: 61% still struggle."
+            sourceCredit="Source: ADP Research People at Work 2025 (June 2025)"
+            highlightColor="gold"
+            tiltDeg={-1.6}
+            triggerFrameOffset={cues.adp}
+          />
+        </AbsoluteFill>
+      )}
+      {frame >= cues.dubaiBeat && frame < cues.p5 && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 70, zIndex: 58 }}>
+          <GlobalComparisonPanel
+            revealedCount={frame >= cues.henley ? 3 : 2}
+            activeIndex={frame >= cues.henley ? 2 : 1}
+            variant="16:9"
+          />
+        </AbsoluteFill>
+      )}
+
+      {/* PART 05: CASH-POOR VS ACTUALLY BROKE */}
+      {frame >= cues.p5 + 36 && frame < cues.delay80 && (
+        <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", paddingBottom: 70, zIndex: 58 }}>
+          <div style={{ display: "flex", gap: 36, width: 1380 }}>
+            <div
+              style={{
+                flex: 1,
+                padding: "42px 38px",
+                borderRadius: 20,
+                backgroundColor: "rgba(13,19,28,0.90)",
+                border: `2px solid ${EP02.colors.crimson}`,
+                opacity: frame < cues.cashPoor ? 1 : 0.58,
+                transform: frame < cues.cashPoor ? "scale(1.03)" : "scale(1)",
+              }}
+            >
+              <div style={{ fontFamily: EP02.fonts.mono, fontSize: 16, letterSpacing: "0.24em", color: EP02.colors.crimson }}>
+                $40,000 HOUSEHOLD
+              </div>
+              <div style={{ fontFamily: EP02.fonts.serif, fontSize: 44, color: EP02.colors.white, marginTop: 10 }}>
+                Actually Broke
+              </div>
+              <div style={{ fontFamily: EP02.fonts.body, fontSize: 24, color: EP02.colors.steel, marginTop: 16, lineHeight: 1.45 }}>
+                Choosing between groceries and electricity at the end of the month. Zero net asset cushion.
+              </div>
+            </div>
+
+            <div
+              style={{
+                flex: 1,
+                padding: "42px 38px",
+                borderRadius: 20,
+                backgroundColor: "rgba(13,19,28,0.90)",
+                border: `2px solid ${EP02.colors.gold}`,
+                opacity: frame >= cues.cashPoor ? 1 : 0.58,
+                transform: frame >= cues.cashPoor ? "scale(1.03)" : "scale(1)",
+              }}
+            >
+              <div style={{ fontFamily: EP02.fonts.mono, fontSize: 16, letterSpacing: "0.24em", color: EP02.colors.gold }}>
+                $500,000+ HOUSEHOLD
+              </div>
+              <div style={{ fontFamily: EP02.fonts.serif, fontSize: 44, color: EP02.colors.white, marginTop: 10 }}>
+                Cash-Poor
+              </div>
+              <div style={{ fontFamily: EP02.fonts.body, fontSize: 24, color: EP02.colors.steel, marginTop: 16, lineHeight: 1.45 }}>
+                Wealth locked inside home equity, 401(k)s & brokerages — squeezed on monthly liquid cash.
+              </div>
+            </div>
+          </div>
+        </AbsoluteFill>
+      )}
+      {frame >= cues.delay80 && frame < cues.p6 && (
+        <GiantStatSlam
+          eyebrow="GOLDMAN SACHS • $500K+ EARNERS"
+          bigText={frame >= cues.delay45 ? "45%" : "80%"}
+          subText={
+            frame >= cues.delay45
+              ? "Delayed saving for retirement — highest share of any income group"
+              : "Say they had to delay a major financial goal"
+          }
+          accent={frame >= cues.delay45 ? "crimson" : "gold"}
+          localFrame={frame >= cues.delay45 ? frame - cues.delay45 : frame - cues.delay80}
+        />
+      )}
+
+      {/* PART 06: THE ONLY RULE THAT BUYS FREEDOM */}
+      {frame >= cues.p6 + 36 && frame < cues.ninetyFive && (
+        <GiantStatSlam
+          eyebrow="THE REAL FORMULA"
+          bigText="EARNINGS − FIXED BILLS"
+          subText="Keep fixed costs boring so every raise widens your freedom, not your cage."
+          accent="teal"
+          localFrame={frame - (cues.p6 + 36)}
+        />
+      )}
+      {frame >= cues.ninetyFive && frame < cues.outroTease && (
+        <GiantStatSlam
+          eyebrow="OVERHEAD WARNING"
+          bigText="95% LOCKED"
+          subText="At $5K/mo or $40K/mo, you're still working just to keep the lights on."
+          accent="crimson"
+          localFrame={frame - cues.ninetyFive}
+        />
+      )}
+
+      {/* CLEAN 15-SECOND END-SCREEN OUTRO (Left/Right card zones open for YouTube End Screen!) */}
+      {frame >= cues.outroTease && (
+        <AbsoluteFill style={{ zIndex: 70, padding: "92px 84px 66px" }}>
+          <div style={{ textAlign: "center" }}>
+            <div style={{ fontFamily: EP02.fonts.mono, fontSize: 18, letterSpacing: "0.28em", color: EP02.colors.gold }}>
+              NEXT INVESTIGATION • EPISODE 03
+            </div>
+            <div
+              style={{
+                fontFamily: EP02.fonts.serif,
+                fontSize: 52,
+                color: EP02.colors.white,
+                maxWidth: 1180,
+                margin: "12px auto 0",
+                lineHeight: 1.12,
+              }}
+            >
+              If every country has a housing crisis… who is actually buying the homes?
+            </div>
+          </div>
+
+          {/* Left/Right reserved clean dashed slots for YouTube Studio End Screen cards */}
+          <div
+            style={{
+              marginTop: 72,
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              padding: "0 48px",
+            }}
+          >
+            <div
+              style={{
+                width: 540,
+                height: 304,
+                borderRadius: 18,
+                border: `1.5px dashed rgba(216,178,110,0.28)`,
+                backgroundColor: "rgba(13,19,28,0.34)",
+              }}
+            />
+            <div
+              style={{
+                width: 540,
+                height: 304,
+                borderRadius: 18,
+                border: `1.5px dashed rgba(216,178,110,0.28)`,
+                backgroundColor: "rgba(13,19,28,0.34)",
+              }}
+            />
+          </div>
+
+          <div
+            style={{
+              position: "absolute",
+              bottom: 34,
+              left: 0,
+              right: 0,
+              textAlign: "center",
+              fontFamily: EP02.fonts.mono,
+              fontSize: 14,
+              color: EP02.colors.steel,
+              letterSpacing: "0.1em",
+            }}
+          >
+            Educational analysis only • Not financial advice • Coldframe Docs
+          </div>
+        </AbsoluteFill>
+      )}
+
+      {/* SLEEK 1.2s CHAPTER CARDS (PART 01..06) */}
+      {EP02_CHAPTERS.map((ch, idx) => {
+        const start = [cues.p1, cues.p2, cues.p3, cues.p4, cues.p5, cues.p6][idx];
+        return (
+          <Sequence key={ch.id} from={start} durationInFrames={36} layout="none">
+            <Ep02ChapterCard partLabel={ch.id} title={ch.title} durationInFrames={36} />
+          </Sequence>
+        );
+      })}
+
+      {/* Word-synced Borderless Kinetic Captions (auto-hidden on takeovers & chapters) */}
+      <Ep02Captions words={WORDS} suppressWindows={suppressWindows} variant="16:9" />
+    </AbsoluteFill>
+  );
+};

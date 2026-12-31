@@ -1,0 +1,36 @@
+{
+  "status": "PLACEHOLDER_PRE_VO",
+  "note": "Stage 1.5 estimated word timings @ 150 wpm ONLY for TypeScript compile & preview. Stage 2 overwrites via scripts/ep02_align_whisper.py with real faster-whisper word timestamps.",
+  "hasAudio": false,
+  "hasIntroGif": false,
+  "tracks": {
+    "long": {
+      "scriptFile": "scripts/ep02_long_vo.txt",
+      "wordsFile": "episodes/ep02_500k_paycheck/data/ep02_long_words.json",
+      "masterAudioFile": "episodes/ep02_500k_paycheck/audio/ep02_long_master.wav",
+      "wordCount": 1298,
+      "durationSec": 584.32
+    },
+    "short01": {
+      "scriptFile": "scripts/ep02_short_01_vo.txt",
+      "wordsFile": "episodes/ep02_500k_paycheck/data/ep02_short01_words.json",
+      "masterAudioFile": "episodes/ep02_500k_paycheck/audio/ep02_short01_master.wav",
+      "wordCount": 130,
+      "durationSec": 60.0
+    },
+    "short02": {
+      "scriptFile": "scripts/ep02_short_02_vo.txt",
+      "wordsFile": "episodes/ep02_500k_paycheck/data/ep02_short02_words.json",
+      "masterAudioFile": "episodes/ep02_500k_paycheck/audio/ep02_short02_master.wav",
+      "wordCount": 126,
+      "durationSec": 58.24
+    },
+    "short03": {
+      "scriptFile": "scripts/ep02_short_03_vo.txt",
+      "wordsFile": "episodes/ep02_500k_paycheck/data/ep02_short03_words.json",
+      "masterAudioFile": "episodes/ep02_500k_paycheck/audio/ep02_short03_master.wav",
+      "wordCount": 127,
+      "durationSec": 58.06
+    }
+  }
+}

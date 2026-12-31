@@ -1,0 +1,636 @@
+{
+  "status": "PLACEHOLDER_PRE_VO",
+  "durationSec": 58.24,
+  "words": [
+    {
+      "word": "Ever",
+      "start": 0.0,
+      "end": 0.4
+    },
+    {
+      "word": "wonder",
+      "start": 0.42,
+      "end": 0.82
+    },
+    {
+      "word": "why",
+      "start": 0.84,
+      "end": 1.24
+    },
+    {
+      "word": "your",
+      "start": 1.26,
+      "end": 1.66
+    },
+    {
+      "word": "last",
+      "start": 1.68,
+      "end": 2.08
+    },
+    {
+      "word": "raise",
+      "start": 2.1,
+      "end": 2.5
+    },
+    {
+      "word": "felt",
+      "start": 2.52,
+      "end": 2.92
+    },
+    {
+      "word": "amazing",
+      "start": 2.94,
+      "end": 3.34
+    },
+    {
+      "word": "for",
+      "start": 3.36,
+      "end": 3.76
+    },
+    {
+      "word": "ninety",
+      "start": 3.78,
+      "end": 4.18
+    },
+    {
+      "word": "days,",
+      "start": 4.2,
+      "end": 4.62
+    },
+    {
+      "word": "and",
+      "start": 4.76,
+      "end": 5.16
+    },
+    {
+      "word": "then",
+      "start": 5.18,
+      "end": 5.58
+    },
+    {
+      "word": "you",
+      "start": 5.6,
+      "end": 6.0
+    },
+    {
+      "word": "felt",
+      "start": 6.02,
+      "end": 6.42
+    },
+    {
+      "word": "broke",
+      "start": 6.44,
+      "end": 6.84
+    },
+    {
+      "word": "again?",
+      "start": 6.86,
+      "end": 7.32
+    },
+    {
+      "word": "Psychologists",
+      "start": 7.6,
+      "end": 8.0
+    },
+    {
+      "word": "call",
+      "start": 8.02,
+      "end": 8.42
+    },
+    {
+      "word": "it",
+      "start": 8.44,
+      "end": 8.84
+    },
+    {
+      "word": "the",
+      "start": 8.86,
+      "end": 9.26
+    },
+    {
+      "word": "hedonic",
+      "start": 9.28,
+      "end": 9.68
+    },
+    {
+      "word": "treadmill,",
+      "start": 9.7,
+      "end": 10.12
+    },
+    {
+      "word": "and",
+      "start": 10.26,
+      "end": 10.66
+    },
+    {
+      "word": "it",
+      "start": 10.68,
+      "end": 11.08
+    },
+    {
+      "word": "traps",
+      "start": 11.1,
+      "end": 11.5
+    },
+    {
+      "word": "people",
+      "start": 11.52,
+      "end": 11.92
+    },
+    {
+      "word": "at",
+      "start": 11.94,
+      "end": 12.34
+    },
+    {
+      "word": "every",
+      "start": 12.36,
+      "end": 12.76
+    },
+    {
+      "word": "single",
+      "start": 12.78,
+      "end": 13.18
+    },
+    {
+      "word": "income",
+      "start": 13.2,
+      "end": 13.6
+    },
+    {
+      "word": "level",
+      "start": 13.62,
+      "end": 14.02
+    },
+    {
+      "word": "on",
+      "start": 14.04,
+      "end": 14.44
+    },
+    {
+      "word": "earth.",
+      "start": 14.46,
+      "end": 14.92
+    },
+    {
+      "word": "Here",
+      "start": 15.2,
+      "end": 15.6
+    },
+    {
+      "word": "is",
+      "start": 15.62,
+      "end": 16.02
+    },
+    {
+      "word": "what",
+      "start": 16.04,
+      "end": 16.44
+    },
+    {
+      "word": "actually",
+      "start": 16.46,
+      "end": 16.86
+    },
+    {
+      "word": "happens.",
+      "start": 16.88,
+      "end": 17.34
+    },
+    {
+      "word": "When",
+      "start": 17.62,
+      "end": 18.02
+    },
+    {
+      "word": "your",
+      "start": 18.04,
+      "end": 18.44
+    },
+    {
+      "word": "paycheck",
+      "start": 18.46,
+      "end": 18.86
+    },
+    {
+      "word": "goes",
+      "start": 18.88,
+      "end": 19.28
+    },
+    {
+      "word": "up,",
+      "start": 19.3,
+      "end": 19.72
+    },
+    {
+      "word": "your",
+      "start": 19.86,
+      "end": 20.26
+    },
+    {
+      "word": "brain",
+      "start": 20.28,
+      "end": 20.68
+    },
+    {
+      "word": "upgrades",
+      "start": 20.7,
+      "end": 21.1
+    },
+    {
+      "word": "what",
+      "start": 21.12,
+      "end": 21.52
+    },
+    {
+      "word": "feels",
+      "start": 21.54,
+      "end": 21.94
+    },
+    {
+      "word": "normal.",
+      "start": 21.96,
+      "end": 22.42
+    },
+    {
+      "word": "You",
+      "start": 22.7,
+      "end": 23.1
+    },
+    {
+      "word": "move",
+      "start": 23.12,
+      "end": 23.52
+    },
+    {
+      "word": "to",
+      "start": 23.54,
+      "end": 23.94
+    },
+    {
+      "word": "a",
+      "start": 23.96,
+      "end": 24.36
+    },
+    {
+      "word": "slightly",
+      "start": 24.38,
+      "end": 24.78
+    },
+    {
+      "word": "nicer",
+      "start": 24.8,
+      "end": 25.2
+    },
+    {
+      "word": "place,",
+      "start": 25.22,
+      "end": 25.64
+    },
+    {
+      "word": "finance",
+      "start": 25.78,
+      "end": 26.18
+    },
+    {
+      "word": "a",
+      "start": 26.2,
+      "end": 26.6
+    },
+    {
+      "word": "better",
+      "start": 26.62,
+      "end": 27.02
+    },
+    {
+      "word": "car,",
+      "start": 27.04,
+      "end": 27.46
+    },
+    {
+      "word": "and",
+      "start": 27.6,
+      "end": 28.0
+    },
+    {
+      "word": "sign",
+      "start": 28.02,
+      "end": 28.42
+    },
+    {
+      "word": "up",
+      "start": 28.44,
+      "end": 28.84
+    },
+    {
+      "word": "for",
+      "start": 28.86,
+      "end": 29.26
+    },
+    {
+      "word": "recurring",
+      "start": 29.28,
+      "end": 29.68
+    },
+    {
+      "word": "bills",
+      "start": 29.7,
+      "end": 30.1
+    },
+    {
+      "word": "based",
+      "start": 30.12,
+      "end": 30.52
+    },
+    {
+      "word": "on",
+      "start": 30.54,
+      "end": 30.94
+    },
+    {
+      "word": "your",
+      "start": 30.96,
+      "end": 31.36
+    },
+    {
+      "word": "best",
+      "start": 31.38,
+      "end": 31.78
+    },
+    {
+      "word": "year",
+      "start": 31.8,
+      "end": 32.2
+    },
+    {
+      "word": "of",
+      "start": 32.22,
+      "end": 32.62
+    },
+    {
+      "word": "income,",
+      "start": 32.64,
+      "end": 33.06
+    },
+    {
+      "word": "not",
+      "start": 33.2,
+      "end": 33.6
+    },
+    {
+      "word": "your",
+      "start": 33.62,
+      "end": 34.02
+    },
+    {
+      "word": "average",
+      "start": 34.04,
+      "end": 34.44
+    },
+    {
+      "word": "year.",
+      "start": 34.46,
+      "end": 34.92
+    },
+    {
+      "word": "Within",
+      "start": 35.2,
+      "end": 35.6
+    },
+    {
+      "word": "six",
+      "start": 35.62,
+      "end": 36.02
+    },
+    {
+      "word": "months,",
+      "start": 36.04,
+      "end": 36.46
+    },
+    {
+      "word": "those",
+      "start": 36.6,
+      "end": 37.0
+    },
+    {
+      "word": "fixed",
+      "start": 37.02,
+      "end": 37.42
+    },
+    {
+      "word": "commitments",
+      "start": 37.44,
+      "end": 37.84
+    },
+    {
+      "word": "turn",
+      "start": 37.86,
+      "end": 38.26
+    },
+    {
+      "word": "into",
+      "start": 38.28,
+      "end": 38.68
+    },
+    {
+      "word": "golden",
+      "start": 38.7,
+      "end": 39.1
+    },
+    {
+      "word": "handcuffs.",
+      "start": 39.12,
+      "end": 39.58
+    },
+    {
+      "word": "Even",
+      "start": 39.86,
+      "end": 40.26
+    },
+    {
+      "word": "if",
+      "start": 40.28,
+      "end": 40.68
+    },
+    {
+      "word": "you",
+      "start": 40.7,
+      "end": 41.1
+    },
+    {
+      "word": "double",
+      "start": 41.12,
+      "end": 41.52
+    },
+    {
+      "word": "your",
+      "start": 41.54,
+      "end": 41.94
+    },
+    {
+      "word": "salary,",
+      "start": 41.96,
+      "end": 42.38
+    },
+    {
+      "word": "you",
+      "start": 42.52,
+      "end": 42.92
+    },
+    {
+      "word": "cannot",
+      "start": 42.94,
+      "end": 43.34
+    },
+    {
+      "word": "breathe",
+      "start": 43.36,
+      "end": 43.76
+    },
+    {
+      "word": "because",
+      "start": 43.78,
+      "end": 44.18
+    },
+    {
+      "word": "ninety-five",
+      "start": 44.2,
+      "end": 44.6
+    },
+    {
+      "word": "percent",
+      "start": 44.62,
+      "end": 45.02
+    },
+    {
+      "word": "of",
+      "start": 45.04,
+      "end": 45.44
+    },
+    {
+      "word": "your",
+      "start": 45.46,
+      "end": 45.86
+    },
+    {
+      "word": "paycheck",
+      "start": 45.88,
+      "end": 46.28
+    },
+    {
+      "word": "is",
+      "start": 46.3,
+      "end": 46.7
+    },
+    {
+      "word": "already",
+      "start": 46.72,
+      "end": 47.12
+    },
+    {
+      "word": "spoken",
+      "start": 47.14,
+      "end": 47.54
+    },
+    {
+      "word": "for.",
+      "start": 47.56,
+      "end": 48.02
+    },
+    {
+      "word": "Freedom",
+      "start": 48.3,
+      "end": 48.7
+    },
+    {
+      "word": "never",
+      "start": 48.72,
+      "end": 49.12
+    },
+    {
+      "word": "comes",
+      "start": 49.14,
+      "end": 49.54
+    },
+    {
+      "word": "from",
+      "start": 49.56,
+      "end": 49.96
+    },
+    {
+      "word": "earning",
+      "start": 49.98,
+      "end": 50.38
+    },
+    {
+      "word": "more.",
+      "start": 50.4,
+      "end": 50.86
+    },
+    {
+      "word": "It",
+      "start": 51.14,
+      "end": 51.54
+    },
+    {
+      "word": "comes",
+      "start": 51.56,
+      "end": 51.96
+    },
+    {
+      "word": "from",
+      "start": 51.98,
+      "end": 52.38
+    },
+    {
+      "word": "keeping",
+      "start": 52.4,
+      "end": 52.8
+    },
+    {
+      "word": "your",
+      "start": 52.82,
+      "end": 53.22
+    },
+    {
+      "word": "fixed",
+      "start": 53.24,
+      "end": 53.64
+    },
+    {
+      "word": "costs",
+      "start": 53.66,
+      "end": 54.06
+    },
+    {
+      "word": "boring.",
+      "start": 54.08,
+      "end": 54.54
+    },
+    {
+      "word": "Full",
+      "start": 54.82,
+      "end": 55.22
+    },
+    {
+      "word": "documentary",
+      "start": 55.24,
+      "end": 55.64
+    },
+    {
+      "word": "on",
+      "start": 55.66,
+      "end": 56.06
+    },
+    {
+      "word": "Coldframe",
+      "start": 56.08,
+      "end": 56.48
+    },
+    {
+      "word": "Docs.",
+      "start": 56.5,
+      "end": 56.96
+    }
+  ]
+}

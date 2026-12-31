@@ -9,6 +9,13 @@ import {
   ColdframeShort03,
   SHORT_DURATIONS,
 } from "./episodes/coldframe_shorts_ep1";
+import {
+  Ep02LongDoc,
+  Ep02Short01,
+  Ep02Short02,
+  Ep02Short03,
+  EP02_DURATIONS,
+} from "./episodes/ep02_500k_paycheck";
 import docuManifest from "./data/docu_manifest.json";
 import { TechExplainer } from "./styles/TechExplainer";
 import { Story2D } from "./styles/Story2D";
@@ -350,4 +357,8 @@ export const RemotionRoot: React.FC=()=>(<><Composition id="TestShort" component
   <Composition id="Ep01PhantomDebt" component={Ep01PhantomDebt} durationInFrames={EP01_TOTAL_FRAMES} fps={30} width={1920} height={1080}/>
   <Composition id="ColdframeShort01" component={ColdframeShort01} durationInFrames={SHORT_DURATIONS.short01} fps={30} width={1080} height={1920}/>
   <Composition id="ColdframeShort02" component={ColdframeShort02} durationInFrames={SHORT_DURATIONS.short02} fps={30} width={1080} height={1920}/>
-  <Composition id="ColdframeShort03" component={ColdframeShort03} durationInFrames={SHORT_DURATIONS.short03} fps={30} width={1080} height={1920}/></>);
+  <Composition id="ColdframeShort03" component={ColdframeShort03} durationInFrames={SHORT_DURATIONS.short03} fps={30} width={1080} height={1920}/>
+  <Composition id="Ep02LongDoc" component={Ep02LongDoc} durationInFrames={EP02_DURATIONS.long} fps={30} width={1920} height={1080}/>
+  <Composition id="Ep02Short01" component={Ep02Short01} durationInFrames={EP02_DURATIONS.short01} fps={30} width={1080} height={1920}/>
+  <Composition id="Ep02Short02" component={Ep02Short02} durationInFrames={EP02_DURATIONS.short02} fps={30} width={1080} height={1920}/>
+  <Composition id="Ep02Short03" component={Ep02Short03} durationInFrames={EP02_DURATIONS.short03} fps={30} width={1080} height={1920}/></>);

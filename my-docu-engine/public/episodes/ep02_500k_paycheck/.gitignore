@@ -1,0 +1,8 @@
+# Keep raw downloaded/uploaded media out of Git main branch
+broll/*.mp4
+broll/*.mov
+broll/*.gif
+audio/*.wav
+audio/*.mp3
+audio/*.m4a
+data/*.raw.*
