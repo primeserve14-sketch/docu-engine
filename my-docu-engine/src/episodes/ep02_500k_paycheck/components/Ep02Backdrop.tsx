@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Loop, OffthreadVideo, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Loop, OffthreadVideo, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CLAMP, EP02 } from "../theme";
 
 export type BackdropTint = "slate" | "gold" | "crimson" | "neutral";
@@ -16,6 +16,9 @@ const TINT_GRADIENT: Record<BackdropTint, string> = {
  * - Always fills 100% edge-to-edge (16:9 or 9:16) with objectFit="cover".
  * - Applies continuous slow Ken Burns push-zoom (1.03 -> 1.08), dark vignette,
  *   DSLR bokeh blur behind overlays, and subtle 3% organic film grain.
+ * - Stage 1.6 sharpness fix: automatically applies smooth blur(6px) + subtle dark vignette
+ *   whenever portrait 1080x1920 `broll_06_luxury_car_night.mp4` is used on 16:9 canvases
+ *   (zero upscaling softness on 65-inch TVs), while keeping it crisp in 9:16 Shorts.
  * - Mutes all source video audio so stray Pexels AAC tracks never leak.
  */
 export const Ep02Backdrop: React.FC<{
@@ -46,6 +49,11 @@ export const Ep02Backdrop: React.FC<{
   playbackRate = 1,
 }) => {
   const frame = useCurrentFrame();
+  const { width, height } = useVideoConfig();
+  const isLandscape16x9 = width > height;
+  const isSoftPortraitCar = isLandscape16x9 && src.includes("broll_06_luxury_car_night.mp4");
+  const effectiveBlur = isSoftPortraitCar ? Math.max(blurPx, 6) : blurPx;
+
   const safeDur = Math.max(1, durationInFrames);
   const scale = interpolate(frame, [0, safeDur], [zoomFrom, zoomTo], CLAMP);
   const panX = interpolate(frame, [0, safeDur], [panXFrom, panXTo], CLAMP);
@@ -58,7 +66,7 @@ export const Ep02Backdrop: React.FC<{
       <AbsoluteFill
         style={{
           transform: `scale(${scale}) translateY(${driftY}px)`,
-          filter: `brightness(${brightness}) contrast(1.08) saturate(0.84)${blurPx > 0 ? ` blur(${blurPx}px)` : ""}`,
+          filter: `brightness(${brightness}) contrast(1.08) saturate(0.84)${effectiveBlur > 0 ? ` blur(${effectiveBlur}px)` : ""}`,
         }}
       >
         <Loop durationInFrames={Math.max(30, clipLoopFrames)}>
@@ -83,6 +91,17 @@ export const Ep02Backdrop: React.FC<{
           pointerEvents: "none",
         }}
       />
+
+      {/* Extra subtle dark vignette for portrait broll_06_luxury_car_night in 16:9 */}
+      {isSoftPortraitCar && (
+        <AbsoluteFill
+          style={{
+            background:
+              "radial-gradient(ellipse at 50% 50%, rgba(7,11,18,0.10) 0%, rgba(7,11,18,0.42) 65%, rgba(7,11,18,0.72) 100%)",
+            pointerEvents: "none",
+          }}
+        />
+      )}
 
       {/* Subtle bottom legibility gradient for captions */}
       <AbsoluteFill

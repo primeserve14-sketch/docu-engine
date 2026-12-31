@@ -10,8 +10,24 @@ mkdir -p "$OUT_DIR"
 
 cd "$ROOT_DIR"
 
-echo "=== 1/4: Whisper Word-Level Alignment ==="
+echo "=== 0/4: Verify Ep 2 Dedicated BGM & Procedural SFX ==="
+if [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/audio/ep02_dark_finance_bgm.mp3" ]; then
+  python3 scripts/gen_ep02_bgm.py
+fi
+if [ ! -f "$ROOT_DIR/public/episodes/ep02_500k_paycheck/sfx/ep02_sub_boom.wav" ]; then
+  python3 scripts/gen_ep02_sfx.py
+fi
+
+echo "=== 1/4: Whisper Word-Level Alignment + SRT Export ==="
 python3 scripts/ep02_align_whisper.py --model small.en
+python3 scripts/ep02_export_chapters.py
+
+echo "=== Verify 4 Clean SRT Caption Files ==="
+for key in long short01 short02 short03; do
+  srt="$OUT_DIR/coldframe_ep02_${key}_en.srt"
+  test -s "$srt" || { echo "ERROR: Missing or empty SRT: $srt" >&2; exit 1; }
+  echo "  SRT_OK: $srt ($(wc -l < "$srt") lines)"
+done
 
 echo "=== 2/4: BGM Mix & -14.0 LUFS Mastering ==="
 python3 scripts/ep02_mix_master.py --bgm-db -15.0
@@ -52,5 +68,5 @@ for mp4 in \
   ffmpeg -y -v error -i "$mp4" -vf "fps=${fps_val},scale=480:-1,tile=4x3" -frames:v 1 "$OUT_DIR/${name}_qa_4x3.jpg"
 done
 
-echo "=== ALL 4 EPISODE 2 DELIVERABLES COMPLETE ==="
-ls -lh "$OUT_DIR"/*.mp4 "$OUT_DIR"/*_qa_4x3.jpg
+echo "=== ALL 4 EPISODE 2 DELIVERABLES + SRT + YOUTUBE_CHAPTERS.txt COMPLETE ==="
+ls -lh "$OUT_DIR"/*.mp4 "$OUT_DIR"/*.srt "$OUT_DIR"/YOUTUBE_CHAPTERS.txt "$OUT_DIR"/*_qa_4x3.jpg

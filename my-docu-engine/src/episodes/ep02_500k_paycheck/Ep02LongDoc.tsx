@@ -219,7 +219,7 @@ export const Ep02LongDoc: React.FC = () => {
     if (frame < cues.wfCars) return { src: EP02_BROLL.suburbanHomes, tint: "slate" as const, blur: 4.5 };
     if (frame < cues.p3) return { src: EP02_BROLL.creditCard, tint: "crimson" as const, blur: 4.5 };
     if (frame < cues.handcuffs) return { src: EP02_BROLL.stressedOffice, tint: "gold" as const, blur: 3.5 };
-    if (frame < cues.p4) return { src: EP02_BROLL.luxuryCarNight, tint: "crimson" as const, blur: 3.5 };
+    if (frame < cues.p4) return { src: EP02_BROLL.luxuryCarNight, tint: "crimson" as const, blur: 6.0 };
     if (frame < cues.dubaiBeat) return { src: EP02_BROLL.londonCanary, tint: "gold" as const, blur: 4.0 };
     if (frame < cues.p5) return { src: EP02_BROLL.dubaiNight, tint: "slate" as const, blur: 4.5 };
     if (frame < cues.p6) return { src: EP02_BROLL.stressedOffice, tint: "slate" as const, blur: 4.2 };
@@ -543,61 +543,163 @@ export const Ep02LongDoc: React.FC = () => {
         />
       )}
 
-      {/* CLEAN 15-SECOND END-SCREEN OUTRO (Left/Right card zones open for YouTube End Screen!) */}
+      {/* FINAL 15-SECOND YOUTUBE END-SCREEN SAFE-ZONE LAYOUT (x: 6%-94%, y: 12%-86%) */}
       {frame >= cues.outroTease && (
-        <AbsoluteFill style={{ zIndex: 70, padding: "92px 84px 66px" }}>
-          <div style={{ textAlign: "center" }}>
-            <div style={{ fontFamily: EP02.fonts.mono, fontSize: 18, letterSpacing: "0.28em", color: EP02.colors.gold }}>
+        <AbsoluteFill style={{ zIndex: 70 }}>
+          {/* Top editorial eyebrow inside upper safe zone */}
+          <div
+            style={{
+              position: "absolute",
+              top: 132,
+              left: 115,
+              right: 115,
+              textAlign: "center",
+            }}
+          >
+            <div
+              style={{
+                fontFamily: EP02.fonts.mono,
+                fontSize: 18,
+                letterSpacing: "0.30em",
+                color: EP02.colors.gold,
+              }}
+            >
               NEXT INVESTIGATION • EPISODE 03
             </div>
             <div
               style={{
                 fontFamily: EP02.fonts.serif,
-                fontSize: 52,
+                fontSize: 48,
                 color: EP02.colors.white,
-                maxWidth: 1180,
-                margin: "12px auto 0",
-                lineHeight: 1.12,
+                marginTop: 10,
+                textShadow: "0 6px 24px rgba(0,0,0,0.88)",
               }}
             >
               If every country has a housing crisis… who is actually buying the homes?
             </div>
           </div>
 
-          {/* Left/Right reserved clean dashed slots for YouTube Studio End Screen cards */}
+          {/* Left: Subtle Circular Subscribe Slot (official YouTube End-Screen safe zone) */}
           <div
             style={{
-              marginTop: 72,
+              position: "absolute",
+              left: 258,
+              top: 416,
+              width: 244,
               display: "flex",
-              justifyContent: "space-between",
+              flexDirection: "column",
               alignItems: "center",
-              padding: "0 48px",
+              gap: 18,
             }}
           >
             <div
               style={{
-                width: 540,
-                height: 304,
-                borderRadius: 18,
-                border: `1.5px dashed rgba(216,178,110,0.28)`,
-                backgroundColor: "rgba(13,19,28,0.34)",
+                width: 224,
+                height: 224,
+                borderRadius: "50%",
+                border: `2.5px solid rgba(216, 178, 110, ${0.58 + 0.22 * Math.sin(frame * 0.1)})`,
+                background:
+                  "radial-gradient(circle at 50% 42%, rgba(25, 36, 54, 0.86) 0%, rgba(13, 19, 28, 0.90) 70%)",
+                boxShadow: `0 0 38px rgba(216,178,110,0.22), inset 0 0 24px rgba(0,0,0,0.45)`,
+                display: "flex",
+                flexDirection: "column",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: 8,
               }}
-            />
+            >
+              <span
+                style={{
+                  fontFamily: EP02.fonts.serif,
+                  fontSize: 64,
+                  color: EP02.colors.gold,
+                  lineHeight: 1.0,
+                }}
+              >
+                CD
+              </span>
+              <span
+                style={{
+                  fontFamily: EP02.fonts.mono,
+                  fontSize: 13,
+                  letterSpacing: "0.22em",
+                  color: EP02.colors.white,
+                }}
+              >
+                SUBSCRIBE
+              </span>
+            </div>
             <div
               style={{
-                width: 540,
-                height: 304,
-                borderRadius: 18,
-                border: `1.5px dashed rgba(216,178,110,0.28)`,
-                backgroundColor: "rgba(13,19,28,0.34)",
+                fontFamily: EP02.fonts.mono,
+                fontSize: 14,
+                letterSpacing: "0.18em",
+                color: EP02.colors.steel,
+                textAlign: "center",
               }}
-            />
+            >
+              @COLDFRAMEDOCS
+            </div>
+          </div>
+
+          {/* Right: Glowing Gold-Bordered 16:9 Video Card Slot (576x324 exact 16:9!) */}
+          <div
+            style={{
+              position: "absolute",
+              right: 158,
+              top: 382,
+              width: 576,
+              height: 324,
+              borderRadius: 16,
+              border: `2.5px solid rgba(216, 178, 110, ${0.72 + 0.24 * Math.sin(frame * 0.12)})`,
+              background:
+                "linear-gradient(145deg, rgba(19, 28, 42, 0.88) 0%, rgba(13, 19, 28, 0.94) 100%)",
+              boxShadow: `0 24px 68px rgba(0,0,0,0.78), 0 0 36px rgba(216,178,110,0.28)`,
+              display: "flex",
+              flexDirection: "column",
+              justifyContent: "center",
+              alignItems: "center",
+              padding: "28px 36px",
+              textAlign: "center",
+            }}
+          >
+            <div
+              style={{
+                fontFamily: EP02.fonts.mono,
+                fontSize: 14,
+                letterSpacing: "0.24em",
+                color: EP02.colors.goldBright,
+                padding: "6px 14px",
+                borderRadius: 99,
+                border: `1px solid ${EP02.colors.slateBorder}`,
+                backgroundColor: "rgba(7,11,18,0.65)",
+                marginBottom: 18,
+              }}
+            >
+              WATCH NEXT • 16:9
+            </div>
+            <div
+              style={{
+                fontFamily: EP02.fonts.impact,
+                fontSize: 28,
+                fontWeight: 900,
+                lineHeight: 1.24,
+                color: EP02.colors.white,
+                letterSpacing: "0.02em",
+              }}
+            >
+              NEXT INVESTIGATION:
+              <br />
+              <span style={{ color: EP02.colors.goldBright }}>
+                WHO&apos;S BUYING ALL THE HOMES?
+              </span>
+            </div>
           </div>
 
           <div
             style={{
               position: "absolute",
-              bottom: 34,
+              bottom: 42,
               left: 0,
               right: 0,
               textAlign: "center",
@@ -611,6 +713,13 @@ export const Ep02LongDoc: React.FC = () => {
           </div>
         </AbsoluteFill>
       )}
+
+      {/* Procedural tactile thud/slash SFX on every $41,667 -> $0 waterfall deduction */}
+      {[cues.wfTax, cues.wfHouse, cues.wfKids, cues.wfCars, cues.wfCard].map((cueF, idx) => (
+        <Sequence key={`wf-thud-${idx}`} from={Math.max(0, cueF)} durationInFrames={16} layout="none">
+          <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_waterfall_thud.wav")} volume={0.20} />
+        </Sequence>
+      ))}
 
       {/* SLEEK 1.2s CHAPTER CARDS (PART 01..06) */}
       {EP02_CHAPTERS.map((ch, idx) => {

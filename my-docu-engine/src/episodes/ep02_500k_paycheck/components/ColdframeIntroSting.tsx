@@ -47,12 +47,12 @@ export const ColdframeIntroSting: React.FC<{
         overflow: "hidden",
       }}
     >
-      {/* Synced sub-bass boom + mechanical shutter click */}
+      {/* Synced procedural sub-bass boom + crisp film-shutter click (-18 to -20 dB) */}
       <Sequence from={0} layout="none">
-        <Audio src={staticFile("sfx/impact-1.wav")} volume={0.55} />
+        <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_sub_boom.wav")} volume={0.24} />
       </Sequence>
       <Sequence from={8} layout="none">
-        <Audio src={staticFile("sfx/click-firm-1.wav")} volume={0.42} />
+        <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_film_shutter.wav")} volume={0.22} />
       </Sequence>
 
       {hasIntroGif ? (

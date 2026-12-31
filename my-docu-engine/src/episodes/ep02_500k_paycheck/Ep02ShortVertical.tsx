@@ -2,6 +2,7 @@ import React, { useMemo } from "react";
 import {
   AbsoluteFill,
   Audio,
+  Sequence,
   interpolate,
   spring,
   staticFile,
@@ -247,6 +248,15 @@ export const Ep02ShortVertical: React.FC<{ id: ShortVariantId }> = ({ id }) => {
       </div>
 
       {/* SHORT 01: 46% MIN CC + MONTHLY WATERFALL */}
+      {id === "short01" && (
+        <>
+          {[s1Tax, s1House, s1Kids, s1Cars].map((cueF, idx) => (
+            <Sequence key={`wf-sfx-${idx}`} from={Math.max(0, cueF)} durationInFrames={16} layout="none">
+              <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_waterfall_thud.wav")} volume={0.20} />
+            </Sequence>
+          ))}
+        </>
+      )}
       {id === "short01" && frame < ctaStart && (
         <>
           {frame < 90 && (

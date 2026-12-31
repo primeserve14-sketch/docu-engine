@@ -36,7 +36,7 @@ export const Ep02ChapterCard: React.FC<{
       }}
     >
       <Sequence from={0} layout="none">
-        <Audio src={staticFile("sfx/whoosh-2.wav")} volume={0.34} />
+        <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_chapter_whoosh.wav")} volume={0.22} />
       </Sequence>
 
       {/* Subtle architectural dot texture */}

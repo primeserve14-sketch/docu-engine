@@ -1,5 +1,5 @@
 import React from "react";
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from "remotion";
+import { Audio, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CLAMP, EP02 } from "../theme";
 
 /**
@@ -7,6 +7,7 @@ import { CLAMP, EP02 } from "../theme";
  * - Realistic masking tape strip + layered drop shadow
  * - 3D perspective page-in tilt
  * - Animated gold/crimson highlighter sweep synced to spoken cue
+ * - Synced procedural paper-slide + felt-tip highlighter sweep SFX (-18 to -22 dB)
  * - Optional slamming red editorial stamp
  * - Clean source attribution line directly underneath
  */
@@ -66,6 +67,12 @@ export const ProofCutout3D: React.FC<{
         opacity: interpolate(t, [0, 8], [0, 1], CLAMP),
       }}
     >
+      <Sequence from={Math.max(0, triggerFrameOffset)} durationInFrames={24} layout="none">
+        <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_paper_slide.wav")} volume={0.20} />
+      </Sequence>
+      <Sequence from={Math.max(0, triggerFrameOffset + 10)} durationInFrames={20} layout="none">
+        <Audio src={staticFile("episodes/ep02_500k_paycheck/sfx/ep02_marker_sweep.wav")} volume={0.18} />
+      </Sequence>
       <div
         style={{
           position: "relative",

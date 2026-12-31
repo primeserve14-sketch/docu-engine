@@ -5,4 +5,5 @@ broll/*.gif
 audio/*.wav
 audio/*.mp3
 audio/*.m4a
+sfx/*.wav
 data/*.raw.*

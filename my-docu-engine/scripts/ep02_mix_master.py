@@ -22,7 +22,7 @@ REPO_ROOT = os.path.dirname(SCRIPT_DIR)
 AUDIO_DIR = os.path.join(REPO_ROOT, "public/episodes/ep02_500k_paycheck/audio")
 DATA_DIR = os.path.join(REPO_ROOT, "public/episodes/ep02_500k_paycheck/data")
 DEFAULT_BGM = os.path.join(
-    REPO_ROOT, "public/episodes/ep01_bnpl_phantom_debt/audio/bgm_4act_v2.mp3"
+    REPO_ROOT, "public/episodes/ep02_500k_paycheck/audio/ep02_dark_finance_bgm.mp3"
 )
 
 TRACKS = {
@@ -132,8 +132,12 @@ def main() -> None:
     args = ap.parse_args()
 
     if not os.path.isfile(args.bgm):
-        print(f"ERROR: BGM file not found: {args.bgm}", file=sys.stderr)
-        sys.exit(1)
+        if os.path.abspath(args.bgm) == os.path.abspath(DEFAULT_BGM):
+            print("Ep 2 BGM not found locally — generating via gen_ep02_bgm.py...")
+            subprocess.check_call([sys.executable, os.path.join(SCRIPT_DIR, "gen_ep02_bgm.py")])
+        else:
+            print(f"ERROR: BGM file not found: {args.bgm}", file=sys.stderr)
+            sys.exit(1)
 
     targets = [args.only] if args.only else list(TRACKS.keys())
     for k in targets:
