@@ -1,0 +1,120 @@
+{
+  "episode": "ep02",
+  "generated_at_utc": "2027-01-01T05:24:30Z",
+  "dry_run": true,
+  "overall_status": "PENDING_RENDER",
+  "fail_reasons": [],
+  "thresholds": {
+    "lufs_range": [
+      -16.0,
+      -12.5
+    ],
+    "true_peak_max_dbtp": -1.0,
+    "av_drift_max_sec": 0.5,
+    "long_resolution": "1920x1080",
+    "short_resolution": "1080x1920"
+  },
+  "videos": [
+    {
+      "key": "long",
+      "kind": "long",
+      "title": "Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck",
+      "title_len": 61,
+      "tags_len": 266,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_master_v13.mp4",
+      "expected_resolution": "1920x1080",
+      "resolution": null,
+      "duration_sec": null,
+      "av_drift_sec": null,
+      "integrated_lufs": null,
+      "true_peak_db": null,
+      "black_frames": [],
+      "frozen_frames": [],
+      "srt_ready": false,
+      "thumbnail_or_cover": null,
+      "contact_sheet": null,
+      "status": "PENDING_RENDER",
+      "issues": [],
+      "warnings": [
+        "MISSING LONG THUMBNAIL: 'my-docu-engine/out/episodes/ep02_500k_paycheck/ep02_thumbnail.png'. Add a designed high-CTR thumbnail manually (critic never auto-generates ugly code thumbnails).",
+        "SRT captions not staged yet: my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_long_en.srt",
+        "MP4 not rendered yet (skipped media probe in dry-run): my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_master_v13.mp4"
+      ]
+    },
+    {
+      "key": "short_01",
+      "kind": "short",
+      "title": "46% of $500K Earners Only Pay Credit Card Minimums #Shorts",
+      "title_len": 58,
+      "tags_len": 118,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_01_v13.mp4",
+      "expected_resolution": "1080x1920",
+      "resolution": null,
+      "duration_sec": null,
+      "av_drift_sec": null,
+      "integrated_lufs": null,
+      "true_peak_db": null,
+      "black_frames": [],
+      "frozen_frames": [],
+      "srt_ready": false,
+      "thumbnail_or_cover": null,
+      "contact_sheet": null,
+      "status": "PENDING_RENDER",
+      "issues": [],
+      "warnings": [
+        "SRT captions not staged yet: my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short01_en.srt",
+        "MP4 not rendered yet (skipped media probe in dry-run): my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_01_v13.mp4"
+      ]
+    },
+    {
+      "key": "short_02",
+      "kind": "short",
+      "title": "Why Your Last Raise Felt Broke Again in 90 Days #Shorts",
+      "title_len": 55,
+      "tags_len": 106,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_02_v13.mp4",
+      "expected_resolution": "1080x1920",
+      "resolution": null,
+      "duration_sec": null,
+      "av_drift_sec": null,
+      "integrated_lufs": null,
+      "true_peak_db": null,
+      "black_frames": [],
+      "frozen_frames": [],
+      "srt_ready": false,
+      "thumbnail_or_cover": null,
+      "contact_sheet": null,
+      "status": "PENDING_RENDER",
+      "issues": [],
+      "warnings": [
+        "SRT captions not staged yet: my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short02_en.srt",
+        "MP4 not rendered yet (skipped media probe in dry-run): my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_02_v13.mp4"
+      ]
+    },
+    {
+      "key": "short_03",
+      "kind": "short",
+      "title": "Britain's 62% Tax Trap: \u00a320K Bonus \u2192 \u00a37,600 Kept #Shorts",
+      "title_len": 56,
+      "tags_len": 94,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_03_v13.mp4",
+      "expected_resolution": "1080x1920",
+      "resolution": null,
+      "duration_sec": null,
+      "av_drift_sec": null,
+      "integrated_lufs": null,
+      "true_peak_db": null,
+      "black_frames": [],
+      "frozen_frames": [],
+      "srt_ready": false,
+      "thumbnail_or_cover": null,
+      "contact_sheet": null,
+      "status": "PENDING_RENDER",
+      "issues": [],
+      "warnings": [
+        "SRT captions not staged yet: my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short03_en.srt",
+        "MP4 not rendered yet (skipped media probe in dry-run): my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_03_v13.mp4"
+      ]
+    }
+  ]
+}

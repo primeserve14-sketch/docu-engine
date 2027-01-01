@@ -29,12 +29,18 @@ Sign in with your Coldframe Docs channel account; `token.json` is saved automati
    - `IG_USER_ID`
    - `IG_ACCESS_TOKEN`
 
-## Step 5 — Run Any Episode in One Command
+## Step 5 — Run Any Episode in One Command (With Mandatory Human Approval Lock)
 ```bash
-# Dry-run check (zero API calls, safe anytime)
+# Dry-run check (builds qa_report.json + PREVIEW_BEFORE_UPLOAD.html, 0 API calls)
 python3 tools/autopublish/run_episode_pipeline.py --ep ep02 --start-date 2027-01-04 --render --upload-yt --queue-ig --dry-run
 
-# Live autopilot (after dropping 4 VO files + coldframe_intro.gif)
-python3 tools/autopublish/run_episode_pipeline.py --ep ep02 --start-date 2027-01-04 --render --upload-yt --queue-ig
+# Phase A: Render -> QA Critic -> PREVIEW_BEFORE_UPLOAD.html -> STOPS at AWAITING_USER_APPROVAL
+python3 tools/autopublish/run_episode_pipeline.py --ep ep02 --start-date 2027-01-04 --render
+
+# Phase B (after inspecting PREVIEW_BEFORE_UPLOAD.html): approve & upload
+python3 tools/autopublish/run_episode_pipeline.py --ep ep02 --start-date 2027-01-04 --upload-yt --queue-ig --approve
+
+# Optional phone approval via Telegram (add TELEGRAM_BOT_TOKEN & TELEGRAM_CHAT_ID to gitignored .env):
+python3 tools/autopublish/run_episode_pipeline.py --ep ep02 --start-date 2027-01-04 --upload-yt --queue-ig --telegram-approve
 ```
 GitHub Actions (`.github/workflows/ig_auto_publish.yml`) runs every 30 minutes and automatically publishes each Reel once its `publish_at_utc` arrives, updating `tools/autopublish/instagram_schedule_queue.json`.
