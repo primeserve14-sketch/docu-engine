@@ -1,0 +1,53 @@
+{
+  "episode": "ep02",
+  "generated_at_utc": "2027-01-01T09:49:03Z",
+  "dry_run": false,
+  "overall_status": "PASS",
+  "fail_reasons": [],
+  "thresholds": {
+    "lufs_range": [
+      -16.0,
+      -12.5
+    ],
+    "true_peak_max_dbtp": -1.0,
+    "av_drift_max_sec": 0.5,
+    "long_resolution": "1920x1080",
+    "short_resolution": "1080x1920"
+  },
+  "videos": [
+    {
+      "key": "long",
+      "kind": "long",
+      "title": "Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck",
+      "title_len": 61,
+      "tags_len": 266,
+      "video_path": "ep02/output/ep02_long.mp4",
+      "expected_resolution": "1920x1080",
+      "resolution": "1920x1080",
+      "duration_sec": 705.659,
+      "av_drift_sec": 0.104,
+      "integrated_lufs": -14.1,
+      "true_peak_db": -1.7,
+      "black_frames": [],
+      "frozen_frames": [
+        {
+          "start": 26.842,
+          "duration": 8.66667
+        }
+      ],
+      "srt_ready": true,
+      "thumbnail_or_cover": "ep02/ep02_thumbnail.png",
+      "contact_sheet": {
+        "path": "ep02/qa_long_sheet.jpg",
+        "step_sec": 20,
+        "grid": "5x8",
+        "samples": 36
+      },
+      "status": "PASS",
+      "issues": [],
+      "warnings": [
+        "Detected 1 frozen segment(s) >= 2.5s \u2014 inspect contact sheet"
+      ]
+    }
+  ]
+}
