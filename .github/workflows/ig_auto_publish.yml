@@ -1,0 +1,45 @@
+name: Instagram Reels Auto-Publish
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish_due_reels:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ github.token }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install HTTP dependency
+        run: python -m pip install --upgrade pip && pip install "requests>=2.32.0"
+
+      - name: Run Instagram Reels worker (Graph API v25.0)
+        env:
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python3 tools/autopublish/instagram_worker.py --queue tools/autopublish/instagram_schedule_queue.json
+
+      - name: Commit updated queue if changed
+        if: always()
+        run: |
+          if git diff --quiet tools/autopublish/instagram_schedule_queue.json; then
+            echo "No queue changes to commit."
+            exit 0
+          fi
+          git config user.name "coldframe-autopublish[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/autopublish/instagram_schedule_queue.json
+          git commit -m "chore(ig-queue): update Instagram Reels publish status"
+          git push

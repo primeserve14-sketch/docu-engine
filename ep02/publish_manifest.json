@@ -1,0 +1,128 @@
+{
+  "episode": "ep02",
+  "channel": "Coldframe Docs",
+  "handle": "@ColdframeDocs",
+  "series_title": "Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck",
+  "schedule": null,
+  "youtube": [
+    {
+      "key": "long",
+      "kind": "long",
+      "title": "Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck",
+      "description": "Imagine earning $500,000 a year — nearly $42,000 every single month — and still ending up squeezed before payday. In October 2026, Goldman Sachs surveyed over 5,000 Americans and uncovered a bizarre U-shaped money mystery: 36.6% of $500K+ households report living paycheck to paycheck, and 46% usually pay only the minimum on their credit cards.\n\nIn this Coldframe Docs investigation, we follow one $41,667 monthly paycheck dollar by dollar to see where half a million dollars actually disappears, unpack the 90-day hedonic treadmill and golden handcuffs, cross the Atlantic into Britain's 62% tax trap, and zoom out to a 34-country global workforce squeeze — including why moving to zero-tax hubs like Dubai and Singapore still doesn't fix lifestyle inflation.\n\nNEXT INVESTIGATION (EPISODE 03):\nIf regular workers are priced out — and even $500K earners feel stretched by their mortgage — who is actually buying all the homes? Subscribe so you don't miss Episode 3.\n\nVERIFIED SOURCES & DATA:\n• Goldman Sachs Asset Management — Retirement Survey & Insights Report (Oct 2026, n=5,106)\n• U.S. Census Bureau — Real Median Household Income ($87,460)\n• U.S. Bureau of Labor Statistics — Consumer Price Index (CPI-U, 5-year shift)\n• HM Revenue & Customs (GOV.UK) — 2026/27 Income Tax & NI Personal Allowance Taper (£100K–£125,140 = 62% marginal trap)\n• ADP Research — People at Work 2025 (34 countries, ~38,000 workers)\n• Henley & Partners — Private Wealth Migration Report 2026\n\nEducational analysis only. Not personalized financial advice.\n\n#PersonalFinance #Economy #MoneyDocumentary #ColdframeDocs #CostOfLiving",
+      "chapters_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/YOUTUBE_CHAPTERS.txt",
+      "tags": [
+        "500k paycheck to paycheck",
+        "goldman sachs survey 2026",
+        "lifestyle inflation",
+        "golden handcuffs",
+        "hedonic treadmill",
+        "uk 60 percent tax trap",
+        "62 percent tax trap uk",
+        "high income broke",
+        "henrys finance",
+        "personal finance documentary",
+        "cost of living crisis",
+        "dubai tax free",
+        "coldframe docs"
+      ],
+      "category_id": "27",
+      "default_language": "en",
+      "default_audio_language": "en",
+      "contains_synthetic_media": false,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_master_v13.mp4",
+      "thumbnail_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/ep02_thumbnail.png",
+      "captions_srt_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_long_en.srt",
+      "publish_at_utc": ""
+    },
+    {
+      "key": "short_01",
+      "kind": "short",
+      "title": "46% of $500K Earners Only Pay Credit Card Minimums #Shorts",
+      "description": "46% of Americans earning over $500,000/year usually pay only the minimum balance on their credit cards — almost matching families under $50K (47%). Here's where a $41,667/month paycheck actually disappears.\n\nSource: Goldman Sachs AM Retirement Survey (Oct 2026).\nWatch the full investigation on @ColdframeDocs.\n\n#Shorts #PersonalFinance #Money #CostOfLiving #ColdframeDocs",
+      "tags": [
+        "500k salary",
+        "credit card minimum payment",
+        "goldman sachs 2026",
+        "paycheck to paycheck",
+        "personal finance shorts",
+        "coldframe docs"
+      ],
+      "category_id": "27",
+      "default_language": "en",
+      "default_audio_language": "en",
+      "contains_synthetic_media": false,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_01_v13.mp4",
+      "captions_srt_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short01_en.srt",
+      "publish_at_utc": ""
+    },
+    {
+      "key": "short_02",
+      "kind": "short",
+      "title": "Why Your Last Raise Felt Broke Again in 90 Days #Shorts",
+      "description": "Psychologists call it the hedonic treadmill. Within 90 days of a raise, your brain resets luxury into normal — and fixed bills turn into golden handcuffs.\n\nWatch the full 10-minute investigation on @ColdframeDocs.\n\n#Shorts #LifestyleInflation #MoneyPsychology #Wealth #ColdframeDocs",
+      "tags": [
+        "hedonic treadmill",
+        "golden handcuffs",
+        "lifestyle creep",
+        "money psychology",
+        "personal finance shorts",
+        "coldframe docs"
+      ],
+      "category_id": "27",
+      "default_language": "en",
+      "default_audio_language": "en",
+      "contains_synthetic_media": false,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_02_v13.mp4",
+      "captions_srt_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short02_en.srt",
+      "publish_at_utc": ""
+    },
+    {
+      "key": "short_03",
+      "kind": "short",
+      "title": "Britain's 62% Tax Trap: £20K Bonus → £7,600 Kept #Shorts",
+      "description": "Cross £100,000 in the UK and losing your Personal Allowance creates a brutal 62% effective marginal tax rate with National Insurance — hitting over 2 million people in 2026/27. Plus why moving to Dubai doesn't fix lifestyle inflation.\n\nSources: HMRC 2026/27 • ADP People at Work 2025 • Henley 2026.\nWatch the full investigation on @ColdframeDocs.\n\n#Shorts #UKTax #PersonalFinance #Dubai #ColdframeDocs",
+      "tags": [
+        "uk tax trap",
+        "62 percent tax uk",
+        "100k tax trap uk",
+        "dubai tax free",
+        "adp research 2025",
+        "coldframe docs"
+      ],
+      "category_id": "27",
+      "default_language": "en",
+      "default_audio_language": "en",
+      "contains_synthetic_media": false,
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_03_v13.mp4",
+      "captions_srt_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short03_en.srt",
+      "publish_at_utc": ""
+    }
+  ],
+  "instagram_reels": [
+    {
+      "id": "ep02_reel_01",
+      "slot": "short_01",
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_01_v13.mp4",
+      "video_url": "",
+      "caption": "46% of Americans earning $500,000+ a year usually pay ONLY the minimum on their credit cards. That's almost identical to families making under $50K (47%).\n\nFollow one $41,667 monthly paycheck and watch how taxes, housing, childcare, and cars wipe it out before payday.\n\nFull investigation on YouTube: @ColdframeDocs (link in bio).\n\n#PersonalFinance #MoneyDocumentary #CostOfLiving #WealthMindset #CreditCards #USFinance #ColdframeDocs",
+      "publish_at_utc": ""
+    },
+    {
+      "id": "ep02_reel_02",
+      "slot": "short_02",
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_02_v13.mp4",
+      "video_url": "",
+      "caption": "Ever wonder why your last raise felt amazing for 90 days… and then you felt broke again?\n\nIt's called the hedonic treadmill — and fixed monthly bills turn it into golden handcuffs. Freedom isn't earning more. It's keeping fixed costs boring.\n\nWatch the full episode on YouTube: @ColdframeDocs (link in bio).\n\n#LifestyleInflation #MoneyPsychology #FinancialFreedom #GoldenHandcuffs #PersonalFinance #ColdframeDocs",
+      "publish_at_utc": ""
+    },
+    {
+      "id": "ep02_reel_03",
+      "slot": "short_03",
+      "video_path": "my-docu-engine/out/episodes/ep02_500k_paycheck/coldframe_ep02_short_03_v13.mp4",
+      "video_url": "",
+      "caption": "Earn a £20,000 bonus in the UK over £100K and you might only take home £7,600. Welcome to Britain's 62% tax trap — plus why 57% of workers across 34 countries still live paycheck to paycheck.\n\nChanging your passport never fixes a broken spending engine.\n\nFull breakdown on YouTube: @ColdframeDocs (link in bio).\n\n#UKFinance #UKTax #DubaiLife #GlobalEconomy #CostOfLiving #PersonalFinance #ColdframeDocs",
+      "publish_at_utc": ""
+    }
+  ]
+}

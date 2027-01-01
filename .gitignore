@@ -1,0 +1,19 @@
+# Credentials & secrets — NEVER commit to GitHub
+client_secret.json
+**/client_secret.json
+token.json
+**/token.json
+.env
+**/.env
+*.secret
+**/*.secret
+*.pem
+*.key
+
+# Local caches & heavy runtime artifacts
+.cache/
+.remotion/
+__pycache__/
+**/__pycache__/
+*.pyc
+.DS_Store
