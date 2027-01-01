@@ -19,7 +19,7 @@
   .brand { font-size:13px; letter-spacing:.24em; color:var(--gold); font-weight:700; }
   h1 { margin:4px 0 0; font-size:22px; }
   .badge { padding:8px 16px; border-radius:999px; font-weight:800; font-size:13px;
-           letter-spacing:.12em; border:2px solid #D8B26E; color:#D8B26E; background:#D8B26E22; }
+           letter-spacing:.12em; border:2px solid #16A34A; color:#16A34A; background:#16A34A22; }
   .alert-fail { background:#D9383A22; border:1px solid var(--red); border-radius:12px;
                 padding:14px 18px; margin-bottom:18px; }
   section { background:var(--card); border:1px solid var(--border); border-radius:16px;
@@ -67,7 +67,7 @@
       <div class="brand">COLDFRAME DOCS • EP02 PRE-UPLOAD APPROVAL</div>
       <h1>Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck</h1>
     </div>
-    <div class="badge">QA CRITIC: PENDING_RENDER</div>
+    <div class="badge">QA CRITIC: PASS</div>
   </header>
 
   
@@ -77,7 +77,7 @@
     <div class="table-wrap">
       <table>
         <thead><tr><th>Video</th><th>Status</th><th>Res</th><th>Dur</th><th>Loudness</th><th>Peak</th><th>Black</th><th>Freeze</th><th>SRT</th></tr></thead>
-        <tbody><tr><td>long</td><td><span class='pill' style='background:#D8B26E22;color:#D8B26E;border-color:#D8B26E'>PENDING_RENDER</span></td><td>pending</td><td>—</td><td>— LUFS</td><td>— dBTP</td><td>0</td><td>0</td><td>pending</td></tr><tr><td>short_01</td><td><span class='pill' style='background:#D8B26E22;color:#D8B26E;border-color:#D8B26E'>PENDING_RENDER</span></td><td>pending</td><td>—</td><td>— LUFS</td><td>— dBTP</td><td>0</td><td>0</td><td>pending</td></tr><tr><td>short_02</td><td><span class='pill' style='background:#D8B26E22;color:#D8B26E;border-color:#D8B26E'>PENDING_RENDER</span></td><td>pending</td><td>—</td><td>— LUFS</td><td>— dBTP</td><td>0</td><td>0</td><td>pending</td></tr><tr><td>short_03</td><td><span class='pill' style='background:#D8B26E22;color:#D8B26E;border-color:#D8B26E'>PENDING_RENDER</span></td><td>pending</td><td>—</td><td>— LUFS</td><td>— dBTP</td><td>0</td><td>0</td><td>pending</td></tr></tbody>
+        <tbody><tr><td>long</td><td><span class='pill' style='background:#16A34A22;color:#16A34A;border-color:#16A34A'>PASS</span></td><td>1920x1080</td><td>705.7s</td><td>-14.1 LUFS</td><td>-1.7 dBTP</td><td>0</td><td>1</td><td>✓</td></tr></tbody>
       </table>
     </div>
   </section>
@@ -85,9 +85,9 @@
   <section>
     <h2>2. YouTube Long Documentary Preview</h2>
     <div class="long-grid">
-      <div><div class='thumb-missing'>⚠ No custom thumbnail yet — add <code>ep02_thumbnail.png</code> before upload</div></div>
+      <div><img src='ep02_thumbnail.png' class='thumb-long' alt='YouTube Thumbnail'></div>
       <div>
-        <div class="kicker">CATEGORY: EDUCATION (27) • ENGLISH • SRT: Pending render</div>
+        <div class="kicker">CATEGORY: EDUCATION (27) • ENGLISH • SRT: ✓ Ready</div>
         <h3 style="margin:6px 0 4px;font-size:20px;">Why 36.6% of $500,000 Earners Still Live Paycheck to Paycheck</h3>
         <div class="time">Schedule not set yet (run with --start-date YYYY-MM-DD)</div>
         <details open><summary>Full Description &amp; Chapters</summary><pre>Imagine earning $500,000 a year — nearly $42,000 every single month — and still ending up squeezed before payday. In October 2026, Goldman Sachs surveyed over 5,000 Americans and uncovered a bizarre U-shaped money mystery: 36.6% of $500K+ households report living paycheck to paycheck, and 46% usually pay only the minimum on their credit cards.
@@ -110,13 +110,14 @@ Educational analysis only. Not personalized financial advice.
 #PersonalFinance #Economy #MoneyDocumentary #ColdframeDocs #CostOfLiving
 
 CHAPTERS:
-0:00 Cold Open: The $500,000 Paradox
-0:48 PART 01: The U-Shaped Money Mystery
-1:54 PART 02: Where Half a Million Dollars Actually Dies
-3:43 PART 03: The 90-Day Raise Trap
-5:01 PART 04: Britain&#x27;s 62% Squeeze &amp; The Global Spread
-6:57 PART 05: Cash-Poor vs. Actually Broke
-8:09 PART 06: The Only Rule That Buys Freedom</pre></details>
+00:00 Cold Open: The $42,000/Month Paradox
+00:27 Case File Two: The U-Shaped Money Mystery
+02:49 Where $500,000 Actually Vanishes
+05:28 Rich on Paper, Broke in Cash
+06:31 Britain&#x27;s 62% Tax Wall
+08:21 The Global Squeeze &amp; Passport Vote
+09:31 The Rewind Detail: The 22.2% Sweet Spot
+10:42 Case File One Callback &amp; Case File Three Teaser</pre></details>
         <div style="font-size:12px;color:var(--muted);"><strong>Tags:</strong> 500k paycheck to paycheck, goldman sachs survey 2026, lifestyle inflation, golden handcuffs, hedonic treadmill, uk 60 percent tax trap, 62 percent tax trap uk, high income broke, henrys finance, personal finance documentary, cost of living crisis, dubai tax free, coldframe docs</div>
       </div>
     </div>
@@ -223,7 +224,7 @@ Full breakdown on YouTube: @ColdframeDocs (link in bio).
 
   <section>
     <h2>5. Visual Contact Sheets (Scene-by-Scene Inspection)</h2>
-    <div class='sheet-card missing'><h4>LONG</h4><p>Contact sheet generated automatically after MP4 render.</p></div><div class='sheet-card missing'><h4>SHORT_01</h4><p>Contact sheet generated automatically after MP4 render.</p></div><div class='sheet-card missing'><h4>SHORT_02</h4><p>Contact sheet generated automatically after MP4 render.</p></div><div class='sheet-card missing'><h4>SHORT_03</h4><p>Contact sheet generated automatically after MP4 render.</p></div>
+    <div class='sheet-card'><h4>LONG (20s interval • 5x8)</h4><img src='qa_long_sheet.jpg' class='sheet-img' alt='long contact sheet'></div>
   </section>
 
   <footer>
