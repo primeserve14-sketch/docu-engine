@@ -1,0 +1,174 @@
+{
+  "project": "Coldframe Mind Files \u2014 Episode 01 (Stammering Brain Science)",
+  "duration_sec": 89.2,
+  "vo_speed": "1.0x original (zero atempo, zero pause crushing)",
+  "bus1_vo": {
+    "I_lufs": -15.1,
+    "TP_dbfs": -5.0,
+    "LRA_lu": 2.5,
+    "max_dbfs": -5.0
+  },
+  "bus2_bgm": {
+    "file": "ep03_mind_ep01/assets/bgm_score.mp3",
+    "stats": {
+      "I_lufs": -33.9,
+      "TP_dbfs": -22.0,
+      "LRA_lu": 4.7,
+      "max_dbfs": -22.0
+    },
+    "rel_to_vo_db": -18.8,
+    "silence_drop_1_may_2024": {
+      "window": "16.13s-16.48s",
+      "max_dbfs": -91.0
+    },
+    "silence_drop_2_85pct_drop": {
+      "window": "61.64s-61.99s",
+      "max_dbfs": -91.0
+    }
+  },
+  "bus3_sfx": {
+    "stats": {
+      "I_lufs": -24.9,
+      "TP_dbfs": -8.9,
+      "LRA_lu": 17.8,
+      "max_dbfs": -8.9
+    },
+    "files": [
+      "mixkit_1133_camera_click.mp3",
+      "mixkit_1143_deep_impact.mp3",
+      "mixkit_1491_arrow_whoosh.mp3",
+      "mixkit_1492_cinematic_whoosh.mp3",
+      "mixkit_1530_paper_slide.mp3",
+      "mixkit_2380_paper_quick.mp3"
+    ],
+    "cue_count": 20,
+    "cues": [
+      {
+        "ts": 8.96,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S1->S2"
+      },
+      {
+        "ts": 16.18,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S2->S3"
+      },
+      {
+        "ts": 27.31,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S3->S4"
+      },
+      {
+        "ts": 38.79,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S4->S5"
+      },
+      {
+        "ts": 47.57,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S5->S6"
+      },
+      {
+        "ts": 63.54,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S6->S7"
+      },
+      {
+        "ts": 70.63,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S7->S8"
+      },
+      {
+        "ts": 82.92,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S8->S9"
+      },
+      {
+        "ts": 12.7,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: SABSE BADA JHOOTH"
+      },
+      {
+        "ts": 16.48,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: MAY 2024"
+      },
+      {
+        "ts": 61.99,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: -85% DROP"
+      },
+      {
+        "ts": 81.42,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: GENTLE ONSET"
+      },
+      {
+        "ts": 16.6,
+        "file": "mixkit_1530_paper_slide.mp3",
+        "peak_db": -14.0,
+        "label": "Paper: Oxford card"
+      },
+      {
+        "ts": 19.9,
+        "file": "mixkit_2380_paper_quick.mp3",
+        "peak_db": -15.0,
+        "label": "Marker: Oxford highlight"
+      },
+      {
+        "ts": 80.6,
+        "file": "mixkit_1530_paper_slide.mp3",
+        "peak_db": -14.0,
+        "label": "Paper: Gentle Onset card"
+      },
+      {
+        "ts": 29.5,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Left Putamen"
+      },
+      {
+        "ts": 33.54,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Claustrum"
+      },
+      {
+        "ts": 35.96,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Amygdala"
+      },
+      {
+        "ts": 54.49,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Stat 24.5"
+      },
+      {
+        "ts": 59.74,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Stat 3.6"
+      }
+    ]
+  },
+  "final_master": {
+    "I_lufs": -14.0,
+    "TP_dbfs": -1.8,
+    "LRA_lu": 2.3,
+    "max_dbfs": -1.8
+  }
+}
