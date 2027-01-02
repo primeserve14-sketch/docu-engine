@@ -1,0 +1,198 @@
+{
+  "project": "Coldframe Mind Files \u2014 Episode 02 (Procrastination Brain Science)",
+  "duration_sec": 78.0,
+  "vo_speed": "1.0x original (zero atempo, zero pause crushing)",
+  "bus1_vo": {
+    "I_lufs": -16.0,
+    "TP_dbfs": -5.0,
+    "LRA_lu": 3.2,
+    "max_dbfs": -5.0
+  },
+  "bus2_bgm": {
+    "file": "ep04_mind_ep02/assets/bgm_ep02_score.mp3",
+    "stats": {
+      "I_lufs": -35.3,
+      "TP_dbfs": -24.0,
+      "LRA_lu": 5.3,
+      "max_dbfs": -24.0
+    },
+    "rel_to_vo_db": -19.3,
+    "silence_drop_1_august_2018": {
+      "window": "12.47s-12.82s",
+      "max_dbfs": -91.0
+    },
+    "silence_drop_2_47pct_log": {
+      "window": "48.85s-49.20s",
+      "max_dbfs": -91.0
+    }
+  },
+  "bus3_sfx": {
+    "stats": {
+      "I_lufs": -25.2,
+      "TP_dbfs": -9.0,
+      "LRA_lu": 17.8,
+      "max_dbfs": -9.0
+    },
+    "files": [
+      "mixkit_1133_camera_click.mp3",
+      "mixkit_1143_deep_impact.mp3",
+      "mixkit_1491_arrow_whoosh.mp3",
+      "mixkit_1492_cinematic_whoosh.mp3",
+      "mixkit_1530_paper_slide.mp3",
+      "mixkit_2380_paper_quick.mp3"
+    ],
+    "cue_count": 24,
+    "cues": [
+      {
+        "ts": 7.2,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S1->S2"
+      },
+      {
+        "ts": 12.54,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S2->S3"
+      },
+      {
+        "ts": 22.62,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S3->S4"
+      },
+      {
+        "ts": 34.6,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S4->S5"
+      },
+      {
+        "ts": 45.36,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S5->S6"
+      },
+      {
+        "ts": 59.62,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S6->S7"
+      },
+      {
+        "ts": 66.24,
+        "file": "mixkit_1491_arrow_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S7->S8"
+      },
+      {
+        "ts": 70.8,
+        "file": "mixkit_1492_cinematic_whoosh.mp3",
+        "peak_db": -11.0,
+        "label": "Trans S8->S9"
+      },
+      {
+        "ts": 11.4,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: AALAS NAHI"
+      },
+      {
+        "ts": 12.82,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: AUGUST 2018"
+      },
+      {
+        "ts": 37.48,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: ALARM HIJACK"
+      },
+      {
+        "ts": 49.2,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: 47% LOG"
+      },
+      {
+        "ts": 63.4,
+        "file": "mixkit_1143_deep_impact.mp3",
+        "peak_db": -9.0,
+        "label": "Boom: 2 MIN IGNITION"
+      },
+      {
+        "ts": 12.95,
+        "file": "mixkit_1530_paper_slide.mp3",
+        "peak_db": -14.0,
+        "label": "Paper: PubMed 30118388"
+      },
+      {
+        "ts": 16.85,
+        "file": "mixkit_2380_paper_quick.mp3",
+        "peak_db": -15.0,
+        "label": "Marker: PubMed 30118388 highlight"
+      },
+      {
+        "ts": 66.65,
+        "file": "mixkit_1530_paper_slide.mp3",
+        "peak_db": -14.0,
+        "label": "Paper: PMC6125391 card"
+      },
+      {
+        "ts": 67.9,
+        "file": "mixkit_2380_paper_quick.mp3",
+        "peak_db": -15.0,
+        "label": "Marker: PMC6125391 highlight"
+      },
+      {
+        "ts": 24.92,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Hub 1 Amygdala"
+      },
+      {
+        "ts": 29.52,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Hub 2 Dorsal ACC"
+      },
+      {
+        "ts": 41.58,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Dopamine escape"
+      },
+      {
+        "ts": 43.14,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Endless scroll"
+      },
+      {
+        "ts": 53.28,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: 94 tests"
+      },
+      {
+        "ts": 58.94,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: d = 0.65 jump"
+      },
+      {
+        "ts": 69.28,
+        "file": "mixkit_1133_camera_click.mp3",
+        "peak_db": -17.0,
+        "label": "Tick: Stamp Proven"
+      }
+    ]
+  },
+  "final_master": {
+    "I_lufs": -14.0,
+    "TP_dbfs": -1.8,
+    "LRA_lu": 3.0,
+    "max_dbfs": -1.8
+  }
+}
